@@ -1464,7 +1464,7 @@ function renderMembersTableL3() {
         </div>
       </div>
       <div class="mem-toolbar-r">
-        <button class="tbtn tbtn-outline" onclick="openAddMemModal('${membersTab}')"><span class="material-icons">add_circle_outline</span>${addLabel}</button>
+        <button class="tbtn tbtn-outline" data-tab="${membersTab}" onclick="openAddMemModal(this.dataset.tab)"><span class="material-icons">add_circle_outline</span>${addLabel}</button>
         <button class="tbtn tbtn-dim"><span class="material-icons">${isIncl?'remove_circle_outline':'person_add'}</span>${moveLabel}</button>
       </div>
     </div>
@@ -1595,7 +1595,7 @@ function renderStep2Layout2() {
   renderMembersCardL2();
 }
 
-// Renders a rules card into an arbitrary container id (for layout 2 split left)
+// Renders a rules card into an arbitrary container id (for layout 2/3 split)
 function renderRulesCardInto(section, containerId) {
   const rules  = section==='incl' ? inclRules : exclRules;
   const isIncl = section==='incl';
@@ -1604,46 +1604,47 @@ function renderRulesCardInto(section, containerId) {
   const totalS = rulesTotalCount(rules);
   const showPills = rules.length > 0;
 
-  let html = `<div class="rules-hd">
-    <div class="rules-hd-left">
-      <span class="material-icons rules-hd-icon ${isIncl?'green':'red'}">${isIncl?'check_circle':'cancel'}</span>
-      <span class="rules-title">${isIncl?'Inclusion rules':'Exclusion rules'}</span>
-    </div>
-    <div class="count-pills" ${showPills?'':'style="display:none"'}>
-      <span class="count-pill">${totalS} students</span>
-      <span class="count-pill">0 teachers</span>
-      <span class="count-pill">0 staff</span>
-    </div>
-  </div>`;
+  let html =
+    '<div class="rules-hd">' +
+      '<div class="rules-hd-left">' +
+        '<span class="material-icons rules-hd-icon '+(isIncl?'green':'red')+'">'+(isIncl?'check_circle':'cancel')+'</span>' +
+        '<span class="rules-title">'+(isIncl?'Inclusion rules':'Exclusion rules')+'</span>' +
+      '</div>' +
+      '<div class="count-pills" '+(showPills?'':'style="display:none"')+'>' +
+        '<span class="count-pill">'+totalS+' students</span>' +
+        '<span class="count-pill">0 teachers</span>' +
+        '<span class="count-pill">0 staff</span>' +
+      '</div>' +
+    '</div>';
 
   if (!rules.length) {
-    html += `<div class="rules-empty">${isIncl?'No inclusion rules yet. Add a rule to define who belongs in this group.':'No exclusion rules yet. Add a rule to exclude specific users.'}</div>`;
+    html += '<div class="rules-empty">'+(isIncl?'No inclusion rules yet. Add a rule to define who belongs in this group.':'No exclusion rules yet. Add a rule to exclude specific users.')+'</div>';
   } else {
-    const cards = rules.map((rule,idx) => {
+    const cards = rules.map(function(rule, idx) {
       const est = ruleCountEstimate(rule);
-      const condsHtml = rule.conds.map((c,ci) =>
-        `<div class="rule-cond">
-          ${ci>0?'<span class="cond-op-lbl">AND</span>':''}
-          <span class="cond-attr">${c.prop} ${c.op.toLowerCase()}:</span>
-          ${c.vals.map(v=>`<span class="rc-chip">${v}</span>`).join('')}
-        </div>`
-      ).join('');
-      return `<div class="rule-card">
-        <div class="rule-card-hd">
-          <span class="rule-lbl">Rule #${idx+1}</span>
-          <div class="rule-hd-right">
-            <span class="count-pill">${est} students</span>
-            <span class="count-pill">0 teachers</span>
-            <div class="rule-icon-btn" title="Edit rule" onclick="openRuleModal('${section}','${rule.id}');"><span class="material-icons">edit</span></div>
-            <div class="rule-icon-btn" title="Delete rule" onclick="openDelModal('${section}','${rule.id}');"><span class="material-icons">delete</span></div>
-          </div>
-        </div>
-        <div class="rule-conds">${condsHtml}</div>
-      </div>`;
+      const condsHtml = rule.conds.map(function(c, ci) {
+        return '<div class="rule-cond">' +
+          (ci>0?'<span class="cond-op-lbl">AND</span>':'') +
+          '<span class="cond-attr">'+c.prop+' '+c.op.toLowerCase()+':</span>' +
+          c.vals.map(function(v){return '<span class="rc-chip">'+v+'</span>';}).join('') +
+          '</div>';
+      }).join('');
+      return '<div class="rule-card">' +
+        '<div class="rule-card-hd">' +
+          '<span class="rule-lbl">Rule #'+(idx+1)+'</span>' +
+          '<div class="rule-hd-right">' +
+            '<span class="count-pill">'+est+' students</span>' +
+            '<span class="count-pill">0 teachers</span>' +
+            '<div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openRuleModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">edit</span></div>' +
+            '<div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openDelModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">delete</span></div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="rule-conds">'+condsHtml+'</div>' +
+      '</div>';
     }).join('<div class="or-sep">OR</div>');
-    html += `<div style="display:flex;flex-direction:column;gap:8px">${cards}</div>`;
+    html += '<div style="display:flex;flex-direction:column;gap:8px">'+cards+'</div>';
   }
-  html += `<button class="add-rule-btn" onclick="openRuleModal('${section}',null)"><span class="material-icons">add_circle</span>Add a rule</button>`;
+  html += '<button class="add-rule-btn" data-sec="'+section+'" onclick="openRuleModal(this.dataset.sec,null)"><span class="material-icons">add_circle</span>Add a rule</button>';
   card.innerHTML = html;
 }
 
@@ -1705,7 +1706,7 @@ function renderMembersTableL2() {
         </div>
       </div>
       <div class="mem-toolbar-r">
-        <button class="tbtn tbtn-outline" onclick="openAddMemModal('${membersTab}');"><span class="material-icons">add_circle_outline</span>${addLabel}</button>
+        <button class="tbtn tbtn-outline" data-tab="${membersTab}" onclick="openAddMemModal(this.dataset.tab);"><span class="material-icons">add_circle_outline</span>${addLabel}</button>
         <button class="tbtn tbtn-dim" id="move-btn-l2"><span class="material-icons">${isIncl?'remove_circle_outline':'person_add'}</span>${moveLabel}</button>
       </div>
     </div>
@@ -2012,10 +2013,23 @@ function renderRulesCard(section){
   const rules=section==='incl'?inclRules:exclRules,isIncl=section==='incl';
   const card=document.getElementById(section+'-card');
   const totalS=rulesTotalCount(rules);
-  let html=`<div class="rules-hd"><div class="rules-hd-left"><span class="material-icons rules-hd-icon ${isIncl?'green':'red'}">${isIncl?'check_circle':'cancel'}</span><span class="rules-title">${isIncl?'Inclusion rules':'Exclusion rules'}</span></div><div class="count-pills" ${rules.length?'':'style="display:none"'}><span class="count-pill">${totalS} students</span><span class="count-pill">0 teachers</span><span class="count-pill">0 staff</span></div></div>`;
-  if(!rules.length){html+=`<div class="rules-empty">${isIncl?'No inclusion rules yet. Add a rule to define who belongs in this group.':'No exclusion rules yet. Add a rule to exclude specific users.'}</div>`;}
-  else{const cards=rules.map((rule,idx)=>{const est=ruleCountEstimate(rule);const conds=rule.conds.map((c,ci)=>`<div class="rule-cond">${ci>0?'<span class="cond-op-lbl">AND</span>':''}<span class="cond-attr">${c.prop} ${c.op.toLowerCase()}:</span>${c.vals.map(v=>`<span class="rc-chip">${v}</span>`).join('')}</div>`).join('');return`<div class="rule-card"><div class="rule-card-hd"><span class="rule-lbl">Rule #${idx+1}</span><div class="rule-hd-right"><span class="count-pill">${est} students</span><span class="count-pill">0 teachers</span><span class="count-pill">0 staff</span><div class="rule-icon-btn" onclick="openRuleModal('${section}','${rule.id}')"><span class="material-icons">edit</span></div><div class="rule-icon-btn" onclick="openDelModal('${section}','${rule.id}')"><span class="material-icons">delete</span></div></div></div><div class="rule-conds">${conds}</div></div>`;}).join('<div class="or-sep">OR</div>');html+=`<div style="display:flex;flex-direction:column;gap:8px">${cards}</div>`;}
-  html+=`<button class="add-rule-btn" onclick="openRuleModal('${section}',null)"><span class="material-icons">add_circle</span>Add a rule</button>`;
+  let html='<div class="rules-hd"><div class="rules-hd-left"><span class="material-icons rules-hd-icon '+(isIncl?'green':'red')+'">'+(isIncl?'check_circle':'cancel')+'</span><span class="rules-title">'+(isIncl?'Inclusion rules':'Exclusion rules')+'</span></div><div class="count-pills" '+(rules.length?'':'style="display:none"')+'><span class="count-pill">'+totalS+' students</span><span class="count-pill">0 teachers</span><span class="count-pill">0 staff</span></div></div>';
+  if(!rules.length){
+    html+='<div class="rules-empty">'+(isIncl?'No inclusion rules yet. Add a rule to define who belongs in this group.':'No exclusion rules yet. Add a rule to exclude specific users.')+'</div>';
+  } else {
+    const cards=rules.map(function(rule,idx){
+      const est=ruleCountEstimate(rule);
+      const conds=rule.conds.map(function(c,ci){
+        return '<div class="rule-cond">'+(ci>0?'<span class="cond-op-lbl">AND</span>':'')+'<span class="cond-attr">'+c.prop+' '+c.op.toLowerCase()+':</span>'+c.vals.map(function(v){return '<span class="rc-chip">'+v+'</span>';}).join('')+'</div>';
+      }).join('');
+      return '<div class="rule-card"><div class="rule-card-hd"><span class="rule-lbl">Rule #'+(idx+1)+'</span><div class="rule-hd-right"><span class="count-pill">'+est+' students</span><span class="count-pill">0 teachers</span><span class="count-pill">0 staff</span>'+
+        '<div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openRuleModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">edit</span></div>'+
+        '<div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openDelModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">delete</span></div>'+
+        '</div></div><div class="rule-conds">'+conds+'</div></div>';
+    }).join('<div class="or-sep">OR</div>');
+    html+='<div style="display:flex;flex-direction:column;gap:8px">'+cards+'</div>';
+  }
+  html+='<button class="add-rule-btn" data-sec="'+section+'" onclick="openRuleModal(this.dataset.sec,null)"><span class="material-icons">add_circle</span>Add a rule</button>';
   card.innerHTML=html;
 }
 
@@ -2086,7 +2100,7 @@ function renderMembersTable(){
         </div>
       </div>
       <div class="mem-toolbar-r">
-        <button class="tbtn tbtn-outline" onclick="openAddMemModal('${membersTab}')">
+        <button class="tbtn tbtn-outline" data-tab="${membersTab}" onclick="openAddMemModal(this.dataset.tab)">
           <span class="material-icons">add_circle_outline</span>${addLabel}
         </button>
         <button class="tbtn tbtn-dim" id="move-btn" data-tab="${membersTab}">
@@ -2169,12 +2183,12 @@ function renderMembersTable(){
 }
 
 function buildPagination(total){
-  if(total<=10) return `<button class="pg-p active">1</button>`;
+  if(total<=10) return '<button class="pg-p active">1</button>';
   const pages = Math.min(Math.ceil(total/10), 12);
-  let html = `<button class="pg-p active">1</button>`;
-  for(let i=2;i<=Math.min(pages,5);i++) html+=`<button class="pg-p" onclick="toast('Page ${i}')">${i}</button>`;
-  if(pages>6) html+=`<button class="pg-p dots">...</button><button class="pg-p" onclick="toast('Page ${pages}')">${pages}</button>`;
-  html+=`<button class="pg-p" onclick="toast('Next page')">›</button>`;
+  let html = '<button class="pg-p active">1</button>';
+  for(let i=2;i<=Math.min(pages,5);i++) html+='<button class="pg-p" onclick="toast(`Page '+i+'`)">'+i+'</button>';
+  if(pages>6) html+='<button class="pg-p dots">...</button><button class="pg-p" onclick="toast(`Page '+pages+'`)">'+pages+'</button>';
+  html+='<button class="pg-p" onclick="toast(`Next page`)">›</button>';
   return html;
 }
 
@@ -2221,67 +2235,73 @@ function renderRuleMatchedPlaceholder(rules, isIncl){
 }
 
 function renderManualRowsTable(rows, isIncl){
-  const tbody=rows.map(m=>`
-    <tr>
-      <td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-${m.id}" onclick="toggleCb('${m.id}')"></span></td>
-      <td>${m.name}</td>
-      <td style="color:var(--color-text-subtext);font-size:14px">${m.email}</td>
-      <td><span class="type-chip-mem">${m.type}</span></td>
-      <td class="right">${m.grade||'—'}</td>
-      <td>${m.school}</td>
-      <td class="right">${m.gpa||'—'}</td>
-      <td style="width:40px;padding:10px 12px">
-        <div class="action-sm" title="${isIncl?'Exclude':'Include'} this member" onclick="moveSingle('${m.id}','${membersTab}')">
-          <span class="material-icons">${isIncl?'person_remove':'person_add'}</span>
-        </div>
-      </td>
-    </tr>`).join('');
-  document.getElementById('mem-table-wrap').innerHTML=`
-    <div style="overflow-x:auto">
-    <table class="mem-tbl">
-      <thead><tr>
-        <th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()"></span></th>
-        <th>Name</th><th>Email</th><th>User type</th>
-        <th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>
-      </tr></thead>
-      <tbody>${tbody}</tbody>
-    </table></div>`;
+  const tbody=rows.map(m=>
+    '<tr>' +
+    '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
+    '<td>'+m.name+'</td>' +
+    '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
+    '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
+    '<td class="right">'+(m.grade||'—')+'</td>' +
+    '<td>'+m.school+'</td>' +
+    '<td class="right">'+(m.gpa||'—')+'</td>' +
+    '<td style="width:40px;padding:10px 12px">' +
+      '<div class="action-sm" data-id="'+m.id+'" data-tab="'+membersTab+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
+        '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
+      '</div>' +
+    '</td>' +
+    '</tr>'
+  ).join('');
+  document.getElementById('mem-table-wrap').innerHTML=
+    '<div style="overflow-x:auto">' +
+    '<table class="mem-tbl">' +
+      '<thead><tr>' +
+        '<th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()"></span></th>' +
+        '<th>Name</th><th>Email</th><th>User type</th>' +
+        '<th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>' +
+      '</tr></thead>' +
+      '<tbody>'+tbody+'</tbody>' +
+    '</table></div>';
   selectedCbs.forEach(id=>{const el=document.getElementById('cb-'+id);if(el)el.classList.add('checked');});
 }
 
 function buildCombinedRows(rules, manualRows, isIncl){
-  // Rule-matched sample rows (read-only, tagged)
   const samplePool = isIncl ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL;
-  const ruleRows = rules.length ? samplePool.map(m=>`
-    <tr style="opacity:.85">
-      <td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb"></span></td>
-      <td>${m.name}</td>
-      <td style="color:var(--color-text-subtext);font-size:14px">${m.email}</td>
-      <td><span class="type-chip-mem">${m.type}</span></td>
-      <td class="right">${m.grade||'—'}</td>
-      <td>${m.school}</td>
-      <td class="right">${m.gpa||'—'}</td>
-      <td style="width:60px;padding:10px 8px">
-        <span style="font-size:12px;color:var(--color-text-subtext);font-weight:600;white-space:nowrap">By rule</span>
-      </td>
-    </tr>`).join('') : '';
 
-  // Manual rows (interactive)
-  const manualHtml = manualRows.map(m=>`
-    <tr>
-      <td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-${m.id}" onclick="toggleCb('${m.id}')"></span></td>
-      <td>${m.name}</td>
-      <td style="color:var(--color-text-subtext);font-size:14px">${m.email}</td>
-      <td><span class="type-chip-mem">${m.type}</span></td>
-      <td class="right">${m.grade||'—'}</td>
-      <td>${m.school}</td>
-      <td class="right">${m.gpa||'—'}</td>
-      <td style="width:40px;padding:10px 12px">
-        <div class="action-sm" title="${isIncl?'Exclude':'Include'}" onclick="moveSingle('${m.id}','${membersTab}')">
-          <span class="material-icons">${isIncl?'person_remove':'person_add'}</span>
-        </div>
-      </td>
-    </tr>`).join('');
+  // Rule-matched rows — fully interactive with checkboxes and move icons
+  const ruleRows = rules.length ? samplePool.map(m=>
+    '<tr>' +
+    '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
+    '<td>'+m.name+'</td>' +
+    '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
+    '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
+    '<td class="right">'+(m.grade||'—')+'</td>' +
+    '<td>'+m.school+'</td>' +
+    '<td class="right">'+(m.gpa||'—')+'</td>' +
+    '<td style="width:40px;padding:10px 12px">' +
+      '<div class="action-sm" data-id="'+m.id+'" data-tab="'+(isIncl?'included':'excluded')+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
+        '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
+      '</div>' +
+    '</td>' +
+    '</tr>'
+  ).join('') : '';
+
+  // Manually added rows
+  const manualHtml = manualRows.map(m=>
+    '<tr>' +
+    '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
+    '<td>'+m.name+'</td>' +
+    '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
+    '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
+    '<td class="right">'+(m.grade||'—')+'</td>' +
+    '<td>'+m.school+'</td>' +
+    '<td class="right">'+(m.gpa||'—')+'</td>' +
+    '<td style="width:40px;padding:10px 12px">' +
+      '<div class="action-sm" data-id="'+m.id+'" data-tab="'+(isIncl?'included':'excluded')+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
+        '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
+      '</div>' +
+    '</td>' +
+    '</tr>'
+  ).join('');
 
   return ruleRows + manualHtml;
 }
@@ -2291,19 +2311,19 @@ function updateMoveBtnState(){
   if(!btn)return;
   const tab=btn.dataset.tab;
   const entries=tab==='included'?inclMembers:exclMembers;
-  // Only manual members can be moved
-  const anySelected=entries.filter(e=>e.source==='manual').some(e=>selectedCbs.has(e.id));
+  const anySelected=entries.some(e=>selectedCbs.has(e.id));
   if(anySelected){btn.className='tbtn tbtn-outline';btn.onclick=()=>moveSelected(tab);}
   else{btn.className='tbtn tbtn-dim';btn.onclick=null;}
 }
 function toggleCb(id){
+  if(!id){console.error('toggleCb called with no id');return;}
   const el=document.getElementById('cb-'+id);
   if(selectedCbs.has(id)){selectedCbs.delete(id);if(el)el.classList.remove('checked');}
   else{selectedCbs.add(id);if(el)el.classList.add('checked');}
   updateMoveBtnState();
 }
 function toggleAllCbs(){
-  const entries=(membersTab==='included'?inclMembers:exclMembers).filter(e=>e.source==='manual');
+  const entries=membersTab==='included'?inclMembers:exclMembers;
   const allSel=entries.every(e=>selectedCbs.has(e.id));
   entries.forEach(e=>{
     const el=document.getElementById('cb-'+e.id);
@@ -2382,7 +2402,32 @@ function confirmDeleteRule(){if(_delSection==='incl')inclRules=inclRules.filter(
 function openAddMemModal(targetTab){_amTarget=targetTab;_amSelected=new Set();document.getElementById('am-title').textContent=targetTab==='included'?'Add member(s) to group':'Add member(s) to exclusion list';document.getElementById('am-sub').textContent=targetTab==='included'?'The list below is not filtered by any rules — these are all users within Clever.':'Selected users will be manually excluded regardless of inclusion rules.';document.getElementById('am-search').value='';renderAmList('');document.getElementById('addmem-overlay').classList.add('open');}
 function closeAddMemModal(){document.getElementById('addmem-overlay').classList.remove('open');}
 function filterAddMemList(){renderAmList(document.getElementById('am-search').value.toLowerCase());}
-function renderAmList(q){const existing=(_amTarget==='included'?inclMembers:exclMembers).map(e=>e.id),src=ALL_USERS.filter(u=>!existing.includes(u.id)),shown=q?src.filter(u=>u.name.toLowerCase().includes(q)||u.email.toLowerCase().includes(q)):src,list=document.getElementById('am-list');if(!shown.length){list.innerHTML=`<div style="text-align:center;color:var(--color-text-subtext);padding:32px 0;font-size:14px">No users found</div>`;updateAmBtn();return;}list.innerHTML=shown.map(u=>{const checked=_amSelected.has(u.id),gradeStr=u.grade?` | ${u.school} - ${u.grade} Grade`:` | ${u.school}`,typeCls=u.type==='Student'?'tp-student':u.type==='Teacher'?'tp-teacher':'tp-staff';return`<div class="mem-list-item" onclick="toggleAmCb('${u.id}')"><div class="mem-item-l"><div class="mem-modal-cb ${checked?'checked':''}" id="am-cb-${u.id}"></div><div class="mem-item-info"><div class="mem-item-name"><strong>${u.name}</strong><span class="mem-item-school">${gradeStr}</span></div><div class="mem-item-email">${u.email}</div></div></div><span class="type-pill ${typeCls}">${u.type}</span></div>`;}).join('');updateAmBtn();}
+function renderAmList(q){
+  const existing=(_amTarget==='included'?inclMembers:exclMembers).map(e=>e.id);
+  const src=ALL_USERS.filter(u=>!existing.includes(u.id));
+  const shown=q?src.filter(u=>u.name.toLowerCase().includes(q)||u.email.toLowerCase().includes(q)):src;
+  const list=document.getElementById('am-list');
+  if(!shown.length){
+    list.innerHTML='<div style="text-align:center;color:var(--color-text-subtext);padding:32px 0;font-size:14px">No users found</div>';
+    updateAmBtn();return;
+  }
+  list.innerHTML=shown.map(function(u){
+    const checked=_amSelected.has(u.id);
+    const gradeStr=u.grade?' | '+u.school+' - '+u.grade+' Grade':' | '+u.school;
+    const typeCls=u.type==='Student'?'tp-student':u.type==='Teacher'?'tp-teacher':'tp-staff';
+    return '<div class="mem-list-item" data-id="'+u.id+'" onclick="toggleAmCb(this.dataset.id)">'+
+      '<div class="mem-item-l">'+
+        '<div class="mem-modal-cb '+(checked?'checked':'')+'" id="am-cb-'+u.id+'"></div>'+
+        '<div class="mem-item-info">'+
+          '<div class="mem-item-name"><strong>'+u.name+'</strong><span class="mem-item-school">'+gradeStr+'</span></div>'+
+          '<div class="mem-item-email">'+u.email+'</div>'+
+        '</div>'+
+      '</div>'+
+      '<span class="type-pill '+typeCls+'">'+u.type+'</span>'+
+    '</div>';
+  }).join('');
+  updateAmBtn();
+}
 function toggleAmCb(id){const el=document.getElementById('am-cb-'+id);if(_amSelected.has(id)){_amSelected.delete(id);if(el)el.classList.remove('checked');}else{_amSelected.add(id);if(el)el.classList.add('checked');}updateAmBtn();}
 function updateAmBtn(){const n=_amSelected.size,btn=document.getElementById('am-confirm-btn');btn.textContent=n>0?`Add ${n} member(s)`:'Add member(s)';btn.style.opacity=n===0?'0.5':'1';}
 function confirmAddMembers(){if(!_amSelected.size)return;const ids=Array.from(_amSelected);ids.forEach(id=>{const u=ALL_USERS.find(x=>x.id===id);if(u&&!allMembersPool.find(m=>m.id===id))allMembersPool.push({id:u.id,name:u.name,email:u.email,type:u.type,grade:u.grade,school:u.school,gpa:'—'});});if(_amTarget==='included'){ids.forEach(id=>{if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});});membersTab='included';toast(ids.length+' member(s) manually added to Included');}else{ids.forEach(id=>{if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});});membersTab='excluded';toast(ids.length+' member(s) manually added to Excluded');}closeAddMemModal();memberSourceFilter='manual';renderMembersCard();}
