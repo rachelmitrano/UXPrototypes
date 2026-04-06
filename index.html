@@ -1143,9 +1143,9 @@ const GROUPS = [
     inclRules:[{id:'tr5',conds:[{prop:'User type',op:'Equals',vals:['Staff']},{prop:'School',op:'Equals any of',vals:['Central High School','Jefferson High School','Lincoln High School']}]}], exclRules:[] },
 ];
 
-const PROPS = ['User type','GPA','School','Grade level','Honor roll status','Status','Enrollment date'];
+const PROPS = ['User type','GPA','School','Grade level','Honor roll status','Status','Enrollment date','Subject','Course'];
 const OPS = { 'User type':['Equals','Does not equal'],'GPA':['Equals','Greater than','Less than','Greater than or equal'],'School':['Equals','Equals any of','Does not equal'],'Grade level':['Equals','Equals any of','Does not equal'],'Honor roll status':['Equals','Does not equal'],'Status':['Equals','Does not equal'],'Enrollment date':['After','Before'] };
-const VALS = { 'User type':['Students','Teachers','Staff'],'GPA':['3.0','3.2','3.5','3.7','3.8','3.9','4.0'],'School':['Washington High School','Lincoln High School','Roosevelt High School','Jefferson High School','Central High School','Westville Academy','Silverbirch Prep'],'Grade level':['9','10','11','12','K','1','2','3','4','5','6','7','8'],'Honor roll status':['True','False'],'Status':['Active','Inactive','Deans list','Probation'],'Enrollment date':['2024-01-01','2023-09-01','2022-09-01'] };
+const VALS = { 'User type':['Students','Teachers','Staff'],'GPA':['3.0','3.2','3.5','3.7','3.8','3.9','4.0'],'School':['Washington High School','Lincoln High School','Roosevelt High School','Jefferson High School','Central High School','Westville Academy','Silverbirch Prep'],'Grade level':['9','10','11','12','K','1','2','3','4','5','6','7','8'],'Honor roll status':['True','False'],'Status':['Active','Inactive','Deans list','Probation'],'Enrollment date':['2024-01-01','2023-09-01','2022-09-01'],'Subject':['Math','Biology','English','Art','History','Physical Education','Computer Science','Music','Chemistry','Physics','Spanish','French'],'Course':['Algebra 1','Algebra 2','Geometry','Calculus','Environmental Science','Advanced English','AP Literature','AP Biology','AP Chemistry','AP US History','Introduction to Art','Computer Programming','Spanish 1','Spanish 2','Physical Education 9'] };
 
 /* ═══════════════════════════════════════════
    LIVE STATE
