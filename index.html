@@ -39,6 +39,7 @@ body{font-family:var(--font);background:#fff;color:var(--color-text-body);font-s
 .view.active{display:flex}
 #view-overview{flex-direction:row}
 #view-details{flex-direction:row}
+#view-idm{flex-direction:column}
 
 /* ── LEFT NAV ── */
 .left-nav{width:216px;min-width:216px;background:var(--color-bg-nav);display:flex;flex-direction:column;height:100vh;overflow-y:auto;flex-shrink:0}
@@ -464,6 +465,104 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
 .l3-step-label.active{color:var(--color-text-header)}
 .l3-step-label.done{color:var(--color-text-success)}
 
+/* ── IDM VIEW ── */
+.idm-view{display:flex;flex:1;overflow:hidden}
+.idm-sidebar{width:216px;flex-shrink:0;background:#fff;border-right:1px solid var(--color-border-sec);padding:32px 16px;display:flex;flex-direction:column;gap:32px;overflow-y:auto}
+.idm-stepper{display:flex;flex-direction:column;gap:20px}
+.idm-step{display:flex;align-items:flex-start;gap:12px}
+.idm-step-icon{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;margin-top:0}
+.idm-step-icon.done{background:var(--color-text-success);color:#fff}
+.idm-step-icon.active{background:var(--color-bg-brand);color:#fff;font-size:13px}
+.idm-step-icon.upcoming{background:#fff;border:2px solid var(--color-border-sec);color:var(--color-text-subtext)}
+.idm-step-label{font-size:16px;font-weight:600;line-height:24px;color:var(--color-text-subtext)}
+.idm-step-label.active{color:var(--color-text-header)}
+.idm-step-label.done{color:var(--color-text-success)}
+.idm-help{display:flex;flex-direction:column;gap:20px;border-top:1px solid var(--color-border-sec);padding-top:20px}
+.idm-help-item{display:flex;gap:12px;align-items:flex-start}
+.idm-help-item .material-icons{font-size:20px;color:var(--color-text-link);flex-shrink:0;margin-top:2px}
+.idm-help-title{font-size:16px;font-weight:600;color:var(--color-text-link);line-height:24px}
+.idm-help-sub{font-size:14px;color:var(--color-text-body);line-height:16px;margin-top:2px}
+.idm-content{flex:1;overflow-y:auto;padding:40px 48px 80px;background:var(--color-bg-secondary)}
+.idm-back-link{display:flex;align-items:center;gap:4px;font-size:16px;font-weight:600;color:var(--color-text-link);cursor:pointer;margin-bottom:16px}
+.idm-back-link .material-icons{font-size:18px}
+.idm-page-title{font-size:32px;font-weight:600;color:var(--color-text-header);letter-spacing:-.2px;margin-bottom:8px}
+.idm-page-desc{font-size:16px;color:var(--color-text-body);line-height:24px;max-width:896px;margin-bottom:28px}
+.idm-card{background:#fff;border:2px solid var(--color-border-card);border-radius:var(--r-md);overflow:hidden}
+.idm-card-hdr{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;gap:16px}
+.idm-found-count{font-size:20px;font-weight:600;color:var(--color-text-header);letter-spacing:-.2px}
+.idm-search-wrap{display:flex;align-items:center;gap:8px;border:1px solid var(--color-border-input);border-radius:var(--r-sm);padding:8px 16px;background:#fff;width:300px}
+.idm-search-wrap .material-icons{font-size:20px;color:var(--color-text-subtext)}
+.idm-search-wrap input{border:none;outline:none;flex:1;font-family:var(--font);font-size:16px;background:transparent}
+.idm-filter-bar{display:flex;align-items:center;gap:12px;padding:16px 24px;border-top:1px solid var(--color-border-sec)}
+.idm-filter-sel{border:1px solid var(--color-border-input);border-radius:var(--r-sm);padding:8px 12px;font-family:var(--font);font-size:16px;color:var(--color-text-body);background:#fff;cursor:pointer;appearance:none;-webkit-appearance:none;min-width:160px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23686f88' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 8px center;padding-right:32px}
+.idm-filter-label{font-size:14px;font-weight:600;color:var(--color-text-subtext);margin-bottom:4px}
+.idm-filter-group{display:flex;flex-direction:column;gap:2px}
+.idm-add-filter{display:flex;align-items:center;gap:6px;font-size:16px;font-weight:600;color:var(--color-text-link);cursor:pointer;padding:4px 0}
+.idm-add-filter .material-icons{font-size:20px}
+.idm-tbl{width:100%;border-collapse:collapse}
+.idm-tbl th{background:var(--color-bg-secondary);border-top:1px solid var(--color-border-sec);padding:12px 16px;text-align:left;font-size:16px;font-weight:600;color:var(--color-text-header);white-space:nowrap}
+.idm-tbl td{padding:14px 16px;font-size:16px;color:var(--color-text-body);border-top:1px solid var(--color-border-sec);vertical-align:middle}
+.idm-tbl tr:hover td{background:#fafbfc}
+.idm-not-managed{background:var(--color-bg-secondary);border:1px solid var(--color-border-sec);border-radius:4px;padding:2px 10px;font-size:14px;font-weight:600;color:var(--color-text-subtext);white-space:nowrap;display:inline-block}
+.idm-group-type{display:flex;flex-direction:column;gap:4px}
+.idm-type-item{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--color-text-body)}
+.idm-type-item .material-icons{font-size:16px;color:var(--color-text-subtext)}
+.idm-tbl-footer{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;border-top:1px solid var(--color-border-sec);background:#fff}
+.idm-cta-bar{display:flex;align-items:center;gap:16px;margin-top:28px}
+.btn-idm-cancel{border:2px solid var(--color-border-brand);border-radius:var(--r-sm);padding:11px 24px;font-family:var(--font);font-size:16px;font-weight:600;color:var(--color-text-link);background:#fff;cursor:pointer}
+.btn-idm-cancel:hover{background:var(--color-bg-info-light)}
+.btn-idm-assign{background:var(--color-bg-brand);border:none;border-radius:var(--r-sm);padding:11px 24px;font-family:var(--font);font-size:16px;font-weight:600;color:#fff;cursor:pointer}
+.btn-idm-assign:hover{background:var(--color-bg-brand-hov)}
+.idm-hdr{background:#fff;padding:0 24px;height:56px;display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--color-border-sec);flex-shrink:0}
+.idm-hdr-back{display:flex;align-items:center;gap:6px;font-size:16px;font-weight:600;color:var(--color-text-link);cursor:pointer}
+.idm-hdr-back .material-icons{font-size:20px}
+.idm-hdr-sep{width:1px;height:24px;background:var(--color-border-sec)}
+.idm-hdr-title{font-size:20px;font-weight:600;color:var(--color-text-header);letter-spacing:-.2px}
+
+#view-idm-assign{flex-direction:column}
+.idm-alert-warn{background:#fff7d7;border-radius:var(--r-md);padding:16px;display:flex;align-items:flex-start;gap:16px;margin-bottom:16px}
+.idm-alert-icon{flex-shrink:0;margin-top:2px}
+.idm-alert-body{flex:1}
+.idm-alert-title{font-size:16px;font-weight:600;color:var(--color-text-header);margin-bottom:6px}
+.idm-alert-text{font-size:16px;color:var(--color-text-body);margin-bottom:12px;line-height:24px}
+.idm-alert-btns{display:flex;align-items:center;gap:12px}
+.idm-alert-close{flex-shrink:0}
+.btn-idm-link{background:none;border:none;font-family:var(--font);font-size:14px;font-weight:600;color:var(--color-text-link);cursor:pointer;padding:0}
+.btn-idm-link:hover{text-decoration:underline}
+.idm-managed-badge{display:inline-flex;align-items:center;padding:3px 10px;border-radius:4px;font-size:14px;font-weight:600;white-space:nowrap}
+.idm-managed-badge.managed{background:#dcf5ea;color:#1a6b45}
+.idm-managed-badge.not-managed{background:var(--color-bg-secondary);color:var(--color-text-subtext);border:1px solid var(--color-border-sec)}
+.idm-assign-row-google{font-weight:600;color:var(--color-text-header);font-size:16px}
+.idm-assign-row-sub{font-size:14px;color:var(--color-text-body);margin-top:2px}
+.idm-arrow-cell{text-align:center;color:var(--color-text-subtext)}
+.idm-create-link{display:flex;align-items:center;gap:4px;font-size:16px;font-weight:600;color:var(--color-text-link);cursor:pointer}
+.idm-create-link .material-icons{font-size:16px}
+.idm-remove-btn{display:flex;align-items:center;justify-content:center;cursor:pointer;color:#dc2626}
+.idm-remove-btn .material-icons{font-size:22px}
+.idm-sel-count-bar{font-size:20px;font-weight:600;color:var(--color-text-header);padding:0 24px 12px}
+
+.idm-sel-wrap{display:flex;flex-direction:column;gap:6px;width:100%}
+.idm-sel-label{font-size:14px;font-weight:600;color:var(--color-text-body)}
+.idm-sel-label.error{color:#cc2f2f}
+.idm-sel-input{display:flex;align-items:center;border:1px solid var(--color-border-input);border-radius:var(--r-sm);padding:8px 12px;background:#fff;gap:8px;cursor:pointer}
+.idm-sel-input.error{border:2px solid #cc2f2f}
+.idm-sel-input span.sel-text{flex:1;font-size:16px;color:var(--color-text-body)}
+.idm-sel-input span.sel-text.placeholder{color:var(--color-text-subtext)}
+.idm-sel-input .material-icons{font-size:20px;color:var(--color-text-subtext);flex-shrink:0}
+.idm-sel-input .material-icons.err-icon{color:#cc2f2f}
+.idm-sel-error{font-size:14px;color:#cc2f2f;line-height:16px}
+.idm-preview-name{font-size:16px;font-weight:600;color:var(--color-text-header)}
+.idm-preview-desc{font-size:14px;color:var(--color-text-body)}
+.idm-preview-count{font-size:14px;color:var(--color-text-link);font-weight:600}
+.idm-dash{width:30px;height:2px;background:var(--color-text-subtext);border-radius:1px}
+
+.idm-dropdown-overlay{position:fixed;inset:0;z-index:999}
+.idm-dropdown-menu{position:absolute;background:#fff;border:1px solid var(--color-border-input);border-radius:var(--r-sm);box-shadow:0 4px 16px rgba(60,64,79,.15);min-width:220px;z-index:1000;overflow:hidden;max-height:280px;overflow-y:auto}
+.idm-dropdown-item{padding:10px 16px;font-size:16px;color:var(--color-text-body);cursor:pointer;display:flex;align-items:center;gap:10px}
+.idm-dropdown-item:hover{background:var(--color-bg-info-light)}
+.idm-dropdown-item.selected{color:var(--color-text-link);font-weight:600}
+.idm-dropdown-item .material-icons{font-size:18px;color:var(--color-text-link)}
+
 /* rule builder & modals */
 .modal-overlay.rule-ov{z-index:2100}
 .modal-box.rule-modal{width:840px}
@@ -553,7 +652,7 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
       <div class="nav-div"></div>
       <div class="nav-item"><div class="nav-il"><span class="material-icons">group</span><span>User management</span></div><span class="material-icons chev">keyboard_arrow_down</span></div>
       <div class="nav-sub-items">
-        <div class="nav-sub" onclick="toast('IDM — out of scope')"><div class="nav-sub-inner">IDM</div></div>
+        <div class="nav-sub" onclick="openIDM()"><div class="nav-sub-inner">IDM</div></div>
         <div class="nav-sub active"><div class="nav-sub-inner">User groups</div></div>
         <div class="nav-sub" onclick="toast('License manager — out of scope')"><div class="nav-sub-inner">License manager</div></div>
       </div>
@@ -642,7 +741,7 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
       <div class="nav-div"></div>
       <div class="nav-item"><div class="nav-il"><span class="material-icons">group</span><span>User management</span></div><span class="material-icons chev">keyboard_arrow_down</span></div>
       <div class="nav-sub-items">
-        <div class="nav-sub" onclick="toast('IDM — out of scope')"><div class="nav-sub-inner">IDM</div></div>
+        <div class="nav-sub" onclick="openIDM()"><div class="nav-sub-inner">IDM</div></div>
         <div class="nav-sub active"><div class="nav-sub-inner">User groups</div></div>
         <div class="nav-sub" onclick="toast('License manager — out of scope')"><div class="nav-sub-inner">License manager</div></div>
       </div>
@@ -1185,7 +1284,28 @@ function manualTypeCounts(entries){
 
 // Grand total for one side: rule estimate + manual additions
 function sideTotal(rules, entries){
-  return rulesTotalCount(rules) + entries.filter(e=>e.source==='manual').length;
+  const base = rulesTotalCount(rules) + entries.filter(e=>e.source==='manual').length;
+  // #3: If computing included total, subtract members that are also in excluded
+  if(entries === inclMembers && exclMembers.length){
+    const exclIds = new Set(exclMembers.map(e=>e.id));
+    const inclIds = new Set(inclMembers.map(e=>e.id));
+    const overlap = [...inclIds].filter(id=>exclIds.has(id)).length;
+    return Math.max(0, base - overlap);
+  }
+  return base;
+}
+
+// Compute net included count subtracting any excl rule overlap
+function netInclCount(){
+  const inclPool = new Set(EDIT_INCLUDED_POOL.map(m=>m.id));
+  const exclPool = new Set(EDIT_EXCLUDED_POOL.map(m=>m.id));
+  const ruleOverlap = [...inclPool].filter(id=>exclPool.has(id)).length;
+  const inclRuleTotal = rulesTotalCount(inclRules);
+  const exclRuleTotal = rulesTotalCount(exclRules);
+  const manualIncl = inclMembers.filter(e=>e.source==='manual').length;
+  // Subtract from incl count the portion that overlaps with excl rules (proportional estimate)
+  const overlapEstimate = exclRules.length > 0 ? Math.min(ruleOverlap, Math.round(exclRuleTotal * 0.3)) : 0;
+  return Math.max(0, inclRuleTotal - overlapEstimate + manualIncl);
 }
 
 /* ═══════════════════════════════════════════
@@ -1742,12 +1862,41 @@ function renderMembersTableL2() {
 
 function renderRuleMatchedPlaceholderInto(rules, isIncl, container) {
   if (!rules.length) {
-    container.innerHTML = `<div class="mem-empty"><span class="material-icons">rule</span><div class="mem-empty-title">No ${isIncl?'inclusion':'exclusion'} rules</div><div class="mem-empty-sub">Add a rule to automatically match members.</div></div>`;
+    container.innerHTML =
+      '<div class="mem-empty"><span class="material-icons">rule</span>' +
+      '<div class="mem-empty-title">No '+(isIncl?'inclusion':'exclusion')+' rules</div>' +
+      '<div class="mem-empty-sub">Add a rule to automatically match members.</div></div>';
     return;
   }
   const samplePool = isIncl ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL;
-  const tbody = samplePool.map(m=>`<tr style="opacity:.85"><td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb"></span></td><td>${m.name}</td><td style="color:var(--color-text-subtext);font-size:14px">${m.email}</td><td><span class="type-chip-mem">${m.type}</span></td><td class="right">${m.grade||'—'}</td><td>${m.school}</td><td class="right">${m.gpa||'—'}</td><td style="width:60px;padding:10px 8px"><span style="font-size:12px;color:var(--color-text-subtext);font-weight:600;white-space:nowrap">By rule</span></td></tr>`).join('');
-  container.innerHTML = `<div style="overflow-x:auto"><table class="mem-tbl"><thead><tr><th style="width:40px;padding:12px 16px 12px 24px"></th><th>Name</th><th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th></tr></thead><tbody>${tbody}</tbody></table></div><div style="padding:10px 24px;background:var(--color-bg-secondary);font-size:13px;color:var(--color-text-subtext);border-top:1px solid var(--color-border-sec)">Showing a sample of rule-matched members. Total matched by rules: <strong>${rulesTotalCount(rules)}</strong></div>`;
+  const tab = isIncl ? 'included' : 'excluded';
+  const tbody = samplePool.map(function(m){
+    return '<tr>' +
+      '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
+      '<td>'+m.name+'</td>' +
+      '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
+      '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
+      '<td class="right">'+(m.grade||'—')+'</td>' +
+      '<td>'+m.school+'</td>' +
+      '<td class="right">'+(m.gpa||'—')+'</td>' +
+      '<td style="width:40px;padding:10px 12px">' +
+        '<div class="action-sm" data-id="'+m.id+'" data-tab="'+tab+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
+          '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
+        '</div>' +
+      '</td>' +
+    '</tr>';
+  }).join('');
+  container.innerHTML =
+    '<div style="overflow-x:auto"><table class="mem-tbl">' +
+    '<thead><tr>' +
+      '<th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()" style="cursor:pointer"></span></th>' +
+      '<th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th>' +
+      '<th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>' +
+    '</tr></thead>' +
+    '<tbody>'+tbody+'</tbody></table></div>' +
+    '<div style="padding:10px 24px;background:var(--color-bg-secondary);font-size:13px;color:var(--color-text-subtext);border-top:1px solid var(--color-border-sec)">' +
+      'Showing a sample of '+(isIncl?'rule-matched':'rule-excluded')+' members. Total: <strong>'+rulesTotalCount(rules)+'</strong>' +
+    '</div>';
 }
 
 /* ═══════════════════════════════════════════
@@ -2034,15 +2183,15 @@ function renderRulesCard(section){
 }
 
 function renderMembersCard(){
-  // Unified totals: rule estimate + manually added count
-  const inclTotal = sideTotal(inclRules, inclMembers);
+  // #3: Net included count subtracts members that are also excluded
+  const exclIds = new Set(exclMembers.map(e=>e.id));
+  const inclIds = new Set(inclMembers.map(e=>e.id));
+  const overlap = [...inclIds].filter(id=>exclIds.has(id)).length;
+  const inclTotal = Math.max(0, sideTotal(inclRules, inclMembers) - overlap);
   const exclTotal = sideTotal(exclRules, exclMembers);
 
-  // Type breakdown from manual-only (rules don't have individual user records)
   const im = manualTypeCounts(inclMembers);
-  const em = manualTypeCounts(exclMembers);
   const ruleInclS = rulesTotalCount(inclRules);
-  const ruleExclS = rulesTotalCount(exclRules);
 
   document.getElementById('mem-pill-s').textContent = (ruleInclS + im.Student) + ' students';
   document.getElementById('mem-pill-t').textContent = im.Teacher + ' teachers';
@@ -2073,21 +2222,29 @@ function filterMembers(){
 
 function renderMembersTable(){
   const isIncl = membersTab==='included';
-  const entries = isIncl ? inclMembers : exclMembers;   // [{id, source}]
+  const entries = isIncl ? inclMembers : exclMembers;
   const rules   = isIncl ? inclRules   : exclRules;
   const ruleCount = rulesTotalCount(rules);
   const manualEntries = entries.filter(e=>e.source==='manual');
   const manualCount   = manualEntries.length;
 
-  // Build the visible row objects — only manual members have real row data
-  const manualRows = manualEntries.map(e=>allMembersPool.find(m=>m.id===e.id)||ALL_USERS.find(u=>u.id===e.id)).filter(Boolean);
+  // #3: For included tab, hide members that are also in the excluded list
+  const oppositeIds = isIncl ? new Set(exclMembers.map(e=>e.id)) : new Set(inclMembers.map(e=>e.id));
 
-  // Source filter counts for the bar
-  const totalCount = ruleCount + manualCount;
+  const manualRows = manualEntries
+    .filter(e=>!oppositeIds.has(e.id))
+    .map(e=>allMembersPool.find(m=>m.id===e.id)||ALL_USERS.find(u=>u.id===e.id))
+    .filter(Boolean);
+
+  // Net count: subtract overlap for included tab
+  const overlapCount = isIncl ? [...new Set(inclMembers.map(e=>e.id))].filter(id=>oppositeIds.has(id)).length : 0;
+  const netRuleCount = Math.max(0, ruleCount - overlapCount);
+  const totalCount = netRuleCount + manualCount;
 
   // Toolbar
   const addLabel  = isIncl ? 'Add included member(s)' : 'Add excluded member(s)';
   const moveLabel = isIncl ? 'Exclude member(s)'      : 'Include member(s)';
+  const displayRuleCount = isIncl ? netRuleCount : ruleCount;
 
   document.getElementById('mem-toolbar-wrap').innerHTML = `
     <div class="mem-toolbar">
@@ -2113,20 +2270,24 @@ function renderMembersTable(){
         All <span class="mem-src-count">${totalCount}</span>
       </button>
       <button class="mem-src-btn ${memberSourceFilter==='rule'?'active':''}" onclick="setSourceFilter('rule')">
-        Included by rule <span class="mem-src-count">${ruleCount}</span>
+        ${isIncl?'Included by rule':'Excluded by rule'} <span class="mem-src-count">${displayRuleCount}</span>
       </button>
       <button class="mem-src-btn ${memberSourceFilter==='manual'?'active':''}" onclick="setSourceFilter('manual')">
         Manually ${isIncl?'included':'excluded'} <span class="mem-src-count">${manualCount}</span>
       </button>
     </div>`;
   updateMoveBtnState();
+  // #1: Restore focus and caret position in search input after re-render
+  if(memberSearchQ){
+    const si=document.getElementById('mem-search-input');
+    if(si){const len=si.value.length;si.focus();si.setSelectionRange(len,len);}
+  }
 
   // Decide what rows to show based on source filter
   if(memberSourceFilter === 'rule'){
-    // Show a representative "rule-matched members" placeholder table
-    renderRuleMatchedPlaceholder(rules, isIncl);
+    renderRuleMatchedPlaceholder(rules, isIncl, oppositeIds);
     document.getElementById('mem-footer').style.display = '';
-    document.getElementById('mem-pagination').innerHTML = buildPagination(ruleCount);
+    document.getElementById('mem-pagination').innerHTML = buildPagination(displayRuleCount);
     return;
   }
 
@@ -2171,7 +2332,8 @@ function renderMembersTable(){
     <table class="mem-tbl">
       <thead><tr>
         <th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()" style="cursor:pointer"></span></th>
-        <th>Name</th><th>Email</th><th>User type</th>
+        <th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th>
+        <th>Email</th><th>User type</th>
         <th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>
       </tr></thead>
       <tbody>${allDisplayRows}</tbody>
@@ -2192,46 +2354,54 @@ function buildPagination(total){
   return html;
 }
 
-// Render a "rule-matched" placeholder view (semi-transparent sample rows with rule badge)
-function renderRuleMatchedPlaceholder(rules, isIncl){
+// Render a "rule-matched" placeholder view — interactive rows, no By rule badge
+function renderRuleMatchedPlaceholder(rules, isIncl, oppositeIds){
+  oppositeIds = oppositeIds || new Set();
   if(!rules.length){
-    document.getElementById('mem-table-wrap').innerHTML=`
-      <div class="mem-empty">
-        <span class="material-icons">rule</span>
-        <div class="mem-empty-title">No ${isIncl?'inclusion':'exclusion'} rules</div>
-        <div class="mem-empty-sub">Add a rule above to automatically match members.</div>
-      </div>`;
+    document.getElementById('mem-table-wrap').innerHTML=
+      '<div class="mem-empty">' +
+        '<span class="material-icons">rule</span>' +
+        '<div class="mem-empty-title">No '+(isIncl?'inclusion':'exclusion')+' rules</div>' +
+        '<div class="mem-empty-sub">Add a rule above to automatically match members.</div>' +
+      '</div>';
     document.getElementById('mem-footer').style.display='none';
     return;
   }
-  // Show the actual sample pool rows with a "By rule" badge, greyed slightly
-  const samplePool = isIncl ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL;
-  const tbody = samplePool.map(m=>`
-    <tr style="opacity:.85">
-      <td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb"></span></td>
-      <td>${m.name}</td>
-      <td style="color:var(--color-text-subtext);font-size:14px">${m.email}</td>
-      <td><span class="type-chip-mem">${m.type}</span></td>
-      <td class="right">${m.grade||'—'}</td>
-      <td>${m.school}</td>
-      <td class="right">${m.gpa||'—'}</td>
-      <td style="width:60px;padding:10px 8px">
-        <span style="font-size:12px;color:var(--color-text-subtext);font-weight:600;white-space:nowrap">By rule</span>
-      </td>
-    </tr>`).join('');
-  document.getElementById('mem-table-wrap').innerHTML=`
-    <div style="overflow-x:auto">
-    <table class="mem-tbl">
-      <thead><tr>
-        <th style="width:40px;padding:12px 16px 12px 24px"></th>
-        <th>Name</th><th>Email</th><th>User type</th>
-        <th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>
-      </tr></thead>
-      <tbody>${tbody}</tbody>
-    </table></div>
-    <div style="padding:10px 24px;background:var(--color-bg-secondary);font-size:13px;color:var(--color-text-subtext);border-top:1px solid var(--color-border-sec)">
-      Showing a sample of rule-matched members. Total matched by rules: <strong>${rulesTotalCount(rules)}</strong>
-    </div>`;
+  const samplePool = (isIncl ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL)
+    .filter(m => !oppositeIds.has(m.id)); // #3: exclude overlapping members
+  const tab = isIncl ? 'included' : 'excluded';
+  const tbody = samplePool.map(function(m){
+    return '<tr>' +
+      '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
+      '<td>'+m.name+'</td>' +
+      '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
+      '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
+      '<td class="right">'+(m.grade||'—')+'</td>' +
+      '<td>'+m.school+'</td>' +
+      '<td class="right">'+(m.gpa||'—')+'</td>' +
+      '<td style="width:40px;padding:10px 12px">' +
+        '<div class="action-sm" data-id="'+m.id+'" data-tab="'+tab+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
+          '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
+        '</div>' +
+      '</td>' +
+    '</tr>';
+  }).join('');
+  const netTotal = rulesTotalCount(rules) - oppositeIds.size;
+  document.getElementById('mem-table-wrap').innerHTML=
+    '<div style="overflow-x:auto">' +
+    '<table class="mem-tbl">' +
+      '<thead><tr>' +
+        '<th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()" style="cursor:pointer"></span></th>' +
+        '<th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th>' +
+        '<th>Email</th><th>User type</th>' +
+        '<th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>' +
+      '</tr></thead>' +
+      '<tbody>'+tbody+'</tbody>' +
+    '</table></div>' +
+    '<div style="padding:10px 24px;background:var(--color-bg-secondary);font-size:13px;color:var(--color-text-subtext);border-top:1px solid var(--color-border-sec)">' +
+      'Showing a sample of '+(isIncl?'rule-matched':'rule-excluded')+' members. Total: <strong>'+Math.max(0,netTotal)+'</strong>' +
+    '</div>';
+  selectedCbs.forEach(function(id){const el=document.getElementById('cb-'+id);if(el)el.classList.add('checked');});
 }
 
 function renderManualRowsTable(rows, isIncl){
@@ -2256,7 +2426,8 @@ function renderManualRowsTable(rows, isIncl){
     '<table class="mem-tbl">' +
       '<thead><tr>' +
         '<th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()"></span></th>' +
-        '<th>Name</th><th>Email</th><th>User type</th>' +
+        '<th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th>' +
+        '<th>Email</th><th>User type</th>' +
         '<th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>' +
       '</tr></thead>' +
       '<tbody>'+tbody+'</tbody>' +
@@ -2267,7 +2438,7 @@ function renderManualRowsTable(rows, isIncl){
 function buildCombinedRows(rules, manualRows, isIncl){
   const samplePool = isIncl ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL;
 
-  // Rule-matched rows — fully interactive with checkboxes and move icons
+  // Rule-matched rows — interactive with checkboxes and move icons, no "By rule" badge
   const ruleRows = rules.length ? samplePool.map(m=>
     '<tr>' +
     '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
@@ -2306,6 +2477,16 @@ function buildCombinedRows(rules, manualRows, isIncl){
   return ruleRows + manualHtml;
 }
 
+// #6: Sort state for members table name column
+let memberSortAsc = true;
+function sortMembersName(){
+  memberSortAsc = !memberSortAsc;
+  // Sort the EDIT_INCLUDED_POOL / EDIT_EXCLUDED_POOL in place for display
+  const pool = membersTab==='included' ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL;
+  pool.sort((a,b)=> memberSortAsc ? a.name.localeCompare(b.name) : b.name.localeCompare(a.name));
+  renderMembersTable();
+}
+
 function updateMoveBtnState(){
   const btn=document.getElementById('move-btn');
   if(!btn)return;
@@ -2334,13 +2515,17 @@ function toggleAllCbs(){
 }
 function moveSingle(id,fromTab){
   if(fromTab==='included'){
+    // Remove from included, add to excluded
     inclMembers=inclMembers.filter(x=>x.id!==id);
     if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});
-    toast('1 member moved to Excluded');membersTab='included';
+    toast('1 member moved to Excluded');
+    membersTab='included';
   }else{
+    // Remove from excluded, add to included
     exclMembers=exclMembers.filter(x=>x.id!==id);
     if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});
-    toast('1 member moved to Included');membersTab='excluded';
+    toast('1 member moved to Included');
+    membersTab='excluded';
   }
   selectedCbs.clear();renderMembersCard();
 }
@@ -2348,11 +2533,19 @@ function moveSelected(fromTab){
   const ids=Array.from(selectedCbs);
   if(!ids.length){toast('Select at least one member first');return;}
   if(fromTab==='included'){
-    ids.forEach(id=>{inclMembers=inclMembers.filter(x=>x.id!==id);if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});});
-    toast(ids.length+' member(s) moved to Excluded');membersTab='included';
+    ids.forEach(id=>{
+      inclMembers=inclMembers.filter(x=>x.id!==id);
+      if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});
+    });
+    toast(ids.length+' member(s) moved to Excluded');
+    membersTab='included';
   }else{
-    ids.forEach(id=>{exclMembers=exclMembers.filter(x=>x.id!==id);if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});});
-    toast(ids.length+' member(s) moved to Included');membersTab='excluded';
+    ids.forEach(id=>{
+      exclMembers=exclMembers.filter(x=>x.id!==id);
+      if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});
+    });
+    toast(ids.length+' member(s) moved to Included');
+    membersTab='excluded';
   }
   selectedCbs.clear();renderMembersCard();
 }
@@ -2430,7 +2623,32 @@ function renderAmList(q){
 }
 function toggleAmCb(id){const el=document.getElementById('am-cb-'+id);if(_amSelected.has(id)){_amSelected.delete(id);if(el)el.classList.remove('checked');}else{_amSelected.add(id);if(el)el.classList.add('checked');}updateAmBtn();}
 function updateAmBtn(){const n=_amSelected.size,btn=document.getElementById('am-confirm-btn');btn.textContent=n>0?`Add ${n} member(s)`:'Add member(s)';btn.style.opacity=n===0?'0.5':'1';}
-function confirmAddMembers(){if(!_amSelected.size)return;const ids=Array.from(_amSelected);ids.forEach(id=>{const u=ALL_USERS.find(x=>x.id===id);if(u&&!allMembersPool.find(m=>m.id===id))allMembersPool.push({id:u.id,name:u.name,email:u.email,type:u.type,grade:u.grade,school:u.school,gpa:'—'});});if(_amTarget==='included'){ids.forEach(id=>{if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});});membersTab='included';toast(ids.length+' member(s) manually added to Included');}else{ids.forEach(id=>{if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});});membersTab='excluded';toast(ids.length+' member(s) manually added to Excluded');}closeAddMemModal();memberSourceFilter='manual';renderMembersCard();}
+function confirmAddMembers(){
+  if(!_amSelected.size)return;
+  const ids=Array.from(_amSelected);
+  // Ensure each user is in the pool for row data
+  ids.forEach(id=>{
+    const u=ALL_USERS.find(x=>x.id===id);
+    if(u&&!allMembersPool.find(m=>m.id===id))
+      allMembersPool.push({id:u.id,name:u.name,email:u.email,type:u.type,grade:u.grade,school:u.school,gpa:'—'});
+  });
+  if(_amTarget==='included'){
+    ids.forEach(id=>{
+      exclMembers=exclMembers.filter(x=>x.id!==id); // remove from excluded first
+      if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});
+    });
+    membersTab='included';
+    toast(ids.length+' member(s) manually added to Included');
+  }else{
+    ids.forEach(id=>{
+      inclMembers=inclMembers.filter(x=>x.id!==id); // remove from included first
+      if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});
+    });
+    membersTab='excluded';
+    toast(ids.length+' member(s) manually added to Excluded');
+  }
+  closeAddMemModal();memberSourceFilter='manual';renderMembersCard();
+}
 
 /* ═══════════════════════════════════════════
    STEP 1 HELPERS
@@ -2463,6 +2681,648 @@ document.addEventListener('keydown',e=>{
    INIT
    ═══════════════════════════════════════════ */
 renderTable();
+
+/* ═══════════════════════════════════════════
+   IDM VIEW
+   ═══════════════════════════════════════════ */
+const IDM_GROUPS = [
+  { name:'Classroom Teachers', email:'classroom_teachers@clever.academy', members:87,  types:['Mailing'],             managed:false },
+  { name:'Elementary school',  email:'elementary@clever.academy',          members:97,  types:['Mailing','Security'],  managed:false },
+  { name:'High school',        email:'high@clever.academy',                members:0,   types:['Mailing','Security'],  managed:false },
+  { name:'Middle school',      email:'middle@clever.academy',              members:34,  types:['Mailing','Security'],  managed:false },
+  { name:'Students',           email:'students@clever.academy',            members:0,   types:['Mailing','Security'],  managed:false },
+  { name:'Teachers aides',     email:'teachers@clever.academy',            members:31,  types:['Mailing','Security'],  managed:false },
+];
+let idmSelectedIds = new Set();
+let _idmAssignFilter = '';
+
+function openIDM() {
+  ['view-overview','view-details','view-wizard','view-step2','view-idm-assign'].forEach(id => {
+    document.getElementById(id).classList.remove('active');
+  });
+  document.getElementById('view-idm').classList.add('active');
+  idmSelectedIds.clear();
+  renderIDMTable(IDM_GROUPS);
+}
+
+function goBackFromIDM() {
+  document.getElementById('view-idm').classList.remove('active');
+  document.getElementById('view-overview').classList.add('active');
+}
+
+function openIDMAssign() {
+  const managed = IDM_GROUPS.filter(g => g.managed);
+  if (!managed.length) {
+    toast('Please select at least one group to manage');
+    return;
+  }
+  document.getElementById('view-idm').classList.remove('active');
+  document.getElementById('view-idm-assign').classList.add('active');
+  // Reset warning banner
+  document.getElementById('idm-warn-banner').style.display = '';
+  _idmAssignFilter = '';
+  _idmAssignMode = 'simple';
+  _idmAutoMatched = false;
+  // Reset auto-match button to greyed state
+  var btn = document.getElementById('btn-auto-match');
+  if (btn) {
+    btn.disabled = true;
+    btn.style.background = 'var(--color-bg-secondary)';
+    btn.style.borderColor = 'var(--color-border-sec)';
+    btn.style.color = 'var(--color-text-subtext)';
+    btn.style.cursor = 'not-allowed';
+    btn.style.opacity = '.7';
+  }
+  var undo = document.getElementById('btn-undo-match');
+  if (undo) undo.style.display = 'none';
+  IDM_GROUPS.forEach(function(g) { g.matched = null; });
+  renderIDMAssignTable(managed);
+}
+
+function closeIDMAssign() {
+  document.getElementById('view-idm-assign').classList.remove('active');
+  document.getElementById('view-idm').classList.add('active');
+}
+
+function openWizardFromIDM() {
+  // Navigate to the User Groups overview page
+  document.getElementById('view-idm-assign').classList.remove('active');
+  document.getElementById('view-overview').classList.add('active');
+}
+
+function filterIDMGroups(q) {
+  const filtered = q
+    ? IDM_GROUPS.filter(g => g.name.toLowerCase().includes(q.toLowerCase()) || g.email.toLowerCase().includes(q.toLowerCase()))
+    : IDM_GROUPS;
+  renderIDMTable(filtered);
+}
+
+function filterIDMAssign(q) {
+  _idmAssignFilter = q.toLowerCase();
+  const managed = IDM_GROUPS.filter(g => g.managed);
+  const filtered = _idmAssignFilter
+    ? managed.filter(g => g.name.toLowerCase().includes(_idmAssignFilter) || g.email.toLowerCase().includes(_idmAssignFilter))
+    : managed;
+  renderIDMAssignTable(filtered);
+}
+
+function toggleIDMAll() {
+  const allManaged = IDM_GROUPS.every(g => g.managed);
+  IDM_GROUPS.forEach(g => { g.managed = !allManaged; });
+  renderIDMTable(IDM_GROUPS);
+}
+
+function toggleIDMRow(email) {
+  const g = IDM_GROUPS.find(x => x.email === email);
+  if (g) g.managed = !g.managed;
+  renderIDMTable(IDM_GROUPS);
+}
+
+function removeIDMAssignRow(email) {
+  const g = IDM_GROUPS.find(x => x.email === email);
+  if (g) g.managed = false;
+  const managed = IDM_GROUPS.filter(x => x.managed);
+  if (!managed.length) {
+    closeIDMAssign();
+    toast('All groups removed — returning to selection');
+    return;
+  }
+  renderIDMAssignTable(managed);
+}
+
+function renderIDMTable(groups) {
+  const tbody = document.getElementById('idm-groups-tbody');
+  if (!tbody) return;
+  const managedCount = IDM_GROUPS.filter(g => g.managed).length;
+  const allManaged = IDM_GROUPS.length > 0 && IDM_GROUPS.every(g => g.managed);
+  const allCb = document.getElementById('idm-cb-all');
+  if (allCb) allCb.classList.toggle('checked', allManaged);
+  // Update selection count bar if present
+  const countEl = document.getElementById('idm-select-count');
+  if (countEl) countEl.textContent = managedCount + ' of ' + IDM_GROUPS.length + ' selected';
+
+  tbody.innerHTML = groups.map(function(g) {
+    const cbId = 'idm-cb-' + g.email.replace(/[@.]/g, '_');
+    const typesHtml = g.types.map(function(t) {
+      const icon = t === 'Mailing' ? 'email' : 'lock';
+      return '<div class="idm-type-item"><span class="material-icons">' + icon + '</span>' + t + '</div>';
+    }).join('');
+    const badgeClass = g.managed ? 'managed' : 'not-managed';
+    const badgeText = g.managed ? 'Will be managed' : 'Not managed';
+    return '<tr>' +
+      '<td style="width:40px;padding:10px 16px">' +
+        '<span class="ucb ' + (g.managed ? 'checked' : '') + '" id="' + cbId + '" data-email="' + g.email + '" onclick="toggleIDMRow(this.dataset.email)"></span>' +
+      '</td>' +
+      '<td style="font-weight:600;color:var(--color-text-header)">' + g.name + '</td>' +
+      '<td><span class="idm-managed-badge ' + badgeClass + '">' + badgeText + '</span></td>' +
+      '<td style="color:var(--color-text-subtext)">' + g.email + '</td>' +
+      '<td class="right">' + g.members + '</td>' +
+      '<td><div class="idm-group-type">' + typesHtml + '</div></td>' +
+    '</tr>';
+  }).join('');
+
+  // Update count row in header
+  const foundEl = document.querySelector('#view-idm .idm-found-count');
+  if (foundEl) {
+    const sel = IDM_GROUPS.filter(g => g.managed).length;
+    foundEl.innerHTML = '214 Google Groups found' + (sel > 0 ? ' &nbsp;<span style="font-size:14px;font-weight:600;color:var(--color-text-link);">' + sel + ' of ' + IDM_GROUPS.length + ' selected</span>' : '');
+  }
+}
+
+// ── IDM Clever Groups Dropdown ──────────────────────────────
+// All Clever group names available for selection
+function getCleverGroupOptions() {
+  return GROUPS.map(function(g) { return g.name; });
+}
+
+var _idmDropdownEmail = null; // which row's dropdown is open
+
+function openIDMDropdown(el, email) {
+  // Close any existing
+  closeIDMDropdown();
+  _idmDropdownEmail = email;
+
+  var group = IDM_GROUPS.find(function(g) { return g.email === email; });
+  var currentMatch = group ? group.matched : null;
+  var options = getCleverGroupOptions();
+
+  // Create overlay to catch outside clicks
+  var overlay = document.createElement('div');
+  overlay.className = 'idm-dropdown-overlay';
+  overlay.id = 'idm-dd-overlay';
+  overlay.onclick = closeIDMDropdown;
+
+  // Create menu
+  var menu = document.createElement('div');
+  menu.className = 'idm-dropdown-menu';
+  menu.id = 'idm-dd-menu';
+
+  options.forEach(function(name) {
+    var item = document.createElement('div');
+    item.className = 'idm-dropdown-item' + (currentMatch === name ? ' selected' : '');
+    item.innerHTML = (currentMatch === name ? '<span class="material-icons">check</span>' : '<span style="width:18px;display:inline-block"></span>') + name;
+    item.setAttribute('data-email', email);
+    item.setAttribute('data-name', name);
+    item.onclick = function(e) {
+      e.stopPropagation();
+      selectIDMGroup(email, name);
+    };
+    menu.appendChild(item);
+  });
+
+  // Position the menu below the trigger element
+  var rect = el.getBoundingClientRect();
+  menu.style.position = 'fixed';
+  menu.style.top = (rect.bottom + 4) + 'px';
+  menu.style.left = rect.left + 'px';
+  menu.style.width = rect.width + 'px';
+
+  overlay.appendChild(menu);
+  document.body.appendChild(overlay);
+}
+
+function closeIDMDropdown() {
+  var el = document.getElementById('idm-dd-overlay');
+  if (el) el.remove();
+  _idmDropdownEmail = null;
+}
+
+function selectIDMGroup(email, name) {
+  closeIDMDropdown();
+  var group = IDM_GROUPS.find(function(g) { return g.email === email; });
+  if (!group) return;
+  group.matched = name;
+  // Recount matched
+  var managed = IDM_GROUPS.filter(function(g) { return g.managed; });
+  var matchCount = managed.filter(function(g) { return g.matched && g.matched !== 'error'; }).length;
+  var countEl = document.getElementById('idm-assign-count');
+  if (countEl) countEl.textContent = matchCount + ' of ' + managed.length + ' groups managed';
+  renderIDMAssignTable(managed);
+}
+let _idmAssignMode = 'simple';
+let _idmAutoMatched = false;
+
+// Clever groups data for matching (name → preview info)
+const CLEVER_GROUP_PREVIEWS = {
+  'Classroom Teachers':    { desc: 'All teaching staff acro...', members: 94 },
+  'Honor Roll Students':   { desc: 'Students on honor roll...', members: 42 },
+  'Tech teachers':         { desc: 'Technology department...', members: 18 },
+  'Elementary school':     { desc: 'All students, teachers and staff ...', members: 88 },
+  'Middle school':         { desc: 'All students, teachers...', members: 33 },
+  'Digital coaches':       { desc: 'Digital learning coaches...', members: 12 },
+};
+
+function refreshIDMAssign() {
+  _idmAssignMode = 'dropdown';
+  _idmAutoMatched = false;
+  // Enable auto-match button
+  var btn = document.getElementById('btn-auto-match');
+  if (btn) {
+    btn.disabled = false;
+    btn.style.background = 'var(--color-bg-brand)';
+    btn.style.borderColor = 'var(--color-bg-brand)';
+    btn.style.color = '#fff';
+    btn.style.cursor = 'pointer';
+    btn.style.opacity = '1';
+  }
+  // Hide undo
+  var undo = document.getElementById('btn-undo-match');
+  if (undo) undo.style.display = 'none';
+  // Reset group match state
+  IDM_GROUPS.forEach(function(g) { g.matched = null; });
+  var managed = IDM_GROUPS.filter(function(g) { return g.managed; });
+  renderIDMAssignTable(managed);
+}
+
+function runAutoMatch() {
+  if (_idmAutoMatched) return;
+  _idmAutoMatched = true;
+  var matchCount = 0;
+  var managed = IDM_GROUPS.filter(function(g) { return g.managed; });
+  managed.forEach(function(g) {
+    if (CLEVER_GROUP_PREVIEWS[g.name]) {
+      g.matched = g.name; // matched by exact name
+      matchCount++;
+    } else {
+      g.matched = 'error';
+    }
+  });
+  // Disable auto-match, show undo
+  var btn = document.getElementById('btn-auto-match');
+  if (btn) {
+    btn.disabled = true;
+    btn.style.background = 'var(--color-bg-secondary)';
+    btn.style.borderColor = 'var(--color-border-sec)';
+    btn.style.color = 'var(--color-text-subtext)';
+    btn.style.cursor = 'not-allowed';
+    btn.style.opacity = '.7';
+  }
+  var undo = document.getElementById('btn-undo-match');
+  if (undo) undo.style.display = '';
+  // Update count
+  var countEl = document.getElementById('idm-assign-count');
+  if (countEl) countEl.textContent = matchCount + ' of ' + managed.length + ' groups managed';
+  renderIDMAssignTable(managed);
+}
+
+function undoAutoMatch() {
+  _idmAutoMatched = false;
+  IDM_GROUPS.forEach(function(g) { g.matched = null; });
+  // Re-enable auto-match
+  var btn = document.getElementById('btn-auto-match');
+  if (btn) {
+    btn.disabled = false;
+    btn.style.background = 'var(--color-bg-brand)';
+    btn.style.borderColor = 'var(--color-bg-brand)';
+    btn.style.color = '#fff';
+    btn.style.cursor = 'pointer';
+    btn.style.opacity = '1';
+  }
+  var undo = document.getElementById('btn-undo-match');
+  if (undo) undo.style.display = 'none';
+  // Reset count
+  var managed = IDM_GROUPS.filter(function(g) { return g.managed; });
+  var countEl = document.getElementById('idm-assign-count');
+  if (countEl) countEl.textContent = '0 of ' + managed.length + ' groups managed';
+  renderIDMAssignTable(managed);
+}
+
+function renderIDMAssignTable(groups) {
+  var tbody = document.getElementById('idm-assign-tbody');
+  if (!tbody) return;
+  var managedAll = IDM_GROUPS.filter(function(g) { return g.managed; });
+  var countEl = document.getElementById('idm-assign-count');
+
+  if (_idmAssignMode === 'dropdown') {
+    // After refresh: show dropdown selectors per row
+    var matchedCount = managedAll.filter(function(g) { return g.matched && g.matched !== 'error'; }).length;
+    if (countEl && !_idmAutoMatched) countEl.textContent = '0 of ' + managedAll.length + ' groups managed';
+
+    tbody.innerHTML = groups.map(function(g) {
+      var isError = g.matched === 'error';
+      var isMatched = g.matched && g.matched !== 'error';
+      var preview = isMatched ? CLEVER_GROUP_PREVIEWS[g.matched] : null;
+
+      // Dropdown cell
+      var dropdownHtml;
+      if (isError) {
+        dropdownHtml = '<div class="idm-sel-wrap">' +
+          '<div class="idm-sel-label error">Label text</div>' +
+          '<div class="idm-sel-input error" data-email="' + g.email + '" onclick="openIDMDropdown(this,this.dataset.email)">' +
+            '<span class="sel-text placeholder">No group found</span>' +
+            '<span class="material-icons err-icon" style="font-size:18px;color:#cc2f2f">error</span>' +
+            '<span class="material-icons" style="font-size:20px;color:var(--color-text-subtext)">keyboard_arrow_down</span>' +
+          '</div>' +
+          '<div class="idm-sel-error">We couldn\'t find any Clever groups that matched your destination group name exactly.</div>' +
+        '</div>';
+      } else if (isMatched) {
+        dropdownHtml = '<div class="idm-sel-wrap">' +
+          '<div class="idm-sel-label">Label text</div>' +
+          '<div class="idm-sel-input" data-email="' + g.email + '" onclick="openIDMDropdown(this,this.dataset.email)">' +
+            '<span class="sel-text">' + g.matched + '</span>' +
+            '<span class="material-icons">keyboard_arrow_down</span>' +
+          '</div>' +
+        '</div>';
+      } else {
+        dropdownHtml = '<div class="idm-sel-wrap">' +
+          '<div class="idm-sel-label">Label text</div>' +
+          '<div class="idm-sel-input" data-email="' + g.email + '" onclick="openIDMDropdown(this,this.dataset.email)">' +
+            '<span class="sel-text placeholder">Placeholder text</span>' +
+            '<span class="material-icons">keyboard_arrow_down</span>' +
+          '</div>' +
+        '</div>';
+      }
+
+      // Preview cell
+      var previewHtml;
+      if (preview) {
+        previewHtml = '<div class="idm-preview-name">' + g.matched + '</div>' +
+          '<div class="idm-preview-desc">' + preview.desc + '</div>' +
+          '<div class="idm-preview-count">' + preview.members + ' members</div>';
+      } else {
+        previewHtml = '<div class="idm-dash"></div>';
+      }
+
+      return '<tr>' +
+        '<td>' +
+          '<div class="idm-assign-row-google">' + g.name + '</div>' +
+          '<div class="idm-assign-row-sub">' + g.email.substring(0, 30) + (g.email.length > 30 ? '...' : '') + '</div>' +
+          '<div class="idm-assign-row-sub">' + g.members + ' member' + (g.members !== 1 ? 's' : '') + '</div>' +
+        '</td>' +
+        '<td class="idm-arrow-cell"><span class="material-icons" style="color:var(--color-text-body)">arrow_forward</span></td>' +
+        '<td style="padding:12px 16px">' + dropdownHtml + '</td>' +
+        '<td style="padding:12px 16px">' + previewHtml + '</td>' +
+        '<td style="text-align:center">' +
+          '<div class="idm-remove-btn" data-email="' + g.email + '" onclick="removeIDMAssignRow(this.dataset.email)">' +
+            '<span class="material-icons">cancel</span>' +
+          '</div>' +
+        '</td>' +
+      '</tr>';
+    }).join('');
+
+  } else {
+    // Simple mode (before refresh): show "No Clever Groups Found" + create link
+    if (countEl) countEl.textContent = managedAll.length + ' of 4 groups managed';
+
+    tbody.innerHTML = groups.map(function(g) {
+      return '<tr>' +
+        '<td>' +
+          '<div class="idm-assign-row-google">' + g.name + '</div>' +
+          '<div class="idm-assign-row-sub">' + g.email.substring(0, 30) + (g.email.length > 30 ? '...' : '') + '</div>' +
+          '<div class="idm-assign-row-sub">' + g.members + ' member' + (g.members !== 1 ? 's' : '') + '</div>' +
+        '</td>' +
+        '<td class="idm-arrow-cell"><span class="material-icons" style="color:var(--color-text-body)">arrow_forward</span></td>' +
+        '<td style="color:var(--color-text-subtext);font-size:16px">No Clever Groups Found</td>' +
+        '<td>' +
+          '<div class="idm-create-link" onclick="openWizardFromIDM()">' +
+            'Create Clever Group <span class="material-icons">open_in_new</span>' +
+          '</div>' +
+        '</td>' +
+        '<td style="text-align:center">' +
+          '<div class="idm-remove-btn" data-email="' + g.email + '" onclick="removeIDMAssignRow(this.dataset.email)">' +
+            '<span class="material-icons">cancel</span>' +
+          '</div>' +
+        '</td>' +
+      '</tr>';
+    }).join('');
+  }
+}
 </script>
-</body>
-</html>
+
+<!-- ═══════════════════════════════════════
+     VIEW — IDM CONFIGURE GROUPS
+     ═══════════════════════════════════════ -->
+<div class="view" id="view-idm">
+  <div class="idm-hdr">
+    <div class="idm-hdr-back" onclick="goBackFromIDM()"><span class="material-icons">arrow_back</span>Back</div>
+    <div class="idm-hdr-sep"></div>
+    <div class="idm-hdr-title">Configure groups</div>
+  </div>
+  <div class="idm-view">
+    <div class="idm-sidebar">
+      <div class="idm-stepper">
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Connect to Google</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select your IDM management level</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select users</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select login credentials</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Organize OUs</div></div>
+        <div class="idm-step"><div class="idm-step-icon active">6</div><div class="idm-step-label active">Configure Groups</div></div>
+        <div class="idm-step"><div class="idm-step-icon upcoming">7</div><div class="idm-step-label">Summary</div></div>
+        <div class="idm-step"><div class="idm-step-icon upcoming">8</div><div class="idm-step-label">Preview and provision</div></div>
+      </div>
+      <div class="idm-help">
+        <div class="idm-help-item">
+          <span class="material-icons">feed</span>
+          <div><div class="idm-help-title">Configuration guide</div><div class="idm-help-sub">Open help article</div></div>
+        </div>
+        <div class="idm-help-item">
+          <span class="material-icons">laptop_chromebook</span>
+          <div><div class="idm-help-title">Clickable tutorial</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="idm-content">
+      <div class="idm-back-link" onclick="toast('Back to all user types — out of scope')">
+        <span class="material-icons">arrow_back</span>Back to all user types
+      </div>
+      <div class="idm-page-title">Select Student groups</div>
+      <div class="idm-page-desc">Select the groups you want Clever IDM to manage. In the next step, you will create membership rules for these groups, which Clever IDM will use to add or remove students from your managed groups. Up to 6,000 groups will be visible below for you to select. If you have more than 6,000 groups, reach out to <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5a33372a363f373f342e3b2e3335341a39363f2c3f2874393537">[email&#160;protected]</a> for support.</div>
+      <div class="idm-card">
+        <div class="idm-card-hdr">
+          <div class="idm-found-count">214 Google Groups found</div>
+          <div class="idm-search-wrap">
+            <span class="material-icons">search</span>
+            <input type="text" placeholder="Search" oninput="filterIDMGroups(this.value)">
+          </div>
+        </div>
+        <div class="idm-filter-bar">
+          <div class="idm-filter-group">
+            <div class="idm-filter-label">Property</div>
+            <select class="idm-filter-sel"><option>First property as def...</option><option>Group name</option><option>Email</option><option>Members</option></select>
+          </div>
+          <div class="idm-filter-group">
+            <div class="idm-filter-label">Operator</div>
+            <select class="idm-filter-sel"><option>Equals</option><option>Contains</option><option>Does not equal</option></select>
+          </div>
+          <div class="idm-filter-group">
+            <div class="idm-filter-label">Value</div>
+            <select class="idm-filter-sel" style="min-width:200px"><option>Enter filter value...</option></select>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;margin-top:20px">
+            <div class="idm-hdr-sep" style="height:32px"></div>
+            <span class="material-icons" style="color:var(--color-text-subtext);cursor:pointer;font-size:20px">delete</span>
+          </div>
+          <div style="margin-top:20px;margin-left:8px">
+            <div class="idm-add-filter" onclick="toast('Add filter — out of scope')">
+              <span class="material-icons">add_circle_outline</span>Add filter
+            </div>
+          </div>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="idm-tbl" id="idm-groups-tbl">
+            <thead>
+              <tr>
+                <th style="width:40px;padding:12px 16px"><span class="ucb" id="idm-cb-all" onclick="toggleIDMAll()" style="cursor:pointer"></span></th>
+                <th><button class="sort-btn" style="font-size:16px;font-weight:600">Group name <span class="material-icons">unfold_more</span></button></th>
+                <th>Managed by Clever?</th>
+                <th>Group email address</th>
+                <th class="right">Number of members</th>
+                <th>Group type</th>
+              </tr>
+            </thead>
+            <tbody id="idm-groups-tbody"></tbody>
+          </table>
+        </div>
+        <div class="idm-tbl-footer">
+          <select class="idm-filter-sel" style="min-width:140px"><option>Show 25 rows</option><option>Show 10 rows</option><option>Show 50 rows</option></select>
+          <div class="mem-pagination">
+            <button class="pg-p">1</button>
+            <button class="pg-p active">2</button>
+            <button class="pg-p">3</button>
+            <button class="pg-p">4</button>
+            <button class="pg-p">5</button>
+            <button class="pg-p dots">...</button>
+            <button class="pg-p">12</button>
+            <button class="pg-p">›</button>
+          </div>
+        </div>
+      </div>
+            <div class="idm-cta-bar">
+        <button class="btn-idm-cancel" onclick="goBackFromIDM()">Cancel</button>
+        <button class="btn-idm-assign" onclick="openIDMAssign()">Assign Google Groups to Clever Groups</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     VIEW — IDM ASSIGN GROUPS
+     ═══════════════════════════════════════ -->
+<div class="view" id="view-idm-assign">
+  <div class="idm-hdr">
+    <div class="idm-hdr-back" onclick="closeIDMAssign()"><span class="material-icons">arrow_back</span>Back</div>
+    <div class="idm-hdr-sep"></div>
+    <div class="idm-hdr-title">Configure groups</div>
+  </div>
+  <div class="idm-view">
+    <div class="idm-sidebar">
+      <div class="idm-stepper">
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Connect to Google</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select your IDM management level</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select users</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select login credentials</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Organize OUs</div></div>
+        <div class="idm-step"><div class="idm-step-icon active">6</div><div class="idm-step-label active">Configure Groups</div></div>
+        <div class="idm-step"><div class="idm-step-icon upcoming">7</div><div class="idm-step-label">Summary</div></div>
+        <div class="idm-step"><div class="idm-step-icon upcoming">8</div><div class="idm-step-label">Preview and provision</div></div>
+      </div>
+      <div class="idm-help">
+        <div class="idm-help-item">
+          <span class="material-icons">feed</span>
+          <div><div class="idm-help-title">Configuration guide</div><div class="idm-help-sub">Open help article</div></div>
+        </div>
+        <div class="idm-help-item">
+          <span class="material-icons">laptop_chromebook</span>
+          <div><div class="idm-help-title">Clickable tutorial</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="idm-content">
+      <!-- Back link -->
+      <div class="idm-back-link" onclick="closeIDMAssign()">
+        <span class="material-icons">arrow_back</span>Back to Select Student Groups
+      </div>
+      <div class="idm-page-title">Assign Google Groups to Clever Groups</div>
+      <div class="idm-page-desc">Select the groups you want Clever IDM to manage. In the next step, you will create membership rules for these groups, which Clever IDM will use to add or remove students from your managed groups. Up to 6,000 groups will be visible below for you to select. If you have more than 6,000 groups, reach out to <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="50393d203c353d353e243124393f3e10333c352635227e333f3d">[email&#160;protected]</a> for support.</div>
+
+      <!-- Warning alert -->
+      <div class="idm-alert-warn" id="idm-warn-banner">
+        <div class="idm-alert-icon"><span class="material-icons" style="color:#b45309;font-size:20px">warning</span></div>
+        <div class="idm-alert-body">
+          <div class="idm-alert-title">It looks like you haven't created any Clever Groups yet</div>
+          <div class="idm-alert-text">To manage your external groups in Clever, you'll first need to create Clever Groups, which can be used for IDM groups as well as RBAC, Application sharing, MFA and more.</div>
+          <div class="idm-alert-btns">
+            <button class="btn-idm-assign" style="height:32px;font-size:14px;padding:0 16px;display:flex;align-items:center;gap:6px" onclick="openWizardFromIDM()">
+              <span class="material-icons" style="font-size:16px">open_in_new</span>Create Clever Groups
+            </button>
+            <button class="btn-idm-link" onclick="toast('Learn more — out of scope')">Learn more about Clever Groups</button>
+          </div>
+        </div>
+        <div class="idm-alert-close" onclick="document.getElementById('idm-warn-banner').style.display='none'">
+          <span class="material-icons" style="font-size:18px;color:var(--color-text-subtext);cursor:pointer">close</span>
+        </div>
+      </div>
+
+      <!-- Auto-match banner -->
+      <div class="idm-card" style="margin-bottom:0;border-radius:var(--r-md)">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px">
+          <div style="display:flex;align-items:center;gap:14px">
+            <div style="width:40px;height:40px;border-radius:10px;background:#f3e8ff;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+              <span class="material-icons" style="color:#7c3aed;font-size:20px">auto_awesome</span>
+            </div>
+            <div>
+              <div style="font-size:16px;font-weight:600;color:var(--color-text-header)">Auto-match groups by name</div>
+              <div style="font-size:16px;color:var(--color-text-body)">Automatically assign Google groups to Clever user groups when their names match exactly</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px">
+            <button id="btn-auto-match" class="btn-idm-cancel" style="background:var(--color-bg-secondary);border-color:var(--color-border-sec);color:var(--color-text-subtext);cursor:not-allowed;opacity:.7" disabled onclick="runAutoMatch()">Auto-match groups</button>
+            <span id="btn-undo-match" style="display:none;font-size:16px;font-weight:600;color:var(--color-text-link);cursor:pointer" onclick="undoAutoMatch()">Undo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Assignment table -->
+      <div class="idm-card" style="margin-top:16px">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px 16px">
+          <div style="font-size:20px;font-weight:600;color:var(--color-text-header)" id="idm-assign-count">0 of 4 groups managed</div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="idm-search-wrap" style="width:280px">
+              <span class="material-icons">search</span>
+              <input type="text" placeholder="Search for a Google Group" oninput="filterIDMAssign(this.value)">
+            </div>
+            <button id="btn-idm-refresh" class="btn-idm-cancel" style="display:flex;align-items:center;gap:6px;height:40px;padding:0 14px;font-size:14px" onclick="refreshIDMAssign()" title="Refresh — load dropdown selectors">
+              <span class="material-icons" style="font-size:18px">refresh</span>
+            </button>
+          </div>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="idm-tbl" id="idm-assign-tbl">
+            <thead id="idm-assign-thead">
+              <tr>
+                <th style="min-width:220px">
+                  <div style="display:flex;align-items:center;gap:8px">
+                    <span style="font-size:18px;color:#4285f4;font-weight:700;font-family:sans-serif">G</span>
+                    Selected Google Groups
+                    <span class="material-icons" style="font-size:16px;color:var(--color-text-subtext)">unfold_more</span>
+                  </div>
+                </th>
+                <th style="width:100px;text-align:center">Managed by</th>
+                <th id="idm-th-clever" style="min-width:240px">
+                  <div style="display:flex;align-items:center;gap:8px">
+                    <span style="width:20px;height:20px;background:var(--color-bg-brand);border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-weight:700;flex-shrink:0">C</span>
+                    Selected Clever Groups
+                    <span class="material-icons" style="font-size:16px;color:var(--color-text-subtext)">unfold_more</span>
+                  </div>
+                </th>
+                <th>Clever Groups preview</th>
+                <th id="idm-th-action" style="width:80px;text-align:center">Unmanage</th>
+              </tr>
+            </thead>
+            <tbody id="idm-assign-tbody"></tbody>
+          </table>
+        </div>
+        <div class="idm-tbl-footer">
+          <select class="idm-filter-sel" style="min-width:140px"><option>Show 25 rows</option><option>Show 10 rows</option><option>Show 50 rows</option></select>
+          <div class="mem-pagination">
+            <button class="pg-p">1</button><button class="pg-p active">2</button><button class="pg-p">3</button>
+            <button class="pg-p">4</button><button class="pg-p">5</button><button class="pg-p dots">...</button>
+            <button class="pg-p">12</button><button class="pg-p">›</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="idm-cta-bar">
+        <button class="btn-idm-cancel" onclick="closeIDMAssign()">Back</button>
+        <button class="btn-
