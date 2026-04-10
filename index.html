@@ -146,21 +146,17 @@ td.right{text-align:right}
 .date-row{display:flex;align-items:center;gap:8px}
 .date-input{border:1px solid var(--color-border-input);border-radius:var(--r-sm);padding:8px 12px;font-family:var(--font);font-size:16px;background:#fff;width:152px}
 
-/* ═══════════════════════════════════
+/* ═══════════════════════════════════════════
    GROUP DETAILS VIEW
-   ═══════════════════════════════════ */
+   ═══════════════════════════════════════════ */
 .det-main{flex:1;display:flex;flex-direction:column;overflow:hidden}
 .det-top-bar{background:#fff;padding:0 64px;flex-shrink:0;border-bottom:1px solid var(--color-border-card)}
-
-/* breadcrumb */
 .det-breadcrumb{display:flex;align-items:center;gap:8px;padding-top:24px;margin-bottom:8px}
 .det-back{display:flex;align-items:center;gap:6px;color:var(--color-text-link);font-size:16px;font-weight:600;cursor:pointer}
 .det-back .material-icons{font-size:16px}
 .det-back:hover{color:var(--color-bg-brand-hov)}
 .det-bc-sep{color:var(--color-text-subtext);font-size:16px}
 .det-bc-cur{font-size:16px;color:var(--color-text-subtext)}
-
-/* group title row */
 .det-title-row{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:6px}
 .det-title-left{display:flex;align-items:center;gap:10px}
 .det-title{font-size:32px;font-weight:600;color:var(--color-text-header);letter-spacing:-.3px;line-height:40px}
@@ -168,12 +164,8 @@ td.right{text-align:right}
 .det-info-btn .material-icons{font-size:20px}
 .det-info-btn:hover{color:var(--color-text-link)}
 .det-action-row{display:flex;align-items:center;gap:12px;padding-bottom:2px}
-
-/* meta row */
 .det-meta{display:flex;align-items:center;gap:24px;padding-bottom:16px;font-size:14px;color:var(--color-text-subtext)}
 .det-meta span{white-space:nowrap}
-
-/* details tabs */
 .det-tab-bar{display:flex;align-items:flex-end;border-bottom:3px solid var(--color-border-card)}
 .det-tab{display:flex;align-items:center;gap:8px;padding:8px;cursor:pointer;font-size:20px;font-weight:600;color:var(--color-text-subtext);border-bottom:3px solid transparent;margin-bottom:-3px;letter-spacing:-.2px;white-space:nowrap}
 .det-tab:hover{color:var(--color-text-header)}
@@ -181,19 +173,13 @@ td.right{text-align:right}
 .det-tab-count{font-size:16px;font-weight:600;padding:2px 12px;border-radius:100px;line-height:24px}
 .det-tab.selected .det-tab-count{background:var(--color-bg-info-light);color:var(--color-text-link)}
 .det-tab:not(.selected) .det-tab-count{background:var(--color-bg-disabled);color:var(--color-text-body)}
-
-/* details content area */
 .det-content{flex:1;overflow-y:auto;background:#fff}
 .det-content-inner{padding:28px 64px 48px}
-
-/* stats bar */
 .det-stats{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
 .det-stats-left{display:flex;gap:48px}
 .det-stat{display:flex;flex-direction:column;gap:4px}
 .det-stat-label{font-size:14px;color:var(--color-text-subtext);font-weight:600}
 .det-stat-value{font-size:32px;font-weight:600;color:var(--color-text-header);letter-spacing:-.2px;line-height:40px}
-
-/* members table in details */
 .det-tbl-wrap{border:2px solid var(--color-border-card);border-radius:var(--r-md);overflow:hidden}
 .det-tbl-wrap table{width:100%;border-collapse:collapse}
 .det-tbl-wrap thead th{background:var(--color-bg-secondary);border-top:1px solid var(--color-border-sec);padding:12px 24px;text-align:left;font-size:16px;font-weight:600;color:var(--color-text-header);white-space:nowrap}
@@ -208,8 +194,6 @@ td.right{text-align:right}
 .tc-student{background:#e0b9ff;color:var(--color-text-header)}
 .tc-teacher{background:#b8ebd5;color:var(--color-text-header)}
 .tc-staff{background:var(--color-bg-disabled);color:var(--color-text-header)}
-
-/* info tooltip panel */
 .info-panel{position:absolute;background:#fff;border:2px solid var(--color-border-card);border-radius:var(--r-md);box-shadow:0 4px 16px rgba(60,64,79,.18);padding:20px 24px;z-index:300;min-width:320px;display:none}
 .info-panel.open{display:block}
 .info-panel-title{font-size:14px;font-weight:600;color:var(--color-text-subtext);margin-bottom:8px;text-transform:uppercase;letter-spacing:.04em}
@@ -217,14 +201,10 @@ td.right{text-align:right}
 .info-row:last-child{margin-bottom:0}
 .info-row-label{font-size:14px;color:var(--color-text-subtext)}
 .info-row-val{font-size:16px;color:var(--color-text-body);font-weight:600}
-
-/* empty state for tabs */
 .tab-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px 24px;text-align:center;gap:12px}
 .tab-empty .material-icons{font-size:48px;color:var(--color-text-subtext)}
 .tab-empty-title{font-size:18px;font-weight:600;color:var(--color-text-header)}
 .tab-empty-sub{font-size:14px;color:var(--color-text-subtext);max-width:360px}
-
-/* applications tab */
 .app-card-grid{display:flex;flex-direction:column;gap:0;border:2px solid var(--color-border-card);border-radius:var(--r-md);overflow:hidden}
 .app-card-row{display:flex;align-items:center;padding:16px 24px;border-bottom:1px solid var(--color-border-sec);gap:16px;transition:background .1s}
 .app-card-row:last-child{border-bottom:none}
@@ -235,11 +215,9 @@ td.right{text-align:right}
 .app-name{font-size:16px;font-weight:600;color:var(--color-text-header)}
 .app-type{font-size:14px;color:var(--color-text-subtext)}
 .app-status{flex-shrink:0}
-
-/* groups tab - nested groups table */
 .nested-group-chip{background:var(--color-bg-info-light);color:var(--color-text-link);font-size:14px;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap}
 
-/* delete modal */
+/* ── DELETE MODAL ── */
 .modal-overlay{position:fixed;inset:0;background:rgba(60,64,79,.45);z-index:2000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .2s}
 .modal-overlay.open{opacity:1;pointer-events:all}
 .modal-box{background:#fff;border-radius:var(--r-md);box-shadow:0 4px 12px rgba(60,64,79,.3);display:flex;flex-direction:column;max-height:92vh;transform:translateY(10px);transition:transform .2s;overflow:hidden}
@@ -254,8 +232,6 @@ td.right{text-align:right}
 .modal-divider{height:1px;background:var(--color-border-card);flex-shrink:0}
 .modal-body{flex:1;overflow-y:auto;padding:24px 32px}
 .modal-footer{padding:24px 32px;display:flex;align-items:center;gap:12px;flex-shrink:0}
-
-/* delete modal content */
 .del-warning-banner{background:#fff5f5;border:1.5px solid #f5c6c6;border-radius:var(--r-md);padding:16px;display:flex;gap:12px;align-items:flex-start;margin-bottom:20px}
 .del-warning-banner .material-icons{color:var(--color-text-danger);font-size:20px;flex-shrink:0;margin-top:2px}
 .del-warning-text{font-size:14px;color:var(--color-text-body);line-height:20px}
@@ -405,16 +381,12 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
 .tbtn-outline{background:#fff;color:var(--color-text-link);border:2px solid var(--color-border-brand)}
 .tbtn-outline:hover{background:var(--color-bg-info-light)}
 .tbtn-dim{background:var(--color-bg-disabled);color:var(--color-text-subtext);cursor:default}
-
-/* member source filter bar */
 .mem-source-bar{display:flex;align-items:center;padding:0 24px;background:#fff;border-bottom:1px solid var(--color-border-sec)}
 .mem-src-btn{padding:8px 16px;font-family:var(--font);font-size:14px;font-weight:600;color:var(--color-text-subtext);cursor:pointer;border:none;background:none;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;transition:color .1s}
 .mem-src-btn:hover{color:var(--color-text-header)}
 .mem-src-btn.active{color:var(--color-text-link);border-bottom-color:var(--color-text-link)}
 .mem-src-count{display:inline-flex;align-items:center;justify-content:center;background:var(--color-bg-disabled);color:var(--color-text-body);font-size:12px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:6px;line-height:16px;vertical-align:middle}
 .mem-src-btn.active .mem-src-count{background:var(--color-bg-info-light);color:var(--color-text-link)}
-
-/* prototype nav section */
 .proto-nav{border-top:1px solid var(--color-border-sec);padding-top:20px;display:flex;flex-direction:column;gap:0}
 .proto-nav-label{font-size:16px;font-weight:700;color:var(--color-text-header);margin-bottom:16px}
 .proto-nav-link{font-size:16px;font-weight:600;color:var(--color-text-link);cursor:pointer;padding:10px 0;line-height:24px;background:none;border:none;font-family:var(--font);text-align:left;display:block;width:100%}
@@ -422,7 +394,7 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
 .proto-nav-link.current{color:var(--color-text-header);cursor:default;text-decoration:none}
 .proto-nav-link.current:hover{color:var(--color-text-header)}
 
-/* layout 2 — split pane */
+/* layout 2 */
 .layout2-header{background:#fff;padding:16px 48px 0;flex-shrink:0;border-bottom:1px solid var(--color-border-card)}
 .layout2-header-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
 .layout2-hstepper{display:flex;align-items:center;gap:0;justify-content:center;flex:1}
@@ -434,8 +406,6 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
 .hstep.current .hstep-num{background:var(--color-bg-brand);border-color:var(--color-bg-brand);color:#fff}
 .hstep-divider{width:40px;height:2px;background:var(--color-border-sec);flex-shrink:0}
 .hstep-divider.done{background:var(--color-text-success)}
-
-/* split layout body */
 .split-body{display:flex;flex:1;overflow:hidden}
 .split-left{width:44%;min-width:360px;background:var(--color-bg-secondary);overflow-y:auto;padding:28px 28px 80px;display:flex;flex-direction:column;gap:16px;border-right:1px solid var(--color-border-card);flex-shrink:0}
 .split-left::-webkit-scrollbar{width:4px}
@@ -444,14 +414,7 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
 .split-right::-webkit-scrollbar{width:4px}
 .split-right::-webkit-scrollbar-thumb{background:var(--color-border-sec);border-radius:2px}
 
-/* wiz-next proto nav (layout option selectors at bottom of content) */
-.wiz-next-proto{margin-top:24px;max-width:896px;display:flex;flex-direction:column;gap:0}
-.wiz-next-proto .proto-nav{border-top:1px solid var(--color-border-sec);padding-top:20px}
-
-/* step 4 + save button inline in stepper */
-.step4-row{display:flex;align-items:center;justify-content:space-between;width:100%}
-
-/* layout 3 — sub-stepper within content */
+/* layout 3 */
 .l3-substepper{display:flex;align-items:flex-start;justify-content:center;margin-bottom:24px;max-width:896px}
 .l3-step{display:flex;flex-direction:column;align-items:center;gap:10px;width:152px;flex-shrink:0}
 .l3-step-top{position:relative;width:100%;height:24px;display:flex;align-items:center;justify-content:center}
@@ -518,7 +481,6 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
 .idm-hdr-back .material-icons{font-size:20px}
 .idm-hdr-sep{width:1px;height:24px;background:var(--color-border-sec)}
 .idm-hdr-title{font-size:20px;font-weight:600;color:var(--color-text-header);letter-spacing:-.2px}
-
 #view-idm-assign{flex-direction:column}
 .idm-alert-warn{background:#fff7d7;border-radius:var(--r-md);padding:16px;display:flex;align-items:flex-start;gap:16px;margin-bottom:16px}
 .idm-alert-icon{flex-shrink:0;margin-top:2px}
@@ -535,12 +497,12 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
 .idm-assign-row-google{font-weight:600;color:var(--color-text-header);font-size:16px}
 .idm-assign-row-sub{font-size:14px;color:var(--color-text-body);margin-top:2px}
 .idm-arrow-cell{text-align:center;color:var(--color-text-subtext)}
-.idm-create-link{display:flex;align-items:center;gap:4px;font-size:16px;font-weight:600;color:var(--color-text-link);cursor:pointer}
+.idm-create-link{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--color-text-link);cursor:pointer;background:none;border:1.5px solid var(--color-border-brand);border-radius:var(--r-sm);padding:6px 14px;font-family:var(--font);white-space:nowrap;transition:background .15s}
+.idm-create-link:hover{background:var(--color-bg-info-light)}
 .idm-create-link .material-icons{font-size:16px}
 .idm-remove-btn{display:flex;align-items:center;justify-content:center;cursor:pointer;color:#dc2626}
 .idm-remove-btn .material-icons{font-size:22px}
 .idm-sel-count-bar{font-size:20px;font-weight:600;color:var(--color-text-header);padding:0 24px 12px}
-
 .idm-sel-wrap{display:flex;flex-direction:column;gap:6px;width:100%}
 .idm-sel-label{font-size:14px;font-weight:600;color:var(--color-text-body)}
 .idm-sel-label.error{color:#cc2f2f}
@@ -555,7 +517,6 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
 .idm-preview-desc{font-size:14px;color:var(--color-text-body)}
 .idm-preview-count{font-size:14px;color:var(--color-text-link);font-weight:600}
 .idm-dash{width:30px;height:2px;background:var(--color-text-subtext);border-radius:1px}
-
 .idm-dropdown-overlay{position:fixed;inset:0;z-index:999}
 .idm-dropdown-menu{position:absolute;background:#fff;border:1px solid var(--color-border-input);border-radius:var(--r-sm);box-shadow:0 4px 16px rgba(60,64,79,.15);min-width:220px;z-index:1000;overflow:hidden;max-height:280px;overflow-y:auto}
 .idm-dropdown-item{padding:10px 16px;font-size:16px;color:var(--color-text-body);cursor:pointer;display:flex;align-items:center;gap:10px}
@@ -755,9 +716,7 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
   </nav>
 
   <div class="det-main">
-    <!-- top bar: breadcrumb + title + tabs -->
     <div class="det-top-bar">
-      <!-- global header row -->
       <div style="display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:12px;border-bottom:1px solid var(--color-border-card)">
         <div class="gsearch" style="width:400px"><span class="material-icons">search</span><input type="text" placeholder="Search for users or applications"></div>
         <div class="hdr-actions">
@@ -765,33 +724,21 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
           <div class="user-menu"><span>Dewey Fox</span><span class="material-icons">keyboard_arrow_down</span></div>
         </div>
       </div>
-
-      <!-- breadcrumb + title -->
       <div style="padding-top:20px">
         <div class="det-breadcrumb">
           <div class="det-back" onclick="closeDetails()"><span class="material-icons">arrow_back</span><span>User groups</span></div>
         </div>
         <div class="det-title-row">
-          <div class="det-title-left">
+          <div class="det-title-left" style="position:relative">
             <h1 class="det-title" id="det-group-name">Honor Roll Students</h1>
             <div class="det-info-btn" onclick="toggleInfoPanel(event)" title="Group info" id="info-btn">
               <span class="material-icons">info</span>
             </div>
-            <!-- info popover -->
             <div class="info-panel" id="info-panel" style="top:36px;left:0">
               <div class="info-panel-title">Group info</div>
-              <div class="info-row">
-                <div class="info-row-label">Description</div>
-                <div class="info-row-val" id="info-desc">Students with outstanding academic performance</div>
-              </div>
-              <div class="info-row">
-                <div class="info-row-label">Group manager</div>
-                <div class="info-row-val" id="info-mgr">David Wilson</div>
-              </div>
-              <div class="info-row">
-                <div class="info-row-label">Created by</div>
-                <div class="info-row-val">Jessica Holladay</div>
-              </div>
+              <div class="info-row"><div class="info-row-label">Description</div><div class="info-row-val" id="info-desc">Students with outstanding academic performance</div></div>
+              <div class="info-row"><div class="info-row-label">Group manager</div><div class="info-row-val" id="info-mgr">David Wilson</div></div>
+              <div class="info-row"><div class="info-row-label">Created by</div><div class="info-row-val">Jessica Holladay</div></div>
             </div>
           </div>
           <div class="det-action-row">
@@ -807,8 +754,6 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
           <span>Created by: Jessica Holladay</span>
         </div>
       </div>
-
-      <!-- detail tabs -->
       <div class="det-tab-bar">
         <div class="det-tab selected" id="dtab-members" onclick="switchDetTab('members')">Members <span class="det-tab-count" id="dtab-members-count">—</span></div>
         <div class="det-tab" id="dtab-applications" onclick="switchDetTab('applications')">Applications <span class="det-tab-count">1</span></div>
@@ -818,11 +763,8 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
       </div>
     </div>
 
-    <!-- scrollable content area -->
     <div class="det-content">
       <div class="det-content-inner">
-
-        <!-- MEMBERS TAB -->
         <div id="dpanel-members">
           <div class="det-stats">
             <div class="det-stats-left">
@@ -846,30 +788,17 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
             </table>
             <div class="tbl-footer">
               <div class="page-size"><select><option>Show 10 rows</option><option>Show 25 rows</option></select></div>
-              <div class="pagination" id="det-pagination">
-                <button class="pg-btn">1</button>
-                <button class="pg-btn active">2</button>
-                <button class="pg-btn">3</button>
-                <button class="pg-btn">4</button>
-                <button class="pg-btn">5</button>
-                <button class="pg-btn dots">...</button>
-                <button class="pg-btn">12</button>
-                <button class="pg-btn" onclick="toast('Next page')">›</button>
-              </div>
+              <div class="pagination" id="det-pagination"></div>
             </div>
           </div>
         </div>
 
-        <!-- APPLICATIONS TAB -->
         <div id="dpanel-applications" style="display:none">
           <p style="font-size:16px;color:var(--color-text-body);margin-bottom:20px">Applications this group has been applied to.</p>
           <div class="app-card-grid">
             <div class="app-card-row">
               <div class="app-icon"><span class="material-icons">school</span></div>
-              <div class="app-info">
-                <div class="app-name">Khan Academy</div>
-                <div class="app-type">Learning platform · Shared via rule</div>
-              </div>
+              <div class="app-info"><div class="app-name">Khan Academy</div><div class="app-type">Learning platform · Shared via rule</div></div>
               <div class="app-status"><span class="status-ind si-success">Active</span></div>
               <div class="act-icon" onclick="toast('Application details — out of scope')"><span class="material-icons">open_in_new</span></div>
             </div>
@@ -877,16 +806,12 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
           <p style="font-size:14px;color:var(--color-text-subtext);margin-top:16px">Showing 1 application. To manage application sharing, go to <span style="color:var(--color-text-link);cursor:pointer;font-weight:600" onclick="toast('Applications — out of scope')">Applications</span>.</p>
         </div>
 
-        <!-- FEATURES TAB -->
         <div id="dpanel-features" style="display:none">
           <p style="font-size:16px;color:var(--color-text-body);margin-bottom:20px">Clever features this group has been applied to.</p>
           <div class="app-card-grid">
             <div class="app-card-row">
               <div class="app-icon" style="background:#f0f7ff"><span class="material-icons" style="color:var(--color-text-link)">badge</span></div>
-              <div class="app-info">
-                <div class="app-name">IDM Groups</div>
-                <div class="app-type">Identity management · Directly applied</div>
-              </div>
+              <div class="app-info"><div class="app-name">IDM Groups</div><div class="app-type">Identity management · Directly applied</div></div>
               <div class="app-status"><span class="status-ind si-success">Enabled</span></div>
               <div class="act-icon" onclick="toast('Feature details — out of scope')"><span class="material-icons">open_in_new</span></div>
             </div>
@@ -894,7 +819,6 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
           <p style="font-size:14px;color:var(--color-text-subtext);margin-top:16px">Note: this group may be applied to additional features via parent groups.</p>
         </div>
 
-        <!-- ROLES TAB -->
         <div id="dpanel-roles" style="display:none">
           <div class="tab-empty">
             <span class="material-icons">manage_accounts</span>
@@ -904,7 +828,6 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
           </div>
         </div>
 
-        <!-- GROUPS TAB -->
         <div id="dpanel-groups" style="display:none">
           <p style="font-size:16px;color:var(--color-text-body);margin-bottom:20px">Other groups that include this group as a nested member or parent.</p>
           <div class="det-tbl-wrap">
@@ -933,7 +856,6 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
             <div class="tbl-footer"><div class="page-size"><select><option>Show 10 rows</option></select></div><div class="pagination"><div class="pg-btn active">1</div></div></div>
           </div>
         </div>
-
       </div>
     </div>
   </div>
@@ -1055,14 +977,12 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
           </div>
         </div>
       </div>
-      <div class="wiz-next"><button class="btn btn-primary btn-primary-lg" onclick="toast('Step 3 coming soon in this prototype')">Save group</button></div>
+      <div class="wiz-next"><button class="btn btn-primary btn-primary-lg" onclick="saveGroup()">Save group</button></div>
     </div>
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════
-     MODAL: DELETE GROUP
-     ═══════════════════════════════════════ -->
+<!-- MODAL: DELETE GROUP -->
 <div class="modal-overlay" id="del-group-overlay">
   <div class="modal-box del-group-modal" onclick="event.stopPropagation()">
     <div class="modal-header">
@@ -1097,9 +1017,7 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════
-     MODAL: RULE BUILDER (wizard)
-     ═══════════════════════════════════════ -->
+<!-- MODAL: RULE BUILDER -->
 <div class="modal-overlay rule-ov" id="rule-overlay">
   <div class="modal-box rule-modal" onclick="event.stopPropagation()">
     <div class="modal-header" style="padding:16px 16px 32px 32px;gap:24px">
@@ -1116,9 +1034,7 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════
-     MODAL: ADD MEMBERS (wizard)
-     ═══════════════════════════════════════ -->
+<!-- MODAL: ADD MEMBERS -->
 <div class="modal-overlay" id="addmem-overlay" style="z-index:2100">
   <div class="modal-box mem-modal" onclick="event.stopPropagation()">
     <div class="modal-header" style="padding:16px 16px 32px 32px;gap:24px">
@@ -1140,9 +1056,7 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
   </div>
 </div>
 
-<!-- ═══════════════════════════════════════
-     MODAL: DELETE RULE (wizard)
-     ═══════════════════════════════════════ -->
+<!-- MODAL: DELETE RULE -->
 <div class="modal-overlay" id="del-overlay" style="z-index:2100">
   <div class="modal-box warn-modal" onclick="event.stopPropagation()">
     <div class="modal-header" style="padding:16px 16px 0 32px;padding-bottom:0">
@@ -1161,6 +1075,170 @@ textarea.form-input{resize:none;height:140px;vertical-align:top}
 
 <!-- TOAST -->
 <div class="toast" id="toast-el"><span class="material-icons">check_circle</span><span id="toast-msg">Done</span></div>
+
+<!-- ═══════════════════════════════════════
+     VIEW — IDM CONFIGURE GROUPS
+     ═══════════════════════════════════════ -->
+<div class="view" id="view-idm">
+  <div class="idm-hdr">
+    <div class="idm-hdr-back" onclick="goBackFromIDM()"><span class="material-icons">arrow_back</span>Back</div>
+    <div class="idm-hdr-sep"></div>
+    <div class="idm-hdr-title">Configure groups</div>
+  </div>
+  <div class="idm-view">
+    <div class="idm-sidebar">
+      <div class="idm-stepper">
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Connect to Google</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select your IDM management level</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select users</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select login credentials</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Organize OUs</div></div>
+        <div class="idm-step"><div class="idm-step-icon active">6</div><div class="idm-step-label active">Configure Groups</div></div>
+        <div class="idm-step"><div class="idm-step-icon upcoming">7</div><div class="idm-step-label">Summary</div></div>
+        <div class="idm-step"><div class="idm-step-icon upcoming">8</div><div class="idm-step-label">Preview and provision</div></div>
+      </div>
+      <div class="idm-help">
+        <div class="idm-help-item"><span class="material-icons">feed</span><div><div class="idm-help-title">Configuration guide</div><div class="idm-help-sub">Open help article</div></div></div>
+        <div class="idm-help-item"><span class="material-icons">laptop_chromebook</span><div><div class="idm-help-title">Clickable tutorial</div></div></div>
+      </div>
+    </div>
+    <div class="idm-content">
+      <div class="idm-back-link" onclick="toast('Back to all user types — out of scope')"><span class="material-icons">arrow_back</span>Back to all user types</div>
+      <div class="idm-page-title">Select Student groups</div>
+      <div class="idm-page-desc">Select the groups you want Clever IDM to manage. In the next step, you will create membership rules for these groups, which Clever IDM will use to add or remove students from your managed groups. Up to 6,000 groups will be visible below for you to select.</div>
+      <div class="idm-card">
+        <div class="idm-card-hdr">
+          <div class="idm-found-count" id="idm-found-count-el">214 Google Groups found</div>
+          <div class="idm-search-wrap"><span class="material-icons">search</span><input type="text" placeholder="Search" oninput="filterIDMGroups(this.value)"></div>
+        </div>
+        <div class="idm-filter-bar">
+          <div class="idm-filter-group"><div class="idm-filter-label">Property</div><select class="idm-filter-sel"><option>First property as def...</option><option>Group name</option><option>Email</option></select></div>
+          <div class="idm-filter-group"><div class="idm-filter-label">Operator</div><select class="idm-filter-sel"><option>Equals</option><option>Contains</option></select></div>
+          <div class="idm-filter-group"><div class="idm-filter-label">Value</div><select class="idm-filter-sel" style="min-width:200px"><option>Enter filter value...</option></select></div>
+          <div style="display:flex;align-items:center;gap:8px;margin-top:20px"><div class="idm-hdr-sep" style="height:32px"></div><span class="material-icons" style="color:var(--color-text-subtext);cursor:pointer;font-size:20px">delete</span></div>
+          <div style="margin-top:20px;margin-left:8px"><div class="idm-add-filter" onclick="toast('Add filter — out of scope')"><span class="material-icons">add_circle_outline</span>Add filter</div></div>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="idm-tbl">
+            <thead><tr>
+              <th style="width:40px;padding:12px 16px"><span class="ucb" id="idm-cb-all" onclick="toggleIDMAll()" style="cursor:pointer"></span></th>
+              <th><button class="sort-btn" style="font-size:16px;font-weight:600">Group name <span class="material-icons">unfold_more</span></button></th>
+              <th>Managed by Clever?</th>
+              <th>Group email address</th>
+              <th class="right">Number of members</th>
+              <th>Group type</th>
+            </tr></thead>
+            <tbody id="idm-groups-tbody"></tbody>
+          </table>
+        </div>
+        <div class="idm-tbl-footer">
+          <select class="idm-filter-sel" style="min-width:140px"><option>Show 25 rows</option><option>Show 10 rows</option></select>
+          <div class="mem-pagination"><button class="pg-p">1</button><button class="pg-p active">2</button><button class="pg-p">3</button><button class="pg-p">4</button><button class="pg-p">5</button><button class="pg-p dots">...</button><button class="pg-p">12</button><button class="pg-p">›</button></div>
+        </div>
+      </div>
+      <div class="idm-cta-bar">
+        <button class="btn-idm-cancel" onclick="goBackFromIDM()">Cancel</button>
+        <button class="btn-idm-assign" onclick="openIDMAssign()">Assign Google Groups to Clever Groups</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     VIEW — IDM ASSIGN GROUPS
+     ═══════════════════════════════════════ -->
+<div class="view" id="view-idm-assign">
+  <div class="idm-hdr">
+    <div class="idm-hdr-back" onclick="closeIDMAssign()"><span class="material-icons">arrow_back</span>Back</div>
+    <div class="idm-hdr-sep"></div>
+    <div class="idm-hdr-title">Configure groups</div>
+  </div>
+  <div class="idm-view">
+    <div class="idm-sidebar">
+      <div class="idm-stepper">
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Connect to Google</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select your IDM management level</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select users</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select login credentials</div></div>
+        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Organize OUs</div></div>
+        <div class="idm-step"><div class="idm-step-icon active">6</div><div class="idm-step-label active">Configure Groups</div></div>
+        <div class="idm-step"><div class="idm-step-icon upcoming">7</div><div class="idm-step-label">Summary</div></div>
+        <div class="idm-step"><div class="idm-step-icon upcoming">8</div><div class="idm-step-label">Preview and provision</div></div>
+      </div>
+      <div class="idm-help">
+        <div class="idm-help-item"><span class="material-icons">feed</span><div><div class="idm-help-title">Configuration guide</div><div class="idm-help-sub">Open help article</div></div></div>
+        <div class="idm-help-item"><span class="material-icons">laptop_chromebook</span><div><div class="idm-help-title">Clickable tutorial</div></div></div>
+      </div>
+    </div>
+    <div class="idm-content">
+      <div class="idm-back-link" onclick="closeIDMAssign()"><span class="material-icons">arrow_back</span>Back to Select Student Groups</div>
+      <div class="idm-page-title">Assign Google Groups to Clever Groups</div>
+      <div class="idm-page-desc">Select the groups you want Clever IDM to manage. In the next step, you will create membership rules for these groups, which Clever IDM will use to add or remove students from your managed groups.</div>
+
+      <div class="idm-alert-warn" id="idm-warn-banner">
+        <div class="idm-alert-icon"><span class="material-icons" style="color:#b45309;font-size:20px">warning</span></div>
+        <div class="idm-alert-body">
+          <div class="idm-alert-title">It looks like you haven't created any Clever Groups yet</div>
+          <div class="idm-alert-text">To manage your external groups in Clever, you'll first need to create Clever Groups, which can be used for IDM groups as well as RBAC, Application sharing, MFA and more.</div>
+          <div class="idm-alert-btns">
+            <button class="btn-idm-assign" style="height:32px;font-size:14px;padding:0 16px;display:flex;align-items:center;gap:6px" onclick="openWizardFromIDM()"><span class="material-icons" style="font-size:16px">open_in_new</span>Create Clever Groups</button>
+            <button class="btn-idm-link" onclick="toast('Learn more — out of scope')">Learn more about Clever Groups</button>
+          </div>
+        </div>
+        <div class="idm-alert-close" onclick="document.getElementById('idm-warn-banner').style.display='none'"><span class="material-icons" style="font-size:18px;color:var(--color-text-subtext);cursor:pointer">close</span></div>
+      </div>
+
+      <div class="idm-card" style="margin-bottom:0;border-radius:var(--r-md)">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px">
+          <div style="display:flex;align-items:center;gap:14px">
+            <div style="width:40px;height:40px;border-radius:10px;background:#f3e8ff;display:flex;align-items:center;justify-content:center;flex-shrink:0"><span class="material-icons" style="color:#7c3aed;font-size:20px">auto_awesome</span></div>
+            <div>
+              <div style="font-size:16px;font-weight:600;color:var(--color-text-header)">Auto-match groups by name</div>
+              <div style="font-size:16px;color:var(--color-text-body)">Automatically assign Google groups to Clever user groups when their names match exactly</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px">
+            <button id="btn-auto-match" class="btn-idm-cancel" style="background:var(--color-bg-secondary);border-color:var(--color-border-sec);color:var(--color-text-subtext);cursor:not-allowed;opacity:.7" disabled onclick="runAutoMatch()">Auto-match groups</button>
+            <span id="btn-undo-match" style="display:none;font-size:16px;font-weight:600;color:var(--color-text-link);cursor:pointer" onclick="undoAutoMatch()">Undo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="idm-card" style="margin-top:16px">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px 16px">
+          <div style="font-size:20px;font-weight:600;color:var(--color-text-header)" id="idm-assign-count">0 of 4 groups managed</div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <div class="idm-search-wrap" style="width:280px"><span class="material-icons">search</span><input type="text" placeholder="Search for a Google Group" oninput="filterIDMAssign(this.value)"></div>
+            <button id="btn-idm-refresh" class="btn-idm-cancel" style="display:flex;align-items:center;gap:6px;height:40px;padding:0 14px;font-size:14px" onclick="refreshIDMAssign()" title="Refresh — load dropdown selectors"><span class="material-icons" style="font-size:18px">refresh</span></button>
+          </div>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="idm-tbl" id="idm-assign-tbl">
+            <thead id="idm-assign-thead">
+              <tr>
+                <th style="min-width:220px"><div style="display:flex;align-items:center;gap:8px"><span style="font-size:18px;color:#4285f4;font-weight:700;font-family:sans-serif">G</span>Selected Google Groups<span class="material-icons" style="font-size:16px;color:var(--color-text-subtext)">unfold_more</span></div></th>
+                <th style="width:100px;text-align:center">Managed by</th>
+                <th style="min-width:240px"><div style="display:flex;align-items:center;gap:8px"><span style="width:20px;height:20px;background:var(--color-bg-brand);border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-weight:700;flex-shrink:0">C</span>Selected Clever Groups<span class="material-icons" style="font-size:16px;color:var(--color-text-subtext)">unfold_more</span></div></th>
+                <th>Clever Groups preview</th>
+                <th style="width:80px;text-align:center">Unmanage</th>
+              </tr>
+            </thead>
+            <tbody id="idm-assign-tbody"></tbody>
+          </table>
+        </div>
+        <div class="idm-tbl-footer">
+          <select class="idm-filter-sel" style="min-width:140px"><option>Show 25 rows</option><option>Show 10 rows</option></select>
+          <div class="mem-pagination"><button class="pg-p">1</button><button class="pg-p active">2</button><button class="pg-p">3</button><button class="pg-p">4</button><button class="pg-p">5</button><button class="pg-p dots">...</button><button class="pg-p">12</button><button class="pg-p">›</button></div>
+        </div>
+      </div>
+
+      <div class="idm-cta-bar">
+        <button class="btn-idm-cancel" onclick="closeIDMAssign()">Back</button>
+        <button class="btn-idm-assign" onclick="toast('Step 7 coming soon in this prototype')">Next: Summary</button>
+      </div>
+    </div>
+  </div>
+</div>
 
 <script>
 /* ═══════════════════════════════════════════
@@ -1252,12 +1330,11 @@ const VALS = { 'User type':['Students','Teachers','Staff'],'GPA':['3.0','3.2','3
 let currentGroup = null;
 let isEditMode = false;
 let wizardReturnView = 'overview';
-let step2Layout = 1; // 1 = stacked (default), 2 = side-by-side, 3 = sub-stepped
-let l3SubStep = 1;  // 1 = inclusion rules, 2 = exclusion rules, 3 = members
+let step2Layout = 1;
+let l3SubStep = 1;
 
-// inclMembers / exclMembers are arrays of objects: { id, source: 'rule'|'manual' }
 let inclRules=[],exclRules=[];
-let inclMembers=[],exclMembers=[];   // [{id, source}]
+let inclMembers=[],exclMembers=[];
 let allMembersPool=[];
 let membersTab='included',memberSearchQ='',memberSourceFilter='all',selectedCbs=new Set();
 let _rbSection='incl',_rbRuleId=null,_rbConds=[];
@@ -1266,13 +1343,8 @@ let _amTarget='included',_amSelected=new Set();
 let filteredGroups=[...GROUPS],sortDirs={};
 
 /* ── helpers ── */
-// Count estimate for a single rule (used for rule pills AND as part of tab total)
 function ruleCountEstimate(rule){ return Math.max(5,40+rule.conds.reduce((s,c)=>s+c.vals.length,0)*8); }
-
-// Total from all rules in a section
 function rulesTotalCount(rules){ return rules.reduce((s,r)=>s+ruleCountEstimate(r),0); }
-
-// Count members by type from the manual-only portion of the list
 function manualTypeCounts(entries){
   const c={Student:0,Teacher:0,Staff:0};
   entries.filter(e=>e.source==='manual').forEach(e=>{
@@ -1281,11 +1353,8 @@ function manualTypeCounts(entries){
   });
   return c;
 }
-
-// Grand total for one side: rule estimate + manual additions
 function sideTotal(rules, entries){
   const base = rulesTotalCount(rules) + entries.filter(e=>e.source==='manual').length;
-  // #3: If computing included total, subtract members that are also in excluded
   if(entries === inclMembers && exclMembers.length){
     const exclIds = new Set(exclMembers.map(e=>e.id));
     const inclIds = new Set(inclMembers.map(e=>e.id));
@@ -1293,19 +1362,6 @@ function sideTotal(rules, entries){
     return Math.max(0, base - overlap);
   }
   return base;
-}
-
-// Compute net included count subtracting any excl rule overlap
-function netInclCount(){
-  const inclPool = new Set(EDIT_INCLUDED_POOL.map(m=>m.id));
-  const exclPool = new Set(EDIT_EXCLUDED_POOL.map(m=>m.id));
-  const ruleOverlap = [...inclPool].filter(id=>exclPool.has(id)).length;
-  const inclRuleTotal = rulesTotalCount(inclRules);
-  const exclRuleTotal = rulesTotalCount(exclRules);
-  const manualIncl = inclMembers.filter(e=>e.source==='manual').length;
-  // Subtract from incl count the portion that overlaps with excl rules (proportional estimate)
-  const overlapEstimate = exclRules.length > 0 ? Math.min(ruleOverlap, Math.round(exclRuleTotal * 0.3)) : 0;
-  return Math.max(0, inclRuleTotal - overlapEstimate + manualIncl);
 }
 
 /* ═══════════════════════════════════════════
@@ -1355,30 +1411,19 @@ function switchTab(tab) {
     document.getElementById('panel-'+t).classList.toggle('hidden',t!==tab);
   });
 }
-
 function setLayout(n) {
   step2Layout = n;
-
-  // Update proto nav active state — buttons are now in .wiz-next-proto
   document.querySelectorAll('#view-step2 .proto-nav-link').forEach((btn, i) => {
     btn.classList.toggle('current', i === n - 1);
   });
-
   renderStep2Layout();
 }
-
 function renderStep2Layout() {
-  if (step2Layout === 2) {
-    renderStep2Layout2();
-  } else if (step2Layout === 3) {
-    renderStep2Layout3();
-  } else {
-    renderStep2Layout1();
-  }
+  if (step2Layout === 2) renderStep2Layout2();
+  else if (step2Layout === 3) renderStep2Layout3();
+  else renderStep2Layout1();
 }
-
 function renderStep2Layout1() {
-  document.getElementById('view-step2').classList.remove('layout2-active');
   document.querySelector('#view-step2 .wiz-sidebar').style.display = '';
   const l2hdr = document.getElementById('layout2-header');
   if (l2hdr) l2hdr.style.display = 'none';
@@ -1390,237 +1435,94 @@ function renderStep2Layout1() {
   content.style.display = '';
   document.querySelector('#view-step2 .wiz-body').style.flexDirection = '';
   document.querySelector('#view-step2 .wiz-body').style.overflow = '';
-  // Sync sidebar proto nav buttons
-  document.querySelectorAll('#view-step2 .wiz-sidebar .proto-nav-link').forEach((btn, i) => {
-    btn.classList.toggle('current', i === 0);
-  });
   renderS2();
 }
-
 function renderStep2Layout3() {
-  // Keep sidebar visible (same as layout 1)
   document.querySelector('#view-step2 .wiz-sidebar').style.display = '';
-  // Hide layout 2 elements
   const l2hdr = document.getElementById('layout2-header');
   if (l2hdr) l2hdr.style.display = 'none';
   const splitBody = document.getElementById('split-body-l2');
   if (splitBody) splitBody.style.display = 'none';
-  // Hide default stacked content
   const content = document.querySelector('#view-step2 .wiz-content');
   content.style.display = 'none';
   document.querySelector('#view-step2 .wiz-body').style.flexDirection = '';
   document.querySelector('#view-step2 .wiz-body').style.overflow = '';
-
-  // Build or show the layout 3 body
   let l3body = document.getElementById('l3-body');
   if (!l3body) {
     l3body = document.createElement('div');
     l3body.id = 'l3-body';
-    // Same scroll/padding as wiz-content
     l3body.style.cssText = 'flex:1;background:var(--color-bg-secondary);overflow-y:auto;padding:40px 48px 80px';
     document.querySelector('#view-step2 .wiz-body').appendChild(l3body);
   }
   l3body.style.display = '';
-
-  // Sync sidebar proto nav
-  document.querySelectorAll('#view-step2 .wiz-sidebar .proto-nav-link').forEach((btn, i) => {
-    btn.classList.toggle('current', i === 2);
-  });
-
   renderL3SubStep();
 }
-
 function buildL3StepperHtml() {
-  const steps = [
-    { label: 'Inclusion rules' },
-    { label: 'Exclusion rules' },
-    { label: 'View and add members' },
-  ];
+  const steps = ['Inclusion rules','Exclusion rules','View and add members'];
   let html = '<div class="l3-substepper">';
   steps.forEach(function(s, i) {
     const n = i + 1;
-    const isDone   = n < l3SubStep;
-    const isActive = n === l3SubStep;
-    const circleClass = isDone ? 'done' : isActive ? 'active' : '';
-    const labelClass  = isDone ? 'done' : isActive ? 'active' : '';
-    const hasLeft  = i > 0;
-    const hasRight = i < steps.length - 1;
-    const lineLeftDone  = isDone ? 'done' : '';
-    const lineRightDone = isDone ? 'done' : '';
+    const isDone = n < l3SubStep, isActive = n === l3SubStep;
+    const cClass = isDone ? 'done' : isActive ? 'active' : '';
+    const lClass = isDone ? 'done' : isActive ? 'active' : '';
     html += '<div class="l3-step">';
-    html +=   '<div class="l3-step-top">';
-    if (hasLeft)  html += '<div class="l3-step-line-left ' + lineLeftDone + '"></div>';
-    if (hasRight) html += '<div class="l3-step-line-right ' + lineRightDone + '"></div>';
-    html +=     '<div class="l3-step-circle ' + circleClass + '" style="cursor:pointer" onclick="goToL3SubStep(' + n + ')">' + (isDone ? '✓' : n) + '</div>';
-    html +=   '</div>';
-    html +=   '<div class="l3-step-label ' + labelClass + '">' + s.label + '</div>';
+    html += '<div class="l3-step-top">';
+    if(i>0) html += '<div class="l3-step-line-left '+(isDone?'done':'')+'"></div>';
+    if(i<steps.length-1) html += '<div class="l3-step-line-right '+(isDone?'done':'')+'"></div>';
+    html += '<div class="l3-step-circle '+cClass+'" style="cursor:pointer" onclick="goToL3SubStep('+n+')">'+(isDone?'✓':n)+'</div>';
+    html += '</div>';
+    html += '<div class="l3-step-label '+lClass+'">'+s+'</div>';
     html += '</div>';
   });
   html += '</div>';
   return html;
 }
-
 function renderL3SubStep() {
   const l3body = document.getElementById('l3-body');
   if (!l3body) return;
-
   const subStepperHtml = buildL3StepperHtml();
   const sectionTitle = '<div class="wiz-section-title">Add rules and members</div>';
-
-  // Content for current sub-step
   let subContent = '';
   if (l3SubStep === 1) {
-    subContent = `
-      <div id="incl-card-l3" class="wiz-card" style="gap:20px"></div>
-      <div class="wiz-next" style="margin-top:16px">
-        <button class="btn btn-primary btn-primary-lg" onclick="goToL3SubStep(2)">
-          Next: Exclusion rules <span class="material-icons" style="font-size:18px">arrow_forward</span>
-        </button>
-      </div>`;
+    subContent = '<div id="incl-card-l3" class="wiz-card" style="gap:20px"></div><div class="wiz-next" style="margin-top:16px"><button class="btn btn-primary btn-primary-lg" onclick="goToL3SubStep(2)">Next: Exclusion rules <span class="material-icons" style="font-size:18px">arrow_forward</span></button></div>';
   } else if (l3SubStep === 2) {
-    subContent = `
-      <div id="excl-card-l3" class="wiz-card" style="gap:20px"></div>
-      <div class="wiz-next" style="margin-top:16px">
-        <button class="btn btn-primary btn-primary-lg" onclick="goToL3SubStep(3)">
-          Next: View and add members <span class="material-icons" style="font-size:18px">arrow_forward</span>
-        </button>
-      </div>`;
+    subContent = '<div id="excl-card-l3" class="wiz-card" style="gap:20px"></div><div class="wiz-next" style="margin-top:16px"><button class="btn btn-primary btn-primary-lg" onclick="goToL3SubStep(3)">Next: View and add members <span class="material-icons" style="font-size:18px">arrow_forward</span></button></div>';
   } else {
-    subContent =
-      '<div class="members-card" id="members-card-l3" style="max-width:896px">' +
-        '<div class="members-card-hdr">' +
-          '<div class="members-title"><span class="material-icons" style="color:var(--color-text-header)">group</span><span class="members-title-text">Members</span></div>' +
-          '<div class="count-pills">' +
-            '<span class="count-pill" id="mem-pill-s-l3">0 students</span>' +
-            '<span class="count-pill" id="mem-pill-t-l3">0 teachers</span>' +
-            '<span class="count-pill" id="mem-pill-st-l3">0 staff</span>' +
-          '</div>' +
-        '</div>' +
-        '<div class="mem-tabs">' +
-          '<div class="mem-tab active" id="memtab-included-l3" onclick="switchMemTabL3(this.dataset.tab)" data-tab="included">Included <span class="tc" id="incl-tc-l3">0</span></div>' +
-          '<div class="mem-tab" id="memtab-excluded-l3" onclick="switchMemTabL3(this.dataset.tab)" data-tab="excluded">Excluded <span class="tc" id="excl-tc-l3">0</span></div>' +
-        '</div>' +
-        '<div id="mem-toolbar-wrap-l3"></div>' +
-        '<div id="mem-table-wrap-l3"></div>' +
-        '<div class="mem-footer" id="mem-footer-l3" style="display:none">' +
-          '<div><select style="border:1px solid var(--color-border-input);border-radius:4px;padding:8px 12px;font-family:var(--font);font-size:16px"><option>Show 10 rows</option></select></div>' +
-          '<div class="mem-pagination" id="mem-pagination-l3"></div>' +
-        '</div>' +
-      '</div>' +
-      '<div class="wiz-next" style="margin-top:16px">' +
-        '<button class="btn btn-primary btn-primary-lg" onclick="saveGroupClick()">Save group</button>' +
-      '</div>';
+    subContent = buildMembersCardHtml('l3') + '<div class="wiz-next" style="margin-top:16px"><button class="btn btn-primary btn-primary-lg" onclick="saveGroupClick()">Save group</button></div>';
   }
-
   l3body.innerHTML = sectionTitle + subStepperHtml + '<div class="s2-stack" style="max-width:896px">' + subContent + '</div>';
-
-  // Render rule cards into sub-step containers
   if (l3SubStep === 1) renderRulesCardInto('incl', 'incl-card-l3');
   if (l3SubStep === 2) renderRulesCardInto('excl', 'excl-card-l3');
-  if (l3SubStep === 3) renderMembersCardL3();
+  if (l3SubStep === 3) renderMembersCardGeneric('l3');
 }
-
 function goToL3SubStep(n) {
   l3SubStep = n;
   renderL3SubStep();
   const l3body = document.getElementById('l3-body');
   if (l3body) l3body.scrollTop = 0;
 }
-
-// Layout 3 members card — mirrors L2 but targets -l3 element IDs
-function renderMembersCardL3() {
-  const inclTotal = sideTotal(inclRules, inclMembers);
-  const exclTotal = sideTotal(exclRules, exclMembers);
-  const im = manualTypeCounts(inclMembers);
-  const ruleInclS = rulesTotalCount(inclRules);
-
-  const ps  = document.getElementById('mem-pill-s-l3');
-  const pt  = document.getElementById('mem-pill-t-l3');
-  const pst = document.getElementById('mem-pill-st-l3');
-  const itc = document.getElementById('incl-tc-l3');
-  const etc = document.getElementById('excl-tc-l3');
-  if (ps)  ps.textContent  = (ruleInclS + im.Student) + ' students';
-  if (pt)  pt.textContent  = im.Teacher + ' teachers';
-  if (pst) pst.textContent = im.Staff + ' staff';
-  if (itc) itc.textContent = inclTotal;
-  if (etc) etc.textContent = exclTotal;
-
-  const ti = document.getElementById('memtab-included-l3');
-  const te = document.getElementById('memtab-excluded-l3');
-  if (ti) ti.classList.toggle('active', membersTab==='included');
-  if (te) te.classList.toggle('active', membersTab==='excluded');
-  renderMembersTableL3();
-}
-
-function switchMemTabL3(tab) {
-  membersTab = tab; memberSearchQ = ''; memberSourceFilter = 'all'; selectedCbs.clear();
-  renderMembersCardL3();
-}
-
-function renderMembersTableL3() {
-  const isIncl = membersTab === 'included';
-  const entries = isIncl ? inclMembers : exclMembers;
-  const rules   = isIncl ? inclRules   : exclRules;
-  const ruleCount = rulesTotalCount(rules);
-  const manualEntries = entries.filter(e=>e.source==='manual');
-  const manualCount   = manualEntries.length;
-  const manualRows = manualEntries.map(e=>allMembersPool.find(m=>m.id===e.id)||ALL_USERS.find(u=>u.id===e.id)).filter(Boolean);
-  const totalCount = ruleCount + manualCount;
-  const addLabel  = isIncl ? 'Add included member(s)' : 'Add excluded member(s)';
-  const moveLabel = isIncl ? 'Exclude member(s)'      : 'Include member(s)';
-
-  const toolbarWrap = document.getElementById('mem-toolbar-wrap-l3');
-  const tableWrap   = document.getElementById('mem-table-wrap-l3');
-  const footer      = document.getElementById('mem-footer-l3');
-  const pagination  = document.getElementById('mem-pagination-l3');
-  if (!toolbarWrap) return;
-
-  toolbarWrap.innerHTML = `
-    <div class="mem-toolbar">
-      <div class="mem-toolbar-l">
-        <div class="mem-search"><span class="material-icons">search</span>
-          <input type="text" placeholder="Search for ${isIncl?'included':'excluded'} member"
-            value="${memberSearchQ}" oninput="memberSearchQ=this.value.toLowerCase();renderMembersTableL3()">
-        </div>
-      </div>
-      <div class="mem-toolbar-r">
-        <button class="tbtn tbtn-outline" data-tab="${membersTab}" onclick="openAddMemModal(this.dataset.tab)"><span class="material-icons">add_circle_outline</span>${addLabel}</button>
-        <button class="tbtn tbtn-dim"><span class="material-icons">${isIncl?'remove_circle_outline':'person_add'}</span>${moveLabel}</button>
-      </div>
-    </div>
-    <div class="mem-source-bar">
-      <button class="mem-src-btn ${memberSourceFilter==='all'?'active':''}" onclick="memberSourceFilter='all';renderMembersTableL3()">All <span class="mem-src-count">${totalCount}</span></button>
-      <button class="mem-src-btn ${memberSourceFilter==='rule'?'active':''}" onclick="memberSourceFilter='rule';renderMembersTableL3()">Included by rule <span class="mem-src-count">${ruleCount}</span></button>
-      <button class="mem-src-btn ${memberSourceFilter==='manual'?'active':''}" onclick="memberSourceFilter='manual';renderMembersTableL3()">Manually ${isIncl?'included':'excluded'} <span class="mem-src-count">${manualCount}</span></button>
-    </div>`;
-
-  const q = memberSearchQ;
-  if (memberSourceFilter === 'rule') {
-    renderRuleMatchedPlaceholderInto(rules, isIncl, tableWrap);
-    if (footer) { footer.style.display=''; pagination.innerHTML = buildPagination(ruleCount); }
-    return;
-  }
-  const rows = q ? manualRows.filter(m=>m.name.toLowerCase().includes(q)||m.email.toLowerCase().includes(q)) : manualRows;
-  if (memberSourceFilter === 'manual' && !rows.length) {
-    tableWrap.innerHTML = `<div class="mem-empty"><span class="material-icons">person_search</span><div class="mem-empty-title">No manually ${isIncl?'included':'excluded'} members</div><div class="mem-empty-sub">${isIncl?'All members were matched by rules.':'No members manually excluded.'}</div></div>`;
-    if (footer) footer.style.display = 'none';
-    return;
-  }
-  if (!rows.length && ruleCount===0) {
-    tableWrap.innerHTML = `<div class="mem-empty"><span class="material-icons">${isIncl?'group_add':'person_off'}</span><div class="mem-empty-title">${isIncl?'No included members yet':'No excluded members'}</div></div>`;
-    if (footer) footer.style.display = 'none';
-    return;
-  }
-  tableWrap.innerHTML = `<div style="overflow-x:auto"><table class="mem-tbl"><thead><tr><th style="width:40px;padding:12px 16px 12px 24px"></th><th>Name</th><th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th></tr></thead><tbody>${buildCombinedRows(rules, rows, isIncl)}</tbody></table></div>`;
-  if (footer) { footer.style.display=''; pagination.innerHTML = buildPagination(totalCount); }
+function buildMembersCardHtml(suffix) {
+  const s = suffix ? '-' + suffix : '';
+  return '<div class="members-card" id="members-card'+s+'" style="max-width:896px">' +
+    '<div class="members-card-hdr">' +
+      '<div class="members-title"><span class="material-icons" style="color:var(--color-text-header)">group</span><span class="members-title-text">Members</span></div>' +
+      '<div class="count-pills"><span class="count-pill" id="mem-pill-s'+s+'">0 students</span><span class="count-pill" id="mem-pill-t'+s+'">0 teachers</span><span class="count-pill" id="mem-pill-st'+s+'">0 staff</span></div>' +
+    '</div>' +
+    '<div class="mem-tabs">' +
+      '<div class="mem-tab active" id="memtab-included'+s+'" data-tab="included" onclick="switchMemTabGeneric(\'included\',\''+suffix+'\')">Included <span class="tc" id="incl-tc'+s+'">0</span></div>' +
+      '<div class="mem-tab" id="memtab-excluded'+s+'" data-tab="excluded" onclick="switchMemTabGeneric(\'excluded\',\''+suffix+'\')">Excluded <span class="tc" id="excl-tc'+s+'">0</span></div>' +
+    '</div>' +
+    '<div id="mem-toolbar-wrap'+s+'"></div>' +
+    '<div id="mem-table-wrap'+s+'"></div>' +
+    '<div class="mem-footer" id="mem-footer'+s+'" style="display:none">' +
+      '<div><select style="border:1px solid var(--color-border-input);border-radius:4px;padding:8px 12px;font-family:var(--font);font-size:16px"><option>Show 10 rows</option></select></div>' +
+      '<div class="mem-pagination" id="mem-pagination'+s+'"></div>' +
+    '</div>' +
+  '</div>';
 }
 
 function renderStep2Layout2() {
-  document.getElementById('view-step2').classList.add('layout2-active');
-  // Hide the left sidebar
   document.querySelector('#view-step2 .wiz-sidebar').style.display = 'none';
-
-  // Show / build the horizontal stepper header
   let l2hdr = document.getElementById('layout2-header');
   if (!l2hdr) {
     l2hdr = document.createElement('div');
@@ -1630,137 +1532,62 @@ function renderStep2Layout2() {
     wizBody.parentNode.insertBefore(l2hdr, wizBody);
   }
   l2hdr.style.display = '';
-  l2hdr.innerHTML =
-    '<div class="layout2-header-top">' +
-      '<div style="flex:1"></div>' +
-      '<div class="layout2-hstepper">' +
-        '<div class="hstep done"><div class="hstep-num" style="font-size:11px">&#10003;</div>Group info</div>' +
-        '<div class="hstep-divider done"></div>' +
-        '<div class="hstep current"><div class="hstep-num">2</div>Add rules and members</div>' +
-        '<div class="hstep-divider"></div>' +
-        '<div class="hstep"><div class="hstep-num">3</div>Apply groups to features</div>' +
-        '<div class="hstep-divider"></div>' +
-        '<div class="hstep"><div class="hstep-num">4</div>Preview</div>' +
-      '</div>' +
-      '<div style="flex:1;display:flex;justify-content:flex-end">' +
-        '<div class="wiz-save-exit" onclick="toastProgress()" style="padding-right:0">Save &amp; Exit</div>' +
-      '</div>' +
-    '</div>';
-
-  // Hide the default stacked wiz-content
+  l2hdr.innerHTML = '<div class="layout2-header-top">' +
+    '<div style="flex:1"></div>' +
+    '<div class="layout2-hstepper">' +
+      '<div class="hstep done"><div class="hstep-num" style="font-size:11px">&#10003;</div>Group info</div>' +
+      '<div class="hstep-divider done"></div>' +
+      '<div class="hstep current"><div class="hstep-num">2</div>Add rules and members</div>' +
+      '<div class="hstep-divider"></div>' +
+      '<div class="hstep"><div class="hstep-num">3</div>Apply groups to features</div>' +
+      '<div class="hstep-divider"></div>' +
+      '<div class="hstep"><div class="hstep-num">4</div>Preview</div>' +
+    '</div>' +
+    '<div style="flex:1;display:flex;justify-content:flex-end"><div class="wiz-save-exit" onclick="toast(\'Progress saved\')" style="padding-right:0">Save &amp; Exit</div></div>' +
+  '</div>';
   const oldContent = document.querySelector('#view-step2 .wiz-content');
   oldContent.style.display = 'none';
-  // Also hide layout 3 body if present
   const l3body = document.getElementById('l3-body');
   if (l3body) l3body.style.display = 'none';
-
-  // Build or refresh the split body
   let splitBody = document.getElementById('split-body-l2');
   if (!splitBody) {
     splitBody = document.createElement('div');
     splitBody.id = 'split-body-l2';
     splitBody.className = 'split-body';
-    splitBody.innerHTML = `
-      <div class="split-left" id="split-left-l2"></div>
-      <div class="split-right" id="split-right-l2"></div>`;
+    splitBody.innerHTML = '<div class="split-left" id="split-left-l2"></div><div class="split-right" id="split-right-l2"></div>';
     document.querySelector('#view-step2 .wiz-body').appendChild(splitBody);
   }
   splitBody.style.display = '';
   document.querySelector('#view-step2 .wiz-body').style.flexDirection = 'column';
   document.querySelector('#view-step2 .wiz-body').style.overflow = 'hidden';
-
-  // Render left column using safe string concatenation (no quotes inside template literals)
   const leftEl = document.getElementById('split-left-l2');
   leftEl.innerHTML =
     '<div class="wiz-section-title" style="margin-bottom:8px">Add rules and members</div>' +
     '<div id="incl-card-l2" style="background:#fff;border:2px solid var(--color-border-card);border-radius:var(--r-md);padding:24px;display:flex;flex-direction:column;gap:20px"></div>' +
     '<div id="excl-card-l2" style="background:#fff;border:2px solid var(--color-border-card);border-radius:var(--r-md);padding:24px;display:flex;flex-direction:column;gap:20px"></div>' +
-    '<div style="padding-top:8px">' +
-      '<button class="btn btn-primary btn-primary-lg" onclick="saveGroupClick()">Save group</button>' +
-    '</div>' +
-    '<div class="proto-nav" style="margin-top:8px">' +
-      '<div class="proto-nav-label">Prototype purposes only</div>' +
-      '<button class="proto-nav-link" onclick="setLayout(1)">Layout option 1</button>' +
-      '<button class="proto-nav-link current">Layout option 2</button>' +
-      '<button class="proto-nav-link" onclick="setLayout(3)">Layout option 3</button>' +
-    '</div>';
-
-  // Render right column using safe string concatenation
+    '<div style="padding-top:8px"><button class="btn btn-primary btn-primary-lg" onclick="saveGroupClick()">Save group</button></div>' +
+    '<div class="proto-nav" style="margin-top:8px"><div class="proto-nav-label">Prototype purposes only</div><button class="proto-nav-link" onclick="setLayout(1)">Layout option 1</button><button class="proto-nav-link current">Layout option 2</button><button class="proto-nav-link" onclick="setLayout(3)">Layout option 3</button></div>';
   const rightEl = document.getElementById('split-right-l2');
-  rightEl.innerHTML =
-    '<div class="members-card" id="members-card-l2" style="border:none;border-radius:0;height:100%;display:flex;flex-direction:column">' +
-      '<div class="members-card-hdr" style="flex-shrink:0">' +
-        '<div class="members-title"><span class="material-icons" style="color:var(--color-text-header)">group</span><span class="members-title-text">Members</span></div>' +
-        '<div class="count-pills">' +
-          '<span class="count-pill" id="mem-pill-s-l2">0 students</span>' +
-          '<span class="count-pill" id="mem-pill-t-l2">0 teachers</span>' +
-          '<span class="count-pill" id="mem-pill-st-l2">0 staff</span>' +
-        '</div>' +
-      '</div>' +
-      '<div class="mem-tabs">' +
-        '<div class="mem-tab active" id="memtab-included-l2" onclick="switchMemTabL2(this.dataset.tab)" data-tab="included">Included <span class="tc" id="incl-tc-l2">0</span></div>' +
-        '<div class="mem-tab" id="memtab-excluded-l2" onclick="switchMemTabL2(this.dataset.tab)" data-tab="excluded">Excluded <span class="tc" id="excl-tc-l2">0</span></div>' +
-      '</div>' +
-      '<div id="mem-toolbar-wrap-l2"></div>' +
-      '<div id="mem-table-wrap-l2" style="flex:1;overflow-y:auto"></div>' +
-      '<div class="mem-footer" id="mem-footer-l2" style="display:none;flex-shrink:0">' +
-        '<div><select style="border:1px solid var(--color-border-input);border-radius:4px;padding:8px 12px;font-family:var(--font);font-size:16px"><option>Show 10 rows</option></select></div>' +
-        '<div class="mem-pagination" id="mem-pagination-l2"></div>' +
-      '</div>' +
-    '</div>';
-
-  // Render rule cards into split left
+  rightEl.innerHTML = buildMembersCardHtml('l2').replace('style="max-width:896px"', 'style="border:none;border-radius:0;height:100%;display:flex;flex-direction:column"');
   renderRulesCardInto('incl', 'incl-card-l2');
   renderRulesCardInto('excl', 'excl-card-l2');
-  renderMembersCardL2();
+  renderMembersCardGeneric('l2');
 }
 
-// Renders a rules card into an arbitrary container id (for layout 2/3 split)
 function renderRulesCardInto(section, containerId) {
-  const rules  = section==='incl' ? inclRules : exclRules;
+  const rules = section==='incl' ? inclRules : exclRules;
   const isIncl = section==='incl';
-  const card   = document.getElementById(containerId);
+  const card = document.getElementById(containerId);
   if (!card) return;
   const totalS = rulesTotalCount(rules);
-  const showPills = rules.length > 0;
-
-  let html =
-    '<div class="rules-hd">' +
-      '<div class="rules-hd-left">' +
-        '<span class="material-icons rules-hd-icon '+(isIncl?'green':'red')+'">'+(isIncl?'check_circle':'cancel')+'</span>' +
-        '<span class="rules-title">'+(isIncl?'Inclusion rules':'Exclusion rules')+'</span>' +
-      '</div>' +
-      '<div class="count-pills" '+(showPills?'':'style="display:none"')+'>' +
-        '<span class="count-pill">'+totalS+' students</span>' +
-        '<span class="count-pill">0 teachers</span>' +
-        '<span class="count-pill">0 staff</span>' +
-      '</div>' +
-    '</div>';
-
+  let html = '<div class="rules-hd"><div class="rules-hd-left"><span class="material-icons rules-hd-icon '+(isIncl?'green':'red')+'">'+(isIncl?'check_circle':'cancel')+'</span><span class="rules-title">'+(isIncl?'Inclusion rules':'Exclusion rules')+'</span></div><div class="count-pills" '+(rules.length?'':'style="display:none"')+'><span class="count-pill">'+totalS+' students</span><span class="count-pill">0 teachers</span><span class="count-pill">0 staff</span></div></div>';
   if (!rules.length) {
     html += '<div class="rules-empty">'+(isIncl?'No inclusion rules yet. Add a rule to define who belongs in this group.':'No exclusion rules yet. Add a rule to exclude specific users.')+'</div>';
   } else {
-    const cards = rules.map(function(rule, idx) {
+    const cards = rules.map(function(rule,idx){
       const est = ruleCountEstimate(rule);
-      const condsHtml = rule.conds.map(function(c, ci) {
-        return '<div class="rule-cond">' +
-          (ci>0?'<span class="cond-op-lbl">AND</span>':'') +
-          '<span class="cond-attr">'+c.prop+' '+c.op.toLowerCase()+':</span>' +
-          c.vals.map(function(v){return '<span class="rc-chip">'+v+'</span>';}).join('') +
-          '</div>';
-      }).join('');
-      return '<div class="rule-card">' +
-        '<div class="rule-card-hd">' +
-          '<span class="rule-lbl">Rule #'+(idx+1)+'</span>' +
-          '<div class="rule-hd-right">' +
-            '<span class="count-pill">'+est+' students</span>' +
-            '<span class="count-pill">0 teachers</span>' +
-            '<div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openRuleModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">edit</span></div>' +
-            '<div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openDelModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">delete</span></div>' +
-          '</div>' +
-        '</div>' +
-        '<div class="rule-conds">'+condsHtml+'</div>' +
-      '</div>';
+      const conds = rule.conds.map(function(c,ci){ return '<div class="rule-cond">'+(ci>0?'<span class="cond-op-lbl">AND</span>':'')+'<span class="cond-attr">'+c.prop+' '+c.op.toLowerCase()+':</span>'+c.vals.map(function(v){return '<span class="rc-chip">'+v+'</span>';}).join('')+'</div>'; }).join('');
+      return '<div class="rule-card"><div class="rule-card-hd"><span class="rule-lbl">Rule #'+(idx+1)+'</span><div class="rule-hd-right"><span class="count-pill">'+est+' students</span><span class="count-pill">0 teachers</span><div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openRuleModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">edit</span></div><div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openDelModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">delete</span></div></div></div><div class="rule-conds">'+conds+'</div></div>';
     }).join('<div class="or-sep">OR</div>');
     html += '<div style="display:flex;flex-direction:column;gap:8px">'+cards+'</div>';
   }
@@ -1768,135 +1595,84 @@ function renderRulesCardInto(section, containerId) {
   card.innerHTML = html;
 }
 
-// Layout 2 members card mirrors renderMembersCard but targets the -l2 elements
-function renderMembersCardL2() {
+function renderMembersCardGeneric(suffix) {
+  const s = suffix ? '-' + suffix : '';
   const inclTotal = sideTotal(inclRules, inclMembers);
   const exclTotal = sideTotal(exclRules, exclMembers);
   const im = manualTypeCounts(inclMembers);
   const ruleInclS = rulesTotalCount(inclRules);
-
-  const ps = document.getElementById('mem-pill-s-l2');
-  const pt = document.getElementById('mem-pill-t-l2');
-  const pst = document.getElementById('mem-pill-st-l2');
-  const itc = document.getElementById('incl-tc-l2');
-  const etc = document.getElementById('excl-tc-l2');
-  if (ps) ps.textContent = (ruleInclS + im.Student) + ' students';
-  if (pt) pt.textContent = im.Teacher + ' teachers';
-  if (pst) pst.textContent = im.Staff + ' staff';
-  if (itc) itc.textContent = inclTotal;
-  if (etc) etc.textContent = exclTotal;
-
-  const ti = document.getElementById('memtab-included-l2');
-  const te = document.getElementById('memtab-excluded-l2');
-  if (ti) ti.classList.toggle('active', membersTab==='included');
-  if (te) te.classList.toggle('active', membersTab==='excluded');
-  renderMembersTableL2();
+  const ps = document.getElementById('mem-pill-s'+s);
+  const pt = document.getElementById('mem-pill-t'+s);
+  const pst = document.getElementById('mem-pill-st'+s);
+  const itc = document.getElementById('incl-tc'+s);
+  const etc = document.getElementById('excl-tc'+s);
+  if(ps) ps.textContent = (ruleInclS + im.Student) + ' students';
+  if(pt) pt.textContent = im.Teacher + ' teachers';
+  if(pst) pst.textContent = im.Staff + ' staff';
+  if(itc) itc.textContent = inclTotal;
+  if(etc) etc.textContent = exclTotal;
+  const ti = document.getElementById('memtab-included'+s);
+  const te = document.getElementById('memtab-excluded'+s);
+  if(ti) ti.classList.toggle('active', membersTab==='included');
+  if(te) te.classList.toggle('active', membersTab==='excluded');
+  renderMembersTableGeneric(suffix);
 }
 
-function switchMemTabL2(tab) {
+function switchMemTabGeneric(tab, suffix) {
   membersTab = tab; memberSearchQ = ''; memberSourceFilter = 'all'; selectedCbs.clear();
-  renderMembersCardL2();
+  renderMembersCardGeneric(suffix);
 }
 
-function renderMembersTableL2() {
+function renderMembersTableGeneric(suffix) {
+  const s = suffix ? '-' + suffix : '';
   const isIncl = membersTab === 'included';
   const entries = isIncl ? inclMembers : exclMembers;
-  const rules   = isIncl ? inclRules   : exclRules;
+  const rules = isIncl ? inclRules : exclRules;
   const ruleCount = rulesTotalCount(rules);
   const manualEntries = entries.filter(e=>e.source==='manual');
-  const manualCount   = manualEntries.length;
+  const manualCount = manualEntries.length;
   const manualRows = manualEntries.map(e=>allMembersPool.find(m=>m.id===e.id)||ALL_USERS.find(u=>u.id===e.id)).filter(Boolean);
   const totalCount = ruleCount + manualCount;
-  const addLabel  = isIncl ? 'Add included member(s)' : 'Add excluded member(s)';
-  const moveLabel = isIncl ? 'Exclude member(s)'      : 'Include member(s)';
-
-  const toolbarWrap = document.getElementById('mem-toolbar-wrap-l2');
-  const tableWrap   = document.getElementById('mem-table-wrap-l2');
-  const footer      = document.getElementById('mem-footer-l2');
-  const pagination  = document.getElementById('mem-pagination-l2');
-  if (!toolbarWrap) return;
-
-  toolbarWrap.innerHTML = `
-    <div class="mem-toolbar">
-      <div class="mem-toolbar-l">
-        <div class="mem-search">
-          <span class="material-icons">search</span>
-          <input type="text" id="mem-search-input-l2" placeholder="Search for ${isIncl?'included':'excluded'} member"
-            value="${memberSearchQ}" oninput="memberSearchQ=this.value.toLowerCase();renderMembersTableL2()">
-        </div>
-      </div>
-      <div class="mem-toolbar-r">
-        <button class="tbtn tbtn-outline" data-tab="${membersTab}" onclick="openAddMemModal(this.dataset.tab);"><span class="material-icons">add_circle_outline</span>${addLabel}</button>
-        <button class="tbtn tbtn-dim" id="move-btn-l2"><span class="material-icons">${isIncl?'remove_circle_outline':'person_add'}</span>${moveLabel}</button>
-      </div>
-    </div>
-    <div class="mem-source-bar">
-      <button class="mem-src-btn ${memberSourceFilter==='all'?'active':''}" onclick="memberSourceFilter='all';renderMembersTableL2()">All <span class="mem-src-count">${totalCount}</span></button>
-      <button class="mem-src-btn ${memberSourceFilter==='rule'?'active':''}" onclick="memberSourceFilter='rule';renderMembersTableL2()">Included by rule <span class="mem-src-count">${ruleCount}</span></button>
-      <button class="mem-src-btn ${memberSourceFilter==='manual'?'active':''}" onclick="memberSourceFilter='manual';renderMembersTableL2()">Manually ${isIncl?'included':'excluded'} <span class="mem-src-count">${manualCount}</span></button>
-    </div>`;
-
-  // Apply same source-filter + search logic as layout 1
+  const addLabel = isIncl ? 'Add included member(s)' : 'Add excluded member(s)';
+  const moveLabel = isIncl ? 'Exclude member(s)' : 'Include member(s)';
+  const tw = document.getElementById('mem-toolbar-wrap'+s);
+  const tblw = document.getElementById('mem-table-wrap'+s);
+  const footer = document.getElementById('mem-footer'+s);
+  const pagination = document.getElementById('mem-pagination'+s);
+  if (!tw) return;
+  tw.innerHTML = '<div class="mem-toolbar"><div class="mem-toolbar-l"><div class="mem-search"><span class="material-icons">search</span><input type="text" placeholder="Search for '+(isIncl?'included':'excluded')+' member" value="'+memberSearchQ+'" oninput="memberSearchQ=this.value.toLowerCase();renderMembersTableGeneric(\''+suffix+'\')"></div></div><div class="mem-toolbar-r"><button class="tbtn tbtn-outline" data-tab="'+membersTab+'" onclick="openAddMemModal(this.dataset.tab)"><span class="material-icons">add_circle_outline</span>'+addLabel+'</button><button class="tbtn tbtn-dim"><span class="material-icons">'+(isIncl?'remove_circle_outline':'person_add')+'</span>'+moveLabel+'</button></div></div><div class="mem-source-bar"><button class="mem-src-btn '+(memberSourceFilter==='all'?'active':'')+'" onclick="memberSourceFilter=\'all\';renderMembersTableGeneric(\''+suffix+'\')">All <span class="mem-src-count">'+totalCount+'</span></button><button class="mem-src-btn '+(memberSourceFilter==='rule'?'active':'')+'" onclick="memberSourceFilter=\'rule\';renderMembersTableGeneric(\''+suffix+'\')">Included by rule <span class="mem-src-count">'+ruleCount+'</span></button><button class="mem-src-btn '+(memberSourceFilter==='manual'?'active':'')+'" onclick="memberSourceFilter=\'manual\';renderMembersTableGeneric(\''+suffix+'\')">Manually '+(isIncl?'included':'excluded')+' <span class="mem-src-count">'+manualCount+'</span></button></div>';
   if (memberSourceFilter === 'rule') {
-    renderRuleMatchedPlaceholderInto(rules, isIncl, tableWrap);
-    if (footer) footer.style.display = '';
-    if (pagination) pagination.innerHTML = buildPagination(ruleCount);
+    renderRuleMatchedPlaceholderInto(rules, isIncl, tblw);
+    if(footer){footer.style.display='';pagination.innerHTML=buildPagination(ruleCount);}
     return;
   }
   const q = memberSearchQ;
   const rows = q ? manualRows.filter(m=>m.name.toLowerCase().includes(q)||m.email.toLowerCase().includes(q)) : manualRows;
   if (memberSourceFilter === 'manual' && !rows.length) {
-    tableWrap.innerHTML = `<div class="mem-empty"><span class="material-icons">person_search</span><div class="mem-empty-title">No manually ${isIncl?'included':'excluded'} members</div><div class="mem-empty-sub">${isIncl?'All current members were matched by rules.':'No members have been manually excluded.'}</div></div>`;
-    if (footer) footer.style.display = 'none';
+    tblw.innerHTML = '<div class="mem-empty"><span class="material-icons">person_search</span><div class="mem-empty-title">No manually '+(isIncl?'included':'excluded')+' members</div></div>';
+    if(footer) footer.style.display = 'none';
     return;
   }
   if (!rows.length && ruleCount===0) {
-    tableWrap.innerHTML = `<div class="mem-empty"><span class="material-icons">${isIncl?'group_add':'person_off'}</span><div class="mem-empty-title">${isIncl?'No included members yet':'No excluded members'}</div><div class="mem-empty-sub">${isIncl?'Add an inclusion rule or manually add specific members.':'Exclude members from the included tab, or add exclusion rules.'}</div></div>`;
-    if (footer) footer.style.display = 'none';
+    tblw.innerHTML = '<div class="mem-empty"><span class="material-icons">'+(isIncl?'group_add':'person_off')+'</span><div class="mem-empty-title">'+(isIncl?'No included members yet':'No excluded members')+'</div></div>';
+    if(footer) footer.style.display = 'none';
     return;
   }
-  const allDisplayRows = buildCombinedRows(rules, rows, isIncl);
-  tableWrap.innerHTML = `<div style="overflow-x:auto"><table class="mem-tbl"><thead><tr><th style="width:40px;padding:12px 16px 12px 24px"></th><th>Name</th><th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th></tr></thead><tbody>${allDisplayRows}</tbody></table></div>`;
-  if (footer) { footer.style.display = ''; pagination.innerHTML = buildPagination(totalCount); }
+  tblw.innerHTML = '<div style="overflow-x:auto"><table class="mem-tbl"><thead><tr><th style="width:40px;padding:12px 16px 12px 24px"></th><th>Name</th><th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th></tr></thead><tbody>'+buildCombinedRows(rules, rows, isIncl)+'</tbody></table></div>';
+  if(footer){footer.style.display='';pagination.innerHTML=buildPagination(totalCount);}
 }
 
 function renderRuleMatchedPlaceholderInto(rules, isIncl, container) {
   if (!rules.length) {
-    container.innerHTML =
-      '<div class="mem-empty"><span class="material-icons">rule</span>' +
-      '<div class="mem-empty-title">No '+(isIncl?'inclusion':'exclusion')+' rules</div>' +
-      '<div class="mem-empty-sub">Add a rule to automatically match members.</div></div>';
+    container.innerHTML = '<div class="mem-empty"><span class="material-icons">rule</span><div class="mem-empty-title">No '+(isIncl?'inclusion':'exclusion')+' rules</div><div class="mem-empty-sub">Add a rule to automatically match members.</div></div>';
     return;
   }
   const samplePool = isIncl ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL;
   const tab = isIncl ? 'included' : 'excluded';
   const tbody = samplePool.map(function(m){
-    return '<tr>' +
-      '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
-      '<td>'+m.name+'</td>' +
-      '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
-      '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
-      '<td class="right">'+(m.grade||'—')+'</td>' +
-      '<td>'+m.school+'</td>' +
-      '<td class="right">'+(m.gpa||'—')+'</td>' +
-      '<td style="width:40px;padding:10px 12px">' +
-        '<div class="action-sm" data-id="'+m.id+'" data-tab="'+tab+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
-          '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
-        '</div>' +
-      '</td>' +
-    '</tr>';
+    return '<tr><td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td><td>'+m.name+'</td><td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td><td><span class="type-chip-mem">'+m.type+'</span></td><td class="right">'+(m.grade||'—')+'</td><td>'+m.school+'</td><td class="right">'+(m.gpa||'—')+'</td><td style="width:40px;padding:10px 12px"><div class="action-sm" data-id="'+m.id+'" data-tab="'+tab+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)"><span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span></div></td></tr>';
   }).join('');
-  container.innerHTML =
-    '<div style="overflow-x:auto"><table class="mem-tbl">' +
-    '<thead><tr>' +
-      '<th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()" style="cursor:pointer"></span></th>' +
-      '<th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th>' +
-      '<th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>' +
-    '</tr></thead>' +
-    '<tbody>'+tbody+'</tbody></table></div>' +
-    '<div style="padding:10px 24px;background:var(--color-bg-secondary);font-size:13px;color:var(--color-text-subtext);border-top:1px solid var(--color-border-sec)">' +
-      'Showing a sample of '+(isIncl?'rule-matched':'rule-excluded')+' members. Total: <strong>'+rulesTotalCount(rules)+'</strong>' +
-    '</div>';
+  container.innerHTML = '<div style="overflow-x:auto"><table class="mem-tbl"><thead><tr><th style="width:40px;padding:12px 16px 12px 24px"></th><th>Name</th><th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th></tr></thead><tbody>'+tbody+'</tbody></table></div><div style="padding:10px 24px;background:var(--color-bg-secondary);font-size:13px;color:var(--color-text-subtext);border-top:1px solid var(--color-border-sec)">Showing a sample of '+(isIncl?'rule-matched':'rule-excluded')+' members. Total: <strong>'+rulesTotalCount(rules)+'</strong></div>';
 }
 
 /* ═══════════════════════════════════════════
@@ -1909,67 +1685,40 @@ function openDetails(group) {
   document.getElementById('del-type-hint').textContent = group.name;
   document.getElementById('info-desc').textContent = group.desc || '—';
   document.getElementById('info-mgr').textContent = group.mgr || '—';
-
-  // Compute live member counts from the group's rules (same function used in wizard)
   const gInclRules = group.inclRules || [];
   const gExclRules = group.exclRules || [];
-  const inclTotal  = rulesTotalCount(gInclRules);
-  const exclTotal  = rulesTotalCount(gExclRules);
-  const netTotal   = Math.max(0, inclTotal - exclTotal);
-
-  // Rough type breakdown: if rules mention User type we can infer, otherwise treat as students
+  const inclTotal = rulesTotalCount(gInclRules);
+  const exclTotal = rulesTotalCount(gExclRules);
+  const netTotal = Math.max(0, inclTotal - exclTotal);
   const detectType = (rules) => {
-    for(const r of rules){
-      for(const c of r.conds){
-        if(c.prop==='User type'){
-          if(c.vals.includes('Teachers')) return 'Teacher';
-          if(c.vals.includes('Staff'))    return 'Staff';
-        }
-      }
-    }
-    return 'Student';
+    for(const r of rules){for(const c of r.conds){if(c.prop==='User type'){if(c.vals.includes('Teachers'))return 'Teacher';if(c.vals.includes('Staff'))return 'Staff';}}} return 'Student';
   };
   const dominantType = detectType(gInclRules);
-  const students  = dominantType==='Student' ? netTotal : 0;
-  const teachers  = dominantType==='Teacher' ? netTotal : 0;
-  const staff     = dominantType==='Staff'   ? netTotal : 0;
-
-  // Inject into stat cells
-  document.getElementById('det-stat-total').textContent    = netTotal.toLocaleString();
-  document.getElementById('det-stat-students').textContent = students.toLocaleString();
-  document.getElementById('det-stat-teachers').textContent = teachers.toLocaleString();
-  document.getElementById('det-stat-staff').textContent    = staff.toLocaleString();
-
-  // Members tab count badge
+  document.getElementById('det-stat-total').textContent = netTotal.toLocaleString();
+  document.getElementById('det-stat-students').textContent = (dominantType==='Student'?netTotal:0).toLocaleString();
+  document.getElementById('det-stat-teachers').textContent = (dominantType==='Teacher'?netTotal:0).toLocaleString();
+  document.getElementById('det-stat-staff').textContent = (dominantType==='Staff'?netTotal:0).toLocaleString();
   document.getElementById('dtab-members-count').textContent = netTotal.toLocaleString();
-
-  // Reset to members tab and render the sample member rows
   switchDetTab('members');
   renderDetMembers(DET_MEMBERS);
-
-  // Update pagination to reflect the computed total
   document.getElementById('det-pagination').innerHTML = buildDetPagination(netTotal);
-
   document.getElementById('view-overview').classList.remove('active');
   document.getElementById('view-details').classList.add('active');
   document.querySelector('.det-content').scrollTop = 0;
 }
-
 function buildDetPagination(total){
-  if(!total || total<=10) return `<button class="pg-btn active">1</button>`;
+  if(!total||total<=10) return '<button class="pg-btn active">1</button>';
   const pages = Math.min(Math.ceil(total/10), 12);
-  let html = `<button class="pg-btn active">1</button>`;
-  for(let i=2;i<=Math.min(pages,5);i++) html+=`<button class="pg-btn" onclick="toast('Page ${i}')">${i}</button>`;
-  if(pages>6) html+=`<button class="pg-btn dots">...</button><button class="pg-btn" onclick="toast('Page ${pages}')">${pages}</button>`;
-  html+=`<button class="pg-btn" onclick="toast('Next page')">›</button>`;
+  let html = '<button class="pg-btn active">1</button>';
+  for(let i=2;i<=Math.min(pages,5);i++) html+='<button class="pg-btn" onclick="toast(\'Page '+i+'\')">'+i+'</button>';
+  if(pages>6) html+='<button class="pg-btn dots">...</button><button class="pg-btn" onclick="toast(\'Page '+pages+'\')">'+pages+'</button>';
+  html+='<button class="pg-btn" onclick="toast(\'Next page\')">›</button>';
   return html;
 }
-
 function closeDetails() {
   document.getElementById('view-details').classList.remove('active');
   document.getElementById('view-overview').classList.add('active');
 }
-
 function switchDetTab(tab) {
   ['members','applications','features','roles','groups'].forEach(t=>{
     document.getElementById('dtab-'+t).classList.toggle('selected', t===tab);
@@ -1977,27 +1726,18 @@ function switchDetTab(tab) {
     if (panel) panel.style.display = t===tab ? '' : 'none';
   });
 }
-
 function renderDetMembers(rows) {
   const tbody = document.getElementById('det-members-tbody');
   tbody.innerHTML = rows.map(m => {
     const typeCls = m.type==='Student'?'tc-student':m.type==='Teacher'?'tc-teacher':'tc-staff';
-    return `<tr>
-      <td class="name-cell" onclick="toastUserProfile()">${m.name}</td>
-      <td style="color:var(--color-text-subtext)">${m.email}</td>
-      <td><span class="type-chip ${typeCls}">${m.type}</span></td>
-      <td class="right">${m.grade||'—'}</td>
-      <td>${m.school}</td>
-    </tr>`;
+    return '<tr><td class="name-cell" onclick="toast(\'User profile — out of scope\')">'+m.name+'</td><td style="color:var(--color-text-subtext)">'+m.email+'</td><td><span class="type-chip '+typeCls+'">'+m.type+'</span></td><td class="right">'+(m.grade||'—')+'</td><td>'+m.school+'</td></tr>';
   }).join('');
 }
-
 function filterDetMembers() {
   const q = document.getElementById('det-mem-search').value.toLowerCase();
   const rows = q ? DET_MEMBERS.filter(m=>m.name.toLowerCase().includes(q)||m.email.toLowerCase().includes(q)||m.school.toLowerCase().includes(q)) : DET_MEMBERS;
   renderDetMembers(rows);
 }
-
 function toggleInfoPanel(e) {
   e.stopPropagation();
   document.getElementById('info-panel').classList.toggle('open');
@@ -2005,9 +1745,7 @@ function toggleInfoPanel(e) {
 document.addEventListener('click', function(e) {
   const panel = document.getElementById('info-panel');
   const btn = document.getElementById('info-btn');
-  if (panel && !panel.contains(e.target) && btn && !btn.contains(e.target)) {
-    panel.classList.remove('open');
-  }
+  if (panel && !panel.contains(e.target) && btn && !btn.contains(e.target)) panel.classList.remove('open');
 });
 
 /* ═══════════════════════════════════════════
@@ -2020,9 +1758,7 @@ function openDeleteModal() {
   document.getElementById('del-confirm-btn').style.cursor = 'default';
   document.getElementById('del-group-overlay').classList.add('open');
 }
-function closeDeleteModal() {
-  document.getElementById('del-group-overlay').classList.remove('open');
-}
+function closeDeleteModal() { document.getElementById('del-group-overlay').classList.remove('open'); }
 function onDelConfirmInput(el) {
   const groupName = currentGroup ? currentGroup.name : '';
   const matches = el.value.trim() === groupName;
@@ -2031,29 +1767,17 @@ function onDelConfirmInput(el) {
   btn.style.opacity = matches ? '1' : '.4';
   btn.style.cursor = matches ? 'pointer' : 'default';
 }
-function confirmDeleteGroup() {
-  closeDeleteModal();
-  closeDetails();
-  toast('Group deleted successfully');
-}
-
-/* ═══════════════════════════════════════════
-   WIZARD OPEN FROM DETAILS
-   ═══════════════════════════════════════════ */
-function openWizardFromDetails() {
-  wizardReturnView = 'details';
-  openWizard(currentGroup ? currentGroup.name : null);
-}
+function confirmDeleteGroup() { closeDeleteModal(); closeDetails(); toast('Group deleted successfully'); }
 
 /* ═══════════════════════════════════════════
    WIZARD
    ═══════════════════════════════════════════ */
+function openWizardFromDetails() { wizardReturnView = 'details'; openWizard(currentGroup ? currentGroup.name : null); }
 function openWizard(groupName) {
   const isNew = !groupName;
   isEditMode = !isNew;
   if (!wizardReturnView) wizardReturnView = 'overview';
   const name = groupName || '';
-
   document.getElementById('wiz-prefix').textContent = (isNew?'Create User Group':'Edit User Groups') + '\u00a0|\u00a0';
   document.getElementById('wiz-name-title').textContent = isNew ? 'New group' : name;
   document.getElementById('wiz-name').value = name;
@@ -2063,32 +1787,24 @@ function openWizard(groupName) {
   document.getElementById('char-count').textContent = '0/150 characters';
   document.getElementById('wiz-mgr').value = '';
   document.getElementById('mgr-chip').classList.remove('visible');
-
   if (!isNew && name === 'Honor Roll Students') {
     document.getElementById('wiz-desc').value = 'Students with outstanding academic performance';
     document.getElementById('char-count').textContent = '46/150 characters';
     document.getElementById('wiz-mgr').value = 'dw';
     showChip('dw');
   }
-
-  // hide current view, show wizard
   document.getElementById('view-overview').classList.remove('active');
   document.getElementById('view-details').classList.remove('active');
   document.getElementById('view-wizard').classList.add('active');
   document.querySelector('#view-wizard .wiz-content').scrollTop = 0;
   setTimeout(()=>document.getElementById('wiz-name').focus(),60);
 }
-
 function closeWizard() {
   document.getElementById('view-wizard').classList.remove('active');
-  if (wizardReturnView === 'details' && currentGroup) {
-    document.getElementById('view-details').classList.add('active');
-  } else {
-    document.getElementById('view-overview').classList.add('active');
-  }
+  if (wizardReturnView === 'details' && currentGroup) document.getElementById('view-details').classList.add('active');
+  else document.getElementById('view-overview').classList.add('active');
   wizardReturnView = 'overview';
 }
-
 function nextStep() {
   const name = document.getElementById('wiz-name').value.trim();
   if (!name) {
@@ -2099,46 +1815,55 @@ function nextStep() {
   }
   openStep2(name);
 }
-
 function openStep2(groupName) {
   document.getElementById('s2-prefix').textContent = (isEditMode?'Edit User Groups':'Create User Group') + '\u00a0|\u00a0';
   document.getElementById('s2-name-title').textContent = groupName || 'New group';
   inclRules = isEditMode ? JSON.parse(JSON.stringify(EDIT_INCL_RULES)) : [];
   exclRules = isEditMode ? JSON.parse(JSON.stringify(EDIT_EXCL_RULES)) : [];
-  // Tag pre-populated members as 'rule' (matched by rules), manually added ones will be 'manual'
   inclMembers = isEditMode ? EDIT_INCLUDED_POOL.map(m=>({id:m.id,source:'rule'})) : [];
   exclMembers = isEditMode ? EDIT_EXCLUDED_POOL.map(m=>({id:m.id,source:'rule'})) : [];
   allMembersPool = [...EDIT_INCLUDED_POOL,...EDIT_EXCLUDED_POOL];
   membersTab='included'; memberSearchQ=''; memberSourceFilter='all'; selectedCbs.clear();
-
-  // Reset to layout 1 each time step 2 opens
-  step2Layout = 1;
-  l3SubStep = 1;
-  // Clean up any leftover layout 2 or 3 elements
-  const oldSplit = document.getElementById('split-body-l2');
-  if (oldSplit) oldSplit.remove();
-  const oldHdr = document.getElementById('layout2-header');
-  if (oldHdr) oldHdr.remove();
-  const oldL3 = document.getElementById('l3-body');
-  if (oldL3) oldL3.remove();
-  const sidebar = document.querySelector('#view-step2 .wiz-sidebar');
-  if (sidebar) sidebar.style.display = '';
-  const oldContent = document.querySelector('#view-step2 .wiz-content');
-  if (oldContent) oldContent.style.display = '';
+  step2Layout = 1; l3SubStep = 1;
+  const oldSplit = document.getElementById('split-body-l2'); if (oldSplit) oldSplit.remove();
+  const oldHdr = document.getElementById('layout2-header'); if (oldHdr) oldHdr.remove();
+  const oldL3 = document.getElementById('l3-body'); if (oldL3) oldL3.remove();
+  document.querySelector('#view-step2 .wiz-sidebar').style.display = '';
+  document.querySelector('#view-step2 .wiz-content').style.display = '';
   document.querySelector('#view-step2 .wiz-body').style.flexDirection = '';
   document.querySelector('#view-step2 .wiz-body').style.overflow = '';
-  // Reset proto nav active state (buttons are now in .wiz-next-proto)
-  document.querySelectorAll('#view-step2 .proto-nav-link').forEach((btn, i) => {
-    btn.classList.toggle('current', i === 0);
-  });
+  document.querySelectorAll('#view-step2 .proto-nav-link').forEach((btn, i) => { btn.classList.toggle('current', i === 0); });
   renderS2();
   document.getElementById('view-wizard').classList.remove('active');
   document.getElementById('view-step2').classList.add('active');
   document.querySelector('#view-step2 .wiz-content').scrollTop = 0;
 }
-function goBackStep1() {
+function goBackStep1() { document.getElementById('view-step2').classList.remove('active'); document.getElementById('view-wizard').classList.add('active'); }
+function saveGroup() {
+  const groupName = document.getElementById('s2-name-title').textContent.trim();
+  const wizDescEl = document.getElementById('wiz-desc');
+  if (!isEditMode) {
+    const newGroup = {
+      id: 'g' + Date.now(),
+      name: groupName,
+      desc: (wizDescEl ? wizDescEl.value : '') || '',
+      inclRules: JSON.parse(JSON.stringify(inclRules)),
+      exclRules: JSON.parse(JSON.stringify(exclRules)),
+      members: 0,
+      inUse: false
+    };
+    GROUPS.unshift(newGroup);
+  }
+  // Reset search and show full list so new group is visible
+  const searchEl = document.getElementById('search-input');
+  if (searchEl) searchEl.value = '';
+  filteredGroups = [...GROUPS];
   document.getElementById('view-step2').classList.remove('active');
-  document.getElementById('view-wizard').classList.add('active');
+  document.getElementById('view-wizard').classList.remove('active');
+  document.getElementById('view-overview').classList.add('active');
+  renderTable();
+  toast(isEditMode ? 'Group updated successfully' : 'Group created successfully');
+  wizardReturnView = 'overview';
 }
 
 /* ═══════════════════════════════════════════
@@ -2146,21 +1871,13 @@ function goBackStep1() {
    ═══════════════════════════════════════════ */
 function renderS2(){
   renderRulesCard('incl'); renderRulesCard('excl'); renderMembersCard();
-  // Also refresh layout 2 panels if active
-  if (step2Layout === 2) {
-    renderRulesCardInto('incl', 'incl-card-l2');
-    renderRulesCardInto('excl', 'excl-card-l2');
-    renderMembersCardL2();
-  }
-  // Also refresh layout 3 if active
-  if (step2Layout === 3) {
-    renderL3SubStep();
-  }
+  if (step2Layout === 2) { renderRulesCardInto('incl','incl-card-l2'); renderRulesCardInto('excl','excl-card-l2'); renderMembersCardGeneric('l2'); }
+  if (step2Layout === 3) renderL3SubStep();
 }
-
 function renderRulesCard(section){
   const rules=section==='incl'?inclRules:exclRules,isIncl=section==='incl';
   const card=document.getElementById(section+'-card');
+  if(!card)return;
   const totalS=rulesTotalCount(rules);
   let html='<div class="rules-hd"><div class="rules-hd-left"><span class="material-icons rules-hd-icon '+(isIncl?'green':'red')+'">'+(isIncl?'check_circle':'cancel')+'</span><span class="rules-title">'+(isIncl?'Inclusion rules':'Exclusion rules')+'</span></div><div class="count-pills" '+(rules.length?'':'style="display:none"')+'><span class="count-pill">'+totalS+' students</span><span class="count-pill">0 teachers</span><span class="count-pill">0 staff</span></div></div>';
   if(!rules.length){
@@ -2168,387 +1885,130 @@ function renderRulesCard(section){
   } else {
     const cards=rules.map(function(rule,idx){
       const est=ruleCountEstimate(rule);
-      const conds=rule.conds.map(function(c,ci){
-        return '<div class="rule-cond">'+(ci>0?'<span class="cond-op-lbl">AND</span>':'')+'<span class="cond-attr">'+c.prop+' '+c.op.toLowerCase()+':</span>'+c.vals.map(function(v){return '<span class="rc-chip">'+v+'</span>';}).join('')+'</div>';
-      }).join('');
-      return '<div class="rule-card"><div class="rule-card-hd"><span class="rule-lbl">Rule #'+(idx+1)+'</span><div class="rule-hd-right"><span class="count-pill">'+est+' students</span><span class="count-pill">0 teachers</span><span class="count-pill">0 staff</span>'+
-        '<div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openRuleModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">edit</span></div>'+
-        '<div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openDelModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">delete</span></div>'+
-        '</div></div><div class="rule-conds">'+conds+'</div></div>';
+      const conds=rule.conds.map(function(c,ci){ return '<div class="rule-cond">'+(ci>0?'<span class="cond-op-lbl">AND</span>':'')+'<span class="cond-attr">'+c.prop+' '+c.op.toLowerCase()+':</span>'+c.vals.map(function(v){return '<span class="rc-chip">'+v+'</span>';}).join('')+'</div>'; }).join('');
+      return '<div class="rule-card"><div class="rule-card-hd"><span class="rule-lbl">Rule #'+(idx+1)+'</span><div class="rule-hd-right"><span class="count-pill">'+est+' students</span><span class="count-pill">0 teachers</span><span class="count-pill">0 staff</span><div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openRuleModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">edit</span></div><div class="rule-icon-btn" data-sec="'+section+'" data-rid="'+rule.id+'" onclick="openDelModal(this.dataset.sec,this.dataset.rid)"><span class="material-icons">delete</span></div></div></div><div class="rule-conds">'+conds+'</div></div>';
     }).join('<div class="or-sep">OR</div>');
     html+='<div style="display:flex;flex-direction:column;gap:8px">'+cards+'</div>';
   }
   html+='<button class="add-rule-btn" data-sec="'+section+'" onclick="openRuleModal(this.dataset.sec,null)"><span class="material-icons">add_circle</span>Add a rule</button>';
   card.innerHTML=html;
 }
-
 function renderMembersCard(){
-  // #3: Net included count subtracts members that are also excluded
   const exclIds = new Set(exclMembers.map(e=>e.id));
   const inclIds = new Set(inclMembers.map(e=>e.id));
   const overlap = [...inclIds].filter(id=>exclIds.has(id)).length;
   const inclTotal = Math.max(0, sideTotal(inclRules, inclMembers) - overlap);
   const exclTotal = sideTotal(exclRules, exclMembers);
-
   const im = manualTypeCounts(inclMembers);
   const ruleInclS = rulesTotalCount(inclRules);
-
   document.getElementById('mem-pill-s').textContent = (ruleInclS + im.Student) + ' students';
   document.getElementById('mem-pill-t').textContent = im.Teacher + ' teachers';
   document.getElementById('mem-pill-st').textContent = im.Staff + ' staff';
   document.getElementById('incl-tc').textContent = inclTotal;
   document.getElementById('excl-tc').textContent = exclTotal;
-
   document.getElementById('memtab-included').classList.toggle('active', membersTab==='included');
   document.getElementById('memtab-excluded').classList.toggle('active', membersTab==='excluded');
   renderMembersTable();
 }
-
 function switchMemTab(tab){
   membersTab=tab; memberSearchQ=''; memberSourceFilter='all'; selectedCbs.clear();
   const si=document.getElementById('mem-search-input');if(si)si.value='';
   renderMembersCard();
 }
-
-function setSourceFilter(f){
-  memberSourceFilter=f;
-  renderMembersTable();
-}
-
-function filterMembers(){
-  memberSearchQ=(document.getElementById('mem-search-input')||{}).value?.toLowerCase()||'';
-  renderMembersTable();
-}
-
+function setSourceFilter(f){ memberSourceFilter=f; renderMembersTable(); }
+function filterMembers(){ memberSearchQ=(document.getElementById('mem-search-input')||{}).value?.toLowerCase()||''; renderMembersTable(); }
 function renderMembersTable(){
   const isIncl = membersTab==='included';
   const entries = isIncl ? inclMembers : exclMembers;
-  const rules   = isIncl ? inclRules   : exclRules;
+  const rules = isIncl ? inclRules : exclRules;
   const ruleCount = rulesTotalCount(rules);
   const manualEntries = entries.filter(e=>e.source==='manual');
-  const manualCount   = manualEntries.length;
-
-  // #3: For included tab, hide members that are also in the excluded list
+  const manualCount = manualEntries.length;
   const oppositeIds = isIncl ? new Set(exclMembers.map(e=>e.id)) : new Set(inclMembers.map(e=>e.id));
-
-  const manualRows = manualEntries
-    .filter(e=>!oppositeIds.has(e.id))
-    .map(e=>allMembersPool.find(m=>m.id===e.id)||ALL_USERS.find(u=>u.id===e.id))
-    .filter(Boolean);
-
-  // Net count: subtract overlap for included tab
+  const manualRows = manualEntries.filter(e=>!oppositeIds.has(e.id)).map(e=>allMembersPool.find(m=>m.id===e.id)||ALL_USERS.find(u=>u.id===e.id)).filter(Boolean);
   const overlapCount = isIncl ? [...new Set(inclMembers.map(e=>e.id))].filter(id=>oppositeIds.has(id)).length : 0;
   const netRuleCount = Math.max(0, ruleCount - overlapCount);
   const totalCount = netRuleCount + manualCount;
-
-  // Toolbar
-  const addLabel  = isIncl ? 'Add included member(s)' : 'Add excluded member(s)';
-  const moveLabel = isIncl ? 'Exclude member(s)'      : 'Include member(s)';
+  const addLabel = isIncl ? 'Add included member(s)' : 'Add excluded member(s)';
+  const moveLabel = isIncl ? 'Exclude member(s)' : 'Include member(s)';
   const displayRuleCount = isIncl ? netRuleCount : ruleCount;
-
-  document.getElementById('mem-toolbar-wrap').innerHTML = `
-    <div class="mem-toolbar">
-      <div class="mem-toolbar-l">
-        <div class="mem-search">
-          <span class="material-icons">search</span>
-          <input type="text" id="mem-search-input"
-            placeholder="Search for ${isIncl?'included':'excluded'} member"
-            value="${memberSearchQ}" oninput="filterMembers()">
-        </div>
-      </div>
-      <div class="mem-toolbar-r">
-        <button class="tbtn tbtn-outline" data-tab="${membersTab}" onclick="openAddMemModal(this.dataset.tab)">
-          <span class="material-icons">add_circle_outline</span>${addLabel}
-        </button>
-        <button class="tbtn tbtn-dim" id="move-btn" data-tab="${membersTab}">
-          <span class="material-icons">${isIncl?'remove_circle_outline':'person_add'}</span>${moveLabel}
-        </button>
-      </div>
-    </div>
-    <div class="mem-source-bar">
-      <button class="mem-src-btn ${memberSourceFilter==='all'?'active':''}" onclick="setSourceFilter('all')">
-        All <span class="mem-src-count">${totalCount}</span>
-      </button>
-      <button class="mem-src-btn ${memberSourceFilter==='rule'?'active':''}" onclick="setSourceFilter('rule')">
-        ${isIncl?'Included by rule':'Excluded by rule'} <span class="mem-src-count">${displayRuleCount}</span>
-      </button>
-      <button class="mem-src-btn ${memberSourceFilter==='manual'?'active':''}" onclick="setSourceFilter('manual')">
-        Manually ${isIncl?'included':'excluded'} <span class="mem-src-count">${manualCount}</span>
-      </button>
-    </div>`;
+  document.getElementById('mem-toolbar-wrap').innerHTML =
+    '<div class="mem-toolbar"><div class="mem-toolbar-l"><div class="mem-search"><span class="material-icons">search</span><input type="text" id="mem-search-input" placeholder="Search for '+(isIncl?'included':'excluded')+' member" value="'+memberSearchQ+'" oninput="filterMembers()"></div></div><div class="mem-toolbar-r"><button class="tbtn tbtn-outline" data-tab="'+membersTab+'" onclick="openAddMemModal(this.dataset.tab)"><span class="material-icons">add_circle_outline</span>'+addLabel+'</button><button class="tbtn tbtn-dim" id="move-btn" data-tab="'+membersTab+'"><span class="material-icons">'+(isIncl?'remove_circle_outline':'person_add')+'</span>'+moveLabel+'</button></div></div>' +
+    '<div class="mem-source-bar"><button class="mem-src-btn '+(memberSourceFilter==='all'?'active':'')+'" onclick="setSourceFilter(\'all\')">All <span class="mem-src-count">'+totalCount+'</span></button><button class="mem-src-btn '+(memberSourceFilter==='rule'?'active':'')+'" onclick="setSourceFilter(\'rule\')">'+(isIncl?'Included by rule':'Excluded by rule')+' <span class="mem-src-count">'+displayRuleCount+'</span></button><button class="mem-src-btn '+(memberSourceFilter==='manual'?'active':'')+'" onclick="setSourceFilter(\'manual\')">Manually '+(isIncl?'included':'excluded')+' <span class="mem-src-count">'+manualCount+'</span></button></div>';
   updateMoveBtnState();
-  // #1: Restore focus and caret position in search input after re-render
-  if(memberSearchQ){
-    const si=document.getElementById('mem-search-input');
-    if(si){const len=si.value.length;si.focus();si.setSelectionRange(len,len);}
-  }
-
-  // Decide what rows to show based on source filter
+  if(memberSearchQ){const si=document.getElementById('mem-search-input');if(si){const len=si.value.length;si.focus();si.setSelectionRange(len,len);}}
   if(memberSourceFilter === 'rule'){
     renderRuleMatchedPlaceholder(rules, isIncl, oppositeIds);
-    document.getElementById('mem-footer').style.display = '';
-    document.getElementById('mem-pagination').innerHTML = buildPagination(displayRuleCount);
+    document.getElementById('mem-footer').style.display='';
+    document.getElementById('mem-pagination').innerHTML=buildPagination(displayRuleCount);
     return;
   }
-
-  // 'manual' or 'all' — filter manualRows by search query
   const q = memberSearchQ;
   const rows = q ? manualRows.filter(m=>m.name.toLowerCase().includes(q)||m.email.toLowerCase().includes(q)) : manualRows;
-
   if(memberSourceFilter === 'manual'){
-    // Show only manual rows (no rule placeholder)
     if(!rows.length){
-      document.getElementById('mem-table-wrap').innerHTML = `
-        <div class="mem-empty">
-          <span class="material-icons">person_search</span>
-          <div class="mem-empty-title">No manually ${isIncl?'included':'excluded'} members</div>
-          <div class="mem-empty-sub">${isIncl?'All current members were matched by rules. Use the button above to manually add specific members.':'No members have been manually excluded. Use the button above to manually exclude specific members.'}</div>
-        </div>`;
+      document.getElementById('mem-table-wrap').innerHTML='<div class="mem-empty"><span class="material-icons">person_search</span><div class="mem-empty-title">No manually '+(isIncl?'included':'excluded')+' members</div><div class="mem-empty-sub">'+(isIncl?'All current members were matched by rules.':'No members manually excluded.')+'</div></div>';
       document.getElementById('mem-footer').style.display='none';
       return;
     }
     renderManualRowsTable(rows, isIncl);
     document.getElementById('mem-footer').style.display='';
-    document.getElementById('mem-pagination').innerHTML = buildPagination(rows.length);
+    document.getElementById('mem-pagination').innerHTML=buildPagination(rows.length);
     return;
   }
-
-  // 'all' — show rule placeholder rows first, then manual rows
   if(!rows.length && ruleCount===0){
-    document.getElementById('mem-table-wrap').innerHTML = `
-      <div class="mem-empty">
-        <span class="material-icons">${isIncl?'group_add':'person_off'}</span>
-        <div class="mem-empty-title">${isIncl?'No included members yet':'No excluded members'}</div>
-        <div class="mem-empty-sub">${isIncl?'Add an inclusion rule or manually add specific members.':'Exclude members from the included tab, or add exclusion rules.'}</div>
-      </div>`;
+    document.getElementById('mem-table-wrap').innerHTML='<div class="mem-empty"><span class="material-icons">'+(isIncl?'group_add':'person_off')+'</span><div class="mem-empty-title">'+(isIncl?'No included members yet':'No excluded members')+'</div><div class="mem-empty-sub">'+(isIncl?'Add an inclusion rule or manually add specific members.':'Exclude members from the included tab, or add exclusion rules.')+'</div></div>';
     document.getElementById('mem-footer').style.display='none';
     return;
   }
-
-  // Build combined table: rule-matched sample rows + manual rows
   const allDisplayRows = buildCombinedRows(rules, rows, isIncl);
-  document.getElementById('mem-table-wrap').innerHTML = `
-    <div style="overflow-x:auto">
-    <table class="mem-tbl">
-      <thead><tr>
-        <th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()" style="cursor:pointer"></span></th>
-        <th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th>
-        <th>Email</th><th>User type</th>
-        <th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>
-      </tr></thead>
-      <tbody>${allDisplayRows}</tbody>
-    </table></div>`;
-
+  document.getElementById('mem-table-wrap').innerHTML='<div style="overflow-x:auto"><table class="mem-tbl"><thead><tr><th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()" style="cursor:pointer"></span></th><th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th><th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th></tr></thead><tbody>'+allDisplayRows+'</tbody></table></div>';
   selectedCbs.forEach(id=>{const el=document.getElementById('cb-'+id);if(el)el.classList.add('checked');});
   document.getElementById('mem-footer').style.display='';
-  document.getElementById('mem-pagination').innerHTML = buildPagination(totalCount);
+  document.getElementById('mem-pagination').innerHTML=buildPagination(totalCount);
 }
-
 function buildPagination(total){
   if(total<=10) return '<button class="pg-p active">1</button>';
   const pages = Math.min(Math.ceil(total/10), 12);
   let html = '<button class="pg-p active">1</button>';
-  for(let i=2;i<=Math.min(pages,5);i++) html+='<button class="pg-p" onclick="toast(`Page '+i+'`)">'+i+'</button>';
-  if(pages>6) html+='<button class="pg-p dots">...</button><button class="pg-p" onclick="toast(`Page '+pages+'`)">'+pages+'</button>';
-  html+='<button class="pg-p" onclick="toast(`Next page`)">›</button>';
+  for(let i=2;i<=Math.min(pages,5);i++) html+='<button class="pg-p" onclick="toast(\'Page '+i+'\')">'+i+'</button>';
+  if(pages>6) html+='<button class="pg-p dots">...</button><button class="pg-p" onclick="toast(\'Page '+pages+'\')">'+pages+'</button>';
+  html+='<button class="pg-p" onclick="toast(\'Next page\')">›</button>';
   return html;
 }
-
-// Render a "rule-matched" placeholder view — interactive rows, no By rule badge
 function renderRuleMatchedPlaceholder(rules, isIncl, oppositeIds){
   oppositeIds = oppositeIds || new Set();
   if(!rules.length){
-    document.getElementById('mem-table-wrap').innerHTML=
-      '<div class="mem-empty">' +
-        '<span class="material-icons">rule</span>' +
-        '<div class="mem-empty-title">No '+(isIncl?'inclusion':'exclusion')+' rules</div>' +
-        '<div class="mem-empty-sub">Add a rule above to automatically match members.</div>' +
-      '</div>';
+    document.getElementById('mem-table-wrap').innerHTML='<div class="mem-empty"><span class="material-icons">rule</span><div class="mem-empty-title">No '+(isIncl?'inclusion':'exclusion')+' rules</div><div class="mem-empty-sub">Add a rule above to automatically match members.</div></div>';
     document.getElementById('mem-footer').style.display='none';
     return;
   }
-  const samplePool = (isIncl ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL)
-    .filter(m => !oppositeIds.has(m.id)); // #3: exclude overlapping members
+  const samplePool = (isIncl ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL).filter(m=>!oppositeIds.has(m.id));
   const tab = isIncl ? 'included' : 'excluded';
   const tbody = samplePool.map(function(m){
-    return '<tr>' +
-      '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
-      '<td>'+m.name+'</td>' +
-      '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
-      '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
-      '<td class="right">'+(m.grade||'—')+'</td>' +
-      '<td>'+m.school+'</td>' +
-      '<td class="right">'+(m.gpa||'—')+'</td>' +
-      '<td style="width:40px;padding:10px 12px">' +
-        '<div class="action-sm" data-id="'+m.id+'" data-tab="'+tab+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
-          '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
-        '</div>' +
-      '</td>' +
-    '</tr>';
+    return '<tr><td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td><td>'+m.name+'</td><td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td><td><span class="type-chip-mem">'+m.type+'</span></td><td class="right">'+(m.grade||'—')+'</td><td>'+m.school+'</td><td class="right">'+(m.gpa||'—')+'</td><td style="width:40px;padding:10px 12px"><div class="action-sm" data-id="'+m.id+'" data-tab="'+tab+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)"><span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span></div></td></tr>';
   }).join('');
-  const netTotal = rulesTotalCount(rules) - oppositeIds.size;
-  document.getElementById('mem-table-wrap').innerHTML=
-    '<div style="overflow-x:auto">' +
-    '<table class="mem-tbl">' +
-      '<thead><tr>' +
-        '<th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()" style="cursor:pointer"></span></th>' +
-        '<th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th>' +
-        '<th>Email</th><th>User type</th>' +
-        '<th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>' +
-      '</tr></thead>' +
-      '<tbody>'+tbody+'</tbody>' +
-    '</table></div>' +
-    '<div style="padding:10px 24px;background:var(--color-bg-secondary);font-size:13px;color:var(--color-text-subtext);border-top:1px solid var(--color-border-sec)">' +
-      'Showing a sample of '+(isIncl?'rule-matched':'rule-excluded')+' members. Total: <strong>'+Math.max(0,netTotal)+'</strong>' +
-    '</div>';
+  document.getElementById('mem-table-wrap').innerHTML='<div style="overflow-x:auto"><table class="mem-tbl"><thead><tr><th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()" style="cursor:pointer"></span></th><th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th><th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th></tr></thead><tbody>'+tbody+'</tbody></table></div><div style="padding:10px 24px;background:var(--color-bg-secondary);font-size:13px;color:var(--color-text-subtext);border-top:1px solid var(--color-border-sec)">Showing a sample of '+(isIncl?'rule-matched':'rule-excluded')+' members. Total: <strong>'+Math.max(0,rulesTotalCount(rules)-oppositeIds.size)+'</strong></div>';
   selectedCbs.forEach(function(id){const el=document.getElementById('cb-'+id);if(el)el.classList.add('checked');});
 }
-
 function renderManualRowsTable(rows, isIncl){
-  const tbody=rows.map(m=>
-    '<tr>' +
-    '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
-    '<td>'+m.name+'</td>' +
-    '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
-    '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
-    '<td class="right">'+(m.grade||'—')+'</td>' +
-    '<td>'+m.school+'</td>' +
-    '<td class="right">'+(m.gpa||'—')+'</td>' +
-    '<td style="width:40px;padding:10px 12px">' +
-      '<div class="action-sm" data-id="'+m.id+'" data-tab="'+membersTab+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
-        '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
-      '</div>' +
-    '</td>' +
-    '</tr>'
-  ).join('');
-  document.getElementById('mem-table-wrap').innerHTML=
-    '<div style="overflow-x:auto">' +
-    '<table class="mem-tbl">' +
-      '<thead><tr>' +
-        '<th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()"></span></th>' +
-        '<th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th>' +
-        '<th>Email</th><th>User type</th>' +
-        '<th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th>' +
-      '</tr></thead>' +
-      '<tbody>'+tbody+'</tbody>' +
-    '</table></div>';
+  const tbody=rows.map(m=>'<tr><td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td><td>'+m.name+'</td><td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td><td><span class="type-chip-mem">'+m.type+'</span></td><td class="right">'+(m.grade||'—')+'</td><td>'+m.school+'</td><td class="right">'+(m.gpa||'—')+'</td><td style="width:40px;padding:10px 12px"><div class="action-sm" data-id="'+m.id+'" data-tab="'+membersTab+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)"><span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span></div></td></tr>').join('');
+  document.getElementById('mem-table-wrap').innerHTML='<div style="overflow-x:auto"><table class="mem-tbl"><thead><tr><th style="width:40px;padding:12px 16px 12px 24px"><span class="ucb" id="cb-all" onclick="toggleAllCbs()"></span></th><th><button class="sort-btn" onclick="sortMembersName()">Name <span class="material-icons">unfold_more</span></button></th><th>Email</th><th>User type</th><th class="right">Grade</th><th>School</th><th class="right">GPA</th><th></th></tr></thead><tbody>'+tbody+'</tbody></table></div>';
   selectedCbs.forEach(id=>{const el=document.getElementById('cb-'+id);if(el)el.classList.add('checked');});
 }
-
 function buildCombinedRows(rules, manualRows, isIncl){
   const samplePool = isIncl ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL;
-
-  // Rule-matched rows — interactive with checkboxes and move icons, no "By rule" badge
-  const ruleRows = rules.length ? samplePool.map(m=>
-    '<tr>' +
-    '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
-    '<td>'+m.name+'</td>' +
-    '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
-    '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
-    '<td class="right">'+(m.grade||'—')+'</td>' +
-    '<td>'+m.school+'</td>' +
-    '<td class="right">'+(m.gpa||'—')+'</td>' +
-    '<td style="width:40px;padding:10px 12px">' +
-      '<div class="action-sm" data-id="'+m.id+'" data-tab="'+(isIncl?'included':'excluded')+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
-        '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
-      '</div>' +
-    '</td>' +
-    '</tr>'
-  ).join('') : '';
-
-  // Manually added rows
-  const manualHtml = manualRows.map(m=>
-    '<tr>' +
-    '<td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td>' +
-    '<td>'+m.name+'</td>' +
-    '<td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td>' +
-    '<td><span class="type-chip-mem">'+m.type+'</span></td>' +
-    '<td class="right">'+(m.grade||'—')+'</td>' +
-    '<td>'+m.school+'</td>' +
-    '<td class="right">'+(m.gpa||'—')+'</td>' +
-    '<td style="width:40px;padding:10px 12px">' +
-      '<div class="action-sm" data-id="'+m.id+'" data-tab="'+(isIncl?'included':'excluded')+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)">' +
-        '<span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span>' +
-      '</div>' +
-    '</td>' +
-    '</tr>'
-  ).join('');
-
+  const ruleRows = rules.length ? samplePool.map(m=>'<tr><td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td><td>'+m.name+'</td><td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td><td><span class="type-chip-mem">'+m.type+'</span></td><td class="right">'+(m.grade||'—')+'</td><td>'+m.school+'</td><td class="right">'+(m.gpa||'—')+'</td><td style="width:40px;padding:10px 12px"><div class="action-sm" data-id="'+m.id+'" data-tab="'+(isIncl?'included':'excluded')+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)"><span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span></div></td></tr>').join('') : '';
+  const manualHtml = manualRows.map(m=>'<tr><td style="width:40px;padding:10px 16px 10px 24px"><span class="ucb" id="cb-'+m.id+'" data-id="'+m.id+'" onclick="toggleCb(this.dataset.id)"></span></td><td>'+m.name+'</td><td style="color:var(--color-text-subtext);font-size:14px">'+m.email+'</td><td><span class="type-chip-mem">'+m.type+'</span></td><td class="right">'+(m.grade||'—')+'</td><td>'+m.school+'</td><td class="right">'+(m.gpa||'—')+'</td><td style="width:40px;padding:10px 12px"><div class="action-sm" data-id="'+m.id+'" data-tab="'+(isIncl?'included':'excluded')+'" onclick="moveSingle(this.dataset.id,this.dataset.tab)"><span class="material-icons">'+(isIncl?'person_remove':'person_add')+'</span></div></td></tr>').join('');
   return ruleRows + manualHtml;
 }
-
-// #6: Sort state for members table name column
 let memberSortAsc = true;
-function sortMembersName(){
-  memberSortAsc = !memberSortAsc;
-  // Sort the EDIT_INCLUDED_POOL / EDIT_EXCLUDED_POOL in place for display
-  const pool = membersTab==='included' ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL;
-  pool.sort((a,b)=> memberSortAsc ? a.name.localeCompare(b.name) : b.name.localeCompare(a.name));
-  renderMembersTable();
-}
-
-function updateMoveBtnState(){
-  const btn=document.getElementById('move-btn');
-  if(!btn)return;
-  const tab=btn.dataset.tab;
-  const entries=tab==='included'?inclMembers:exclMembers;
-  const anySelected=entries.some(e=>selectedCbs.has(e.id));
-  if(anySelected){btn.className='tbtn tbtn-outline';btn.onclick=()=>moveSelected(tab);}
-  else{btn.className='tbtn tbtn-dim';btn.onclick=null;}
-}
-function toggleCb(id){
-  if(!id){console.error('toggleCb called with no id');return;}
-  const el=document.getElementById('cb-'+id);
-  if(selectedCbs.has(id)){selectedCbs.delete(id);if(el)el.classList.remove('checked');}
-  else{selectedCbs.add(id);if(el)el.classList.add('checked');}
-  updateMoveBtnState();
-}
-function toggleAllCbs(){
-  const entries=membersTab==='included'?inclMembers:exclMembers;
-  const allSel=entries.every(e=>selectedCbs.has(e.id));
-  entries.forEach(e=>{
-    const el=document.getElementById('cb-'+e.id);
-    if(allSel){selectedCbs.delete(e.id);if(el)el.classList.remove('checked');}
-    else{selectedCbs.add(e.id);if(el)el.classList.add('checked');}
-  });
-  updateMoveBtnState();
-}
-function moveSingle(id,fromTab){
-  if(fromTab==='included'){
-    // Remove from included, add to excluded
-    inclMembers=inclMembers.filter(x=>x.id!==id);
-    if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});
-    toast('1 member moved to Excluded');
-    membersTab='included';
-  }else{
-    // Remove from excluded, add to included
-    exclMembers=exclMembers.filter(x=>x.id!==id);
-    if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});
-    toast('1 member moved to Included');
-    membersTab='excluded';
-  }
-  selectedCbs.clear();renderMembersCard();
-}
-function moveSelected(fromTab){
-  const ids=Array.from(selectedCbs);
-  if(!ids.length){toast('Select at least one member first');return;}
-  if(fromTab==='included'){
-    ids.forEach(id=>{
-      inclMembers=inclMembers.filter(x=>x.id!==id);
-      if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});
-    });
-    toast(ids.length+' member(s) moved to Excluded');
-    membersTab='included';
-  }else{
-    ids.forEach(id=>{
-      exclMembers=exclMembers.filter(x=>x.id!==id);
-      if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});
-    });
-    toast(ids.length+' member(s) moved to Included');
-    membersTab='excluded';
-  }
-  selectedCbs.clear();renderMembersCard();
-}
+function sortMembersName(){ memberSortAsc = !memberSortAsc; const pool = membersTab==='included' ? EDIT_INCLUDED_POOL : EDIT_EXCLUDED_POOL; pool.sort((a,b)=>memberSortAsc?a.name.localeCompare(b.name):b.name.localeCompare(a.name)); renderMembersTable(); }
+function updateMoveBtnState(){ const btn=document.getElementById('move-btn'); if(!btn)return; const tab=btn.dataset.tab; const entries=tab==='included'?inclMembers:exclMembers; const anySelected=entries.some(e=>selectedCbs.has(e.id)); if(anySelected){btn.className='tbtn tbtn-outline';btn.onclick=()=>moveSelected(tab);}else{btn.className='tbtn tbtn-dim';btn.onclick=null;} }
+function toggleCb(id){ if(!id)return; const el=document.getElementById('cb-'+id); if(selectedCbs.has(id)){selectedCbs.delete(id);if(el)el.classList.remove('checked');}else{selectedCbs.add(id);if(el)el.classList.add('checked');} updateMoveBtnState(); }
+function toggleAllCbs(){ const entries=membersTab==='included'?inclMembers:exclMembers; const allSel=entries.every(e=>selectedCbs.has(e.id)); entries.forEach(e=>{const el=document.getElementById('cb-'+e.id);if(allSel){selectedCbs.delete(e.id);if(el)el.classList.remove('checked');}else{selectedCbs.add(e.id);if(el)el.classList.add('checked');}}); updateMoveBtnState(); }
+function moveSingle(id,fromTab){ if(fromTab==='included'){inclMembers=inclMembers.filter(x=>x.id!==id);if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});toast('1 member moved to Excluded');membersTab='included';}else{exclMembers=exclMembers.filter(x=>x.id!==id);if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});toast('1 member moved to Included');membersTab='excluded';} selectedCbs.clear();renderMembersCard(); }
+function moveSelected(fromTab){ const ids=Array.from(selectedCbs); if(!ids.length){toast('Select at least one member first');return;} if(fromTab==='included'){ids.forEach(id=>{inclMembers=inclMembers.filter(x=>x.id!==id);if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});});toast(ids.length+' member(s) moved to Excluded');membersTab='included';}else{ids.forEach(id=>{exclMembers=exclMembers.filter(x=>x.id!==id);if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});});toast(ids.length+' member(s) moved to Included');membersTab='excluded';} selectedCbs.clear();renderMembersCard(); }
 
 /* ═══════════════════════════════════════════
    RULE BUILDER
@@ -2556,27 +2016,25 @@ function moveSelected(fromTab){
 function openRuleModal(section,ruleId){_rbSection=section;_rbRuleId=ruleId;const isIncl=section==='incl',isNew=!ruleId;document.getElementById('rm-title').textContent=isNew?(isIncl?'Add inclusion rule':'Add exclusion rule'):(isIncl?'Edit inclusion rule':'Edit exclusion rule');document.getElementById('rm-sub').textContent=isIncl?'Users that match the criteria below will be included as members of this group.':'Users that match the criteria below will be excluded from this group.';if(!isNew){const rules=section==='incl'?inclRules:exclRules,rule=rules.find(r=>r.id===ruleId);_rbConds=rule?JSON.parse(JSON.stringify(rule.conds)):[blankCond()];}else{_rbConds=[blankCond()];}renderRbRows();document.getElementById('rule-overlay').classList.add('open');}
 function blankCond(){return{prop:'',op:'',vals:[]};}
 function closeRuleModal(){document.getElementById('rule-overlay').classList.remove('open');document.querySelectorAll('.ms-drop').forEach(d=>d.classList.remove('open'));}
-
 function renderRbRows(){
   const container=document.getElementById('rb-rows');
   let html='';
   _rbConds.forEach((cond,idx)=>{
-    if(idx>0)html+=`<div class="and-badge">AND</div>`;
-    const propOpts=`<option value="" disabled ${!cond.prop?'selected':''} style="color:var(--color-text-subtext);font-style:italic">Select a property</option>`+PROPS.map(p=>`<option value="${p}" ${p===cond.prop?'selected':''}>${p}</option>`).join('')+`<option value="Group name" ${cond.prop==='Group name'?'selected':''}>Group name</option>`;
+    if(idx>0)html+='<div class="and-badge">AND</div>';
+    const propOpts='<option value="" disabled '+((!cond.prop)?'selected':'')+' style="color:var(--color-text-subtext);font-style:italic">Select a property</option>'+PROPS.map(p=>'<option value="'+p+'" '+(p===cond.prop?'selected':'')+'>'+p+'</option>').join('')+'<option value="Group name" '+(cond.prop==='Group name'?'selected':'')+'>Group name</option>';
     const isPlaceholder=!cond.prop;
     const opList=cond.prop==='Group name'?['Equals','Equals any of','Does not equal']:(OPS[cond.prop]||[]);
-    const opOpts=opList.map(o=>`<option value="${o}" ${o===cond.op?'selected':''}>${o}</option>`).join('');
-    const chips=cond.vals.map(v=>`<span class="ms-chip">${v}<span class="ms-chip-x" onmousedown="event.preventDefault();removeChip(${idx},'${v.replace(/'/g,"\\'")}')">×</span></span>`).join('');
-    html+=`<div class="cond-row" id="cr-${idx}"><div class="cond-field cond-prop"><div class="cond-lbl">Property</div><select class="cond-sel${isPlaceholder?' placeholder':''}" onchange="onPropChange(${idx},this.value)">${propOpts}</select></div><div class="cond-field cond-op" style="${isPlaceholder?'opacity:.4;pointer-events:none':''}"><div class="cond-lbl">Operator</div><select class="cond-sel" onchange="onOpChange(${idx},this.value)" ${isPlaceholder?'disabled':''}>${opOpts}</select></div><div class="cond-field cond-val" style="${isPlaceholder?'opacity:.4;pointer-events:none':''}"><div class="cond-lbl">Value</div><div class="ms-outer"><div class="ms-wrap" onclick="focusMsInput(${idx})" id="msw-${idx}">${chips}<input class="ms-input" id="ms-input-${idx}" placeholder="${cond.vals.length?'Add more…':'Select or type…'}" oninput="onMsInput(${idx},this.value)" onfocus="openMsDrop(${idx})" onblur="closeMsDropLater(${idx})" ${isPlaceholder?'disabled':''}></div><div class="ms-drop" id="ms-drop-${idx}"></div></div></div><div class="cond-del" onclick="removeCond(${idx})"><span class="material-icons">delete</span></div></div>`;
+    const opOpts=opList.map(o=>'<option value="'+o+'" '+(o===cond.op?'selected':'')+'>'+o+'</option>').join('');
+    const chips=cond.vals.map(v=>'<span class="ms-chip">'+v+'<span class="ms-chip-x" onmousedown="event.preventDefault();removeChip('+idx+',\''+v.replace(/'/g,"\\'")+'\')">×</span></span>').join('');
+    html+='<div class="cond-row" id="cr-'+idx+'"><div class="cond-field cond-prop"><div class="cond-lbl">Property</div><select class="cond-sel'+(isPlaceholder?' placeholder':'')+'" onchange="onPropChange('+idx+',this.value)">'+propOpts+'</select></div><div class="cond-field cond-op" style="'+(isPlaceholder?'opacity:.4;pointer-events:none':'')+'"><div class="cond-lbl">Operator</div><select class="cond-sel" onchange="onOpChange('+idx+',this.value)" '+(isPlaceholder?'disabled':'')+'>'+opOpts+'</select></div><div class="cond-field cond-val" style="'+(isPlaceholder?'opacity:.4;pointer-events:none':'')+'"><div class="cond-lbl">Value</div><div class="ms-outer"><div class="ms-wrap" onclick="focusMsInput('+idx+')" id="msw-'+idx+'">'+chips+'<input class="ms-input" id="ms-input-'+idx+'" placeholder="'+(cond.vals.length?'Add more…':'Select or type…')+'" oninput="onMsInput('+idx+',this.value)" onfocus="openMsDrop('+idx+')" onblur="closeMsDropLater('+idx+')" '+(isPlaceholder?'disabled':'')+' ></div><div class="ms-drop" id="ms-drop-'+idx+'"></div></div></div><div class="cond-del" onclick="removeCond('+idx+')"><span class="material-icons">delete</span></div></div>';
   });
-  html+=`<div class="rb-add-btns"><button class="add-rule-btn" onclick="addCond()"><span class="material-icons">add_circle</span>Add a user filter</button><button class="add-rule-btn" onclick="addGroupFilter()"><span class="material-icons">add_circle</span>Add a group filter</button></div>`;
+  html+='<div class="rb-add-btns"><button class="add-rule-btn" onclick="addCond()"><span class="material-icons">add_circle</span>Add a user filter</button><button class="add-rule-btn" onclick="addGroupFilter()"><span class="material-icons">add_circle</span>Add a group filter</button></div>';
   container.innerHTML=html;
 }
-
 function onPropChange(idx,val){_rbConds[idx].prop=val;_rbConds[idx].op=val==='Group name'?'Equals any of':(OPS[val]||['Equals'])[0];_rbConds[idx].vals=[];renderRbRows();setTimeout(()=>{const el=document.getElementById('ms-input-'+idx);if(el){el.focus();openMsDrop(idx);}},50);}
 function onOpChange(idx,val){_rbConds[idx].op=val;}
 function addGroupFilter(){_rbConds.push({prop:'Group name',op:'Equals any of',vals:[]});renderRbRows();const idx=_rbConds.length-1;setTimeout(()=>{const el=document.getElementById('ms-input-'+idx);if(el){el.focus();openMsDrop(idx);}},60);}
-function openMsDrop(idx){const cond=_rbConds[idx],drop=document.getElementById('ms-drop-'+idx),q=(document.getElementById('ms-input-'+idx)||{}).value||'';const valSource=cond.prop==='Group name'?GROUPS.map(g=>g.name):(VALS[cond.prop]||[]);const opts=valSource.filter(o=>o.toLowerCase().includes(q.toLowerCase())&&!cond.vals.includes(o));drop.innerHTML=opts.length?opts.map(o=>`<div class="ms-opt" onmousedown="event.preventDefault();addChip(${idx},'${o.replace(/'/g,"\\'")}')"><span class="material-icons">add</span>${o}</div>`).join(''):`<div class="ms-empty-opt">No more options</div>`;drop.classList.add('open');}
+function openMsDrop(idx){const cond=_rbConds[idx],drop=document.getElementById('ms-drop-'+idx),q=(document.getElementById('ms-input-'+idx)||{}).value||'';const valSource=cond.prop==='Group name'?GROUPS.map(g=>g.name):(VALS[cond.prop]||[]);const opts=valSource.filter(o=>o.toLowerCase().includes(q.toLowerCase())&&!cond.vals.includes(o));drop.innerHTML=opts.length?opts.map(o=>'<div class="ms-opt" onmousedown="event.preventDefault();addChip('+idx+',\''+o.replace(/'/g,"\\'")+'\')"><span class="material-icons">add</span>'+o+'</div>').join(''):'<div class="ms-empty-opt">No more options</div>';drop.classList.add('open');}
 function closeMsDropLater(idx){setTimeout(()=>{const d=document.getElementById('ms-drop-'+idx);if(d)d.classList.remove('open');},180);}
 function onMsInput(idx){openMsDrop(idx);}
 function focusMsInput(idx){const el=document.getElementById('ms-input-'+idx);if(el)el.focus();}
@@ -2585,8 +2043,6 @@ function removeChip(idx,val){_rbConds[idx].vals=_rbConds[idx].vals.filter(v=>v!=
 function addCond(){_rbConds.push(blankCond());renderRbRows();}
 function removeCond(idx){if(_rbConds.length<=1){toast('A rule needs at least one condition');return;}_rbConds.splice(idx,1);renderRbRows();}
 function applyRule(){const empty=_rbConds.find(c=>!c.vals.length);if(empty){toast('Please add a value for "'+empty.prop+'"');return;}const rules=_rbSection==='incl'?inclRules:exclRules;if(_rbRuleId){const ex=rules.find(r=>r.id===_rbRuleId);if(ex)ex.conds=JSON.parse(JSON.stringify(_rbConds));}else{rules.push({id:_rbSection+'_'+Date.now(),conds:JSON.parse(JSON.stringify(_rbConds))});}closeRuleModal();renderS2();toast(_rbRuleId?'Rule updated':'Rule added');}
-
-/* delete rule modal */
 function openDelModal(section,ruleId){_delSection=section;_delRuleId=ruleId;const rules=section==='incl'?inclRules:exclRules,rule=rules.find(r=>r.id===ruleId),hasVals=rule&&rule.conds.some(c=>c.vals.length);document.getElementById('del-desc').textContent=hasVals?'This rule contributes to the current member count. Deleting it will remove its matched members unless covered by another rule.':'This rule has no values set. Deleting it will not affect group membership.';document.getElementById('del-overlay').classList.add('open');}
 function closeDelModal(){document.getElementById('del-overlay').classList.remove('open');}
 function confirmDeleteRule(){if(_delSection==='incl')inclRules=inclRules.filter(r=>r.id!==_delRuleId);else exclRules=exclRules.filter(r=>r.id!==_delRuleId);closeDelModal();renderS2();toast('Rule deleted');}
@@ -2600,59 +2056,27 @@ function renderAmList(q){
   const src=ALL_USERS.filter(u=>!existing.includes(u.id));
   const shown=q?src.filter(u=>u.name.toLowerCase().includes(q)||u.email.toLowerCase().includes(q)):src;
   const list=document.getElementById('am-list');
-  if(!shown.length){
-    list.innerHTML='<div style="text-align:center;color:var(--color-text-subtext);padding:32px 0;font-size:14px">No users found</div>';
-    updateAmBtn();return;
-  }
+  if(!shown.length){list.innerHTML='<div style="text-align:center;color:var(--color-text-subtext);padding:32px 0;font-size:14px">No users found</div>';updateAmBtn();return;}
   list.innerHTML=shown.map(function(u){
     const checked=_amSelected.has(u.id);
     const gradeStr=u.grade?' | '+u.school+' - '+u.grade+' Grade':' | '+u.school;
     const typeCls=u.type==='Student'?'tp-student':u.type==='Teacher'?'tp-teacher':'tp-staff';
-    return '<div class="mem-list-item" data-id="'+u.id+'" onclick="toggleAmCb(this.dataset.id)">'+
-      '<div class="mem-item-l">'+
-        '<div class="mem-modal-cb '+(checked?'checked':'')+'" id="am-cb-'+u.id+'"></div>'+
-        '<div class="mem-item-info">'+
-          '<div class="mem-item-name"><strong>'+u.name+'</strong><span class="mem-item-school">'+gradeStr+'</span></div>'+
-          '<div class="mem-item-email">'+u.email+'</div>'+
-        '</div>'+
-      '</div>'+
-      '<span class="type-pill '+typeCls+'">'+u.type+'</span>'+
-    '</div>';
+    return '<div class="mem-list-item" data-id="'+u.id+'" onclick="toggleAmCb(this.dataset.id)"><div class="mem-item-l"><div class="mem-modal-cb '+(checked?'checked':'')+'" id="am-cb-'+u.id+'"></div><div class="mem-item-info"><div class="mem-item-name"><strong>'+u.name+'</strong><span class="mem-item-school">'+gradeStr+'</span></div><div class="mem-item-email">'+u.email+'</div></div></div><span class="type-pill '+typeCls+'">'+u.type+'</span></div>';
   }).join('');
   updateAmBtn();
 }
 function toggleAmCb(id){const el=document.getElementById('am-cb-'+id);if(_amSelected.has(id)){_amSelected.delete(id);if(el)el.classList.remove('checked');}else{_amSelected.add(id);if(el)el.classList.add('checked');}updateAmBtn();}
-function updateAmBtn(){const n=_amSelected.size,btn=document.getElementById('am-confirm-btn');btn.textContent=n>0?`Add ${n} member(s)`:'Add member(s)';btn.style.opacity=n===0?'0.5':'1';}
+function updateAmBtn(){const n=_amSelected.size,btn=document.getElementById('am-confirm-btn');btn.textContent=n>0?'Add '+n+' member(s)':'Add member(s)';btn.style.opacity=n===0?'0.5':'1';}
 function confirmAddMembers(){
   if(!_amSelected.size)return;
   const ids=Array.from(_amSelected);
-  // Ensure each user is in the pool for row data
-  ids.forEach(id=>{
-    const u=ALL_USERS.find(x=>x.id===id);
-    if(u&&!allMembersPool.find(m=>m.id===id))
-      allMembersPool.push({id:u.id,name:u.name,email:u.email,type:u.type,grade:u.grade,school:u.school,gpa:'—'});
-  });
-  if(_amTarget==='included'){
-    ids.forEach(id=>{
-      exclMembers=exclMembers.filter(x=>x.id!==id); // remove from excluded first
-      if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});
-    });
-    membersTab='included';
-    toast(ids.length+' member(s) manually added to Included');
-  }else{
-    ids.forEach(id=>{
-      inclMembers=inclMembers.filter(x=>x.id!==id); // remove from included first
-      if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});
-    });
-    membersTab='excluded';
-    toast(ids.length+' member(s) manually added to Excluded');
-  }
+  ids.forEach(id=>{const u=ALL_USERS.find(x=>x.id===id);if(u&&!allMembersPool.find(m=>m.id===id))allMembersPool.push({id:u.id,name:u.name,email:u.email,type:u.type,grade:u.grade,school:u.school,gpa:'—'});});
+  if(_amTarget==='included'){ids.forEach(id=>{exclMembers=exclMembers.filter(x=>x.id!==id);if(!inclMembers.find(x=>x.id===id))inclMembers.push({id,source:'manual'});});membersTab='included';toast(ids.length+' member(s) manually added to Included');}
+  else{ids.forEach(id=>{inclMembers=inclMembers.filter(x=>x.id!==id);if(!exclMembers.find(x=>x.id===id))exclMembers.push({id,source:'manual'});});membersTab='excluded';toast(ids.length+' member(s) manually added to Excluded');}
   closeAddMemModal();memberSourceFilter='manual';renderMembersCard();
 }
 
-/* ═══════════════════════════════════════════
-   STEP 1 HELPERS
-   ═══════════════════════════════════════════ */
+/* step 1 helpers */
 function onNameInput(el){el.classList.remove('error');document.getElementById('wiz-name-err').classList.remove('show');document.getElementById('wiz-name-title').textContent=el.value.trim()||'New group';}
 function onDescInput(el){const n=el.value.length,c=document.getElementById('char-count');c.textContent=n+'/150 characters';c.classList.toggle('near',n>=130);}
 const MGRS={dw:{init:'DW',name:'David Wilson',role:'Systems administrator',bg:'#c5cae9',fg:'#1a237e'},jh:{init:'JH',name:'Jessica Holladay',role:'IT Director',bg:'#c8e6c9',fg:'#1b5e20'},df:{init:'DF',name:'Dewey Fox',role:'Curriculum specialist',bg:'#ffe0b2',fg:'#bf360c'}};
@@ -2661,12 +2085,8 @@ function showChip(val){const chip=document.getElementById('mgr-chip');if(!val||!
 function removeManager(){document.getElementById('wiz-mgr').value='';document.getElementById('mgr-chip').classList.remove('visible');}
 
 function saveGroupClick(){ toast('Step 3 coming soon in this prototype'); }
-function toastProgress(){ toast('Progress saved'); }
-function toastUserProfile(){ toast('User profile — out of scope'); }
 
-/* ═══════════════════════════════════════════
-   TOAST
-   ═══════════════════════════════════════════ */
+/* TOAST */
 function toast(msg){document.getElementById('toast-msg').textContent=msg;const el=document.getElementById('toast-el');el.classList.add('show');clearTimeout(window._toastT);window._toastT=setTimeout(()=>el.classList.remove('show'),3400);}
 
 /* close overlays */
@@ -2676,11 +2096,6 @@ function toast(msg){document.getElementById('toast-msg').textContent=msg;const e
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape')['rule-overlay','addmem-overlay','del-overlay','del-group-overlay'].forEach(id=>document.getElementById(id).classList.remove('open'));
 });
-
-/* ═══════════════════════════════════════════
-   INIT
-   ═══════════════════════════════════════════ */
-renderTable();
 
 /* ═══════════════════════════════════════════
    IDM VIEW
@@ -2693,216 +2108,10 @@ const IDM_GROUPS = [
   { name:'Students',           email:'students@clever.academy',            members:0,   types:['Mailing','Security'],  managed:false },
   { name:'Teachers aides',     email:'teachers@clever.academy',            members:31,  types:['Mailing','Security'],  managed:false },
 ];
-let idmSelectedIds = new Set();
 let _idmAssignFilter = '';
-
-function openIDM() {
-  ['view-overview','view-details','view-wizard','view-step2','view-idm-assign'].forEach(id => {
-    document.getElementById(id).classList.remove('active');
-  });
-  document.getElementById('view-idm').classList.add('active');
-  idmSelectedIds.clear();
-  renderIDMTable(IDM_GROUPS);
-}
-
-function goBackFromIDM() {
-  document.getElementById('view-idm').classList.remove('active');
-  document.getElementById('view-overview').classList.add('active');
-}
-
-function openIDMAssign() {
-  const managed = IDM_GROUPS.filter(g => g.managed);
-  if (!managed.length) {
-    toast('Please select at least one group to manage');
-    return;
-  }
-  document.getElementById('view-idm').classList.remove('active');
-  document.getElementById('view-idm-assign').classList.add('active');
-  // Reset warning banner
-  document.getElementById('idm-warn-banner').style.display = '';
-  _idmAssignFilter = '';
-  _idmAssignMode = 'simple';
-  _idmAutoMatched = false;
-  // Reset auto-match button to greyed state
-  var btn = document.getElementById('btn-auto-match');
-  if (btn) {
-    btn.disabled = true;
-    btn.style.background = 'var(--color-bg-secondary)';
-    btn.style.borderColor = 'var(--color-border-sec)';
-    btn.style.color = 'var(--color-text-subtext)';
-    btn.style.cursor = 'not-allowed';
-    btn.style.opacity = '.7';
-  }
-  var undo = document.getElementById('btn-undo-match');
-  if (undo) undo.style.display = 'none';
-  IDM_GROUPS.forEach(function(g) { g.matched = null; });
-  renderIDMAssignTable(managed);
-}
-
-function closeIDMAssign() {
-  document.getElementById('view-idm-assign').classList.remove('active');
-  document.getElementById('view-idm').classList.add('active');
-}
-
-function openWizardFromIDM() {
-  // Navigate to the User Groups overview page
-  document.getElementById('view-idm-assign').classList.remove('active');
-  document.getElementById('view-overview').classList.add('active');
-}
-
-function filterIDMGroups(q) {
-  const filtered = q
-    ? IDM_GROUPS.filter(g => g.name.toLowerCase().includes(q.toLowerCase()) || g.email.toLowerCase().includes(q.toLowerCase()))
-    : IDM_GROUPS;
-  renderIDMTable(filtered);
-}
-
-function filterIDMAssign(q) {
-  _idmAssignFilter = q.toLowerCase();
-  const managed = IDM_GROUPS.filter(g => g.managed);
-  const filtered = _idmAssignFilter
-    ? managed.filter(g => g.name.toLowerCase().includes(_idmAssignFilter) || g.email.toLowerCase().includes(_idmAssignFilter))
-    : managed;
-  renderIDMAssignTable(filtered);
-}
-
-function toggleIDMAll() {
-  const allManaged = IDM_GROUPS.every(g => g.managed);
-  IDM_GROUPS.forEach(g => { g.managed = !allManaged; });
-  renderIDMTable(IDM_GROUPS);
-}
-
-function toggleIDMRow(email) {
-  const g = IDM_GROUPS.find(x => x.email === email);
-  if (g) g.managed = !g.managed;
-  renderIDMTable(IDM_GROUPS);
-}
-
-function removeIDMAssignRow(email) {
-  const g = IDM_GROUPS.find(x => x.email === email);
-  if (g) g.managed = false;
-  const managed = IDM_GROUPS.filter(x => x.managed);
-  if (!managed.length) {
-    closeIDMAssign();
-    toast('All groups removed — returning to selection');
-    return;
-  }
-  renderIDMAssignTable(managed);
-}
-
-function renderIDMTable(groups) {
-  const tbody = document.getElementById('idm-groups-tbody');
-  if (!tbody) return;
-  const managedCount = IDM_GROUPS.filter(g => g.managed).length;
-  const allManaged = IDM_GROUPS.length > 0 && IDM_GROUPS.every(g => g.managed);
-  const allCb = document.getElementById('idm-cb-all');
-  if (allCb) allCb.classList.toggle('checked', allManaged);
-  // Update selection count bar if present
-  const countEl = document.getElementById('idm-select-count');
-  if (countEl) countEl.textContent = managedCount + ' of ' + IDM_GROUPS.length + ' selected';
-
-  tbody.innerHTML = groups.map(function(g) {
-    const cbId = 'idm-cb-' + g.email.replace(/[@.]/g, '_');
-    const typesHtml = g.types.map(function(t) {
-      const icon = t === 'Mailing' ? 'email' : 'lock';
-      return '<div class="idm-type-item"><span class="material-icons">' + icon + '</span>' + t + '</div>';
-    }).join('');
-    const badgeClass = g.managed ? 'managed' : 'not-managed';
-    const badgeText = g.managed ? 'Will be managed' : 'Not managed';
-    return '<tr>' +
-      '<td style="width:40px;padding:10px 16px">' +
-        '<span class="ucb ' + (g.managed ? 'checked' : '') + '" id="' + cbId + '" data-email="' + g.email + '" onclick="toggleIDMRow(this.dataset.email)"></span>' +
-      '</td>' +
-      '<td style="font-weight:600;color:var(--color-text-header)">' + g.name + '</td>' +
-      '<td><span class="idm-managed-badge ' + badgeClass + '">' + badgeText + '</span></td>' +
-      '<td style="color:var(--color-text-subtext)">' + g.email + '</td>' +
-      '<td class="right">' + g.members + '</td>' +
-      '<td><div class="idm-group-type">' + typesHtml + '</div></td>' +
-    '</tr>';
-  }).join('');
-
-  // Update count row in header
-  const foundEl = document.querySelector('#view-idm .idm-found-count');
-  if (foundEl) {
-    const sel = IDM_GROUPS.filter(g => g.managed).length;
-    foundEl.innerHTML = '214 Google Groups found' + (sel > 0 ? ' &nbsp;<span style="font-size:14px;font-weight:600;color:var(--color-text-link);">' + sel + ' of ' + IDM_GROUPS.length + ' selected</span>' : '');
-  }
-}
-
-// ── IDM Clever Groups Dropdown ──────────────────────────────
-// All Clever group names available for selection
-function getCleverGroupOptions() {
-  return GROUPS.map(function(g) { return g.name; });
-}
-
-var _idmDropdownEmail = null; // which row's dropdown is open
-
-function openIDMDropdown(el, email) {
-  // Close any existing
-  closeIDMDropdown();
-  _idmDropdownEmail = email;
-
-  var group = IDM_GROUPS.find(function(g) { return g.email === email; });
-  var currentMatch = group ? group.matched : null;
-  var options = getCleverGroupOptions();
-
-  // Create overlay to catch outside clicks
-  var overlay = document.createElement('div');
-  overlay.className = 'idm-dropdown-overlay';
-  overlay.id = 'idm-dd-overlay';
-  overlay.onclick = closeIDMDropdown;
-
-  // Create menu
-  var menu = document.createElement('div');
-  menu.className = 'idm-dropdown-menu';
-  menu.id = 'idm-dd-menu';
-
-  options.forEach(function(name) {
-    var item = document.createElement('div');
-    item.className = 'idm-dropdown-item' + (currentMatch === name ? ' selected' : '');
-    item.innerHTML = (currentMatch === name ? '<span class="material-icons">check</span>' : '<span style="width:18px;display:inline-block"></span>') + name;
-    item.setAttribute('data-email', email);
-    item.setAttribute('data-name', name);
-    item.onclick = function(e) {
-      e.stopPropagation();
-      selectIDMGroup(email, name);
-    };
-    menu.appendChild(item);
-  });
-
-  // Position the menu below the trigger element
-  var rect = el.getBoundingClientRect();
-  menu.style.position = 'fixed';
-  menu.style.top = (rect.bottom + 4) + 'px';
-  menu.style.left = rect.left + 'px';
-  menu.style.width = rect.width + 'px';
-
-  overlay.appendChild(menu);
-  document.body.appendChild(overlay);
-}
-
-function closeIDMDropdown() {
-  var el = document.getElementById('idm-dd-overlay');
-  if (el) el.remove();
-  _idmDropdownEmail = null;
-}
-
-function selectIDMGroup(email, name) {
-  closeIDMDropdown();
-  var group = IDM_GROUPS.find(function(g) { return g.email === email; });
-  if (!group) return;
-  group.matched = name;
-  // Recount matched
-  var managed = IDM_GROUPS.filter(function(g) { return g.managed; });
-  var matchCount = managed.filter(function(g) { return g.matched && g.matched !== 'error'; }).length;
-  var countEl = document.getElementById('idm-assign-count');
-  if (countEl) countEl.textContent = matchCount + ' of ' + managed.length + ' groups managed';
-  renderIDMAssignTable(managed);
-}
 let _idmAssignMode = 'simple';
 let _idmAutoMatched = false;
 
-// Clever groups data for matching (name → preview info)
 const CLEVER_GROUP_PREVIEWS = {
   'Classroom Teachers':    { desc: 'All teaching staff acro...', members: 94 },
   'Honor Roll Students':   { desc: 'Students on honor roll...', members: 42 },
@@ -2912,417 +2121,167 @@ const CLEVER_GROUP_PREVIEWS = {
   'Digital coaches':       { desc: 'Digital learning coaches...', members: 12 },
 };
 
-function refreshIDMAssign() {
-  _idmAssignMode = 'dropdown';
-  _idmAutoMatched = false;
-  // Enable auto-match button
-  var btn = document.getElementById('btn-auto-match');
-  if (btn) {
-    btn.disabled = false;
-    btn.style.background = 'var(--color-bg-brand)';
-    btn.style.borderColor = 'var(--color-bg-brand)';
-    btn.style.color = '#fff';
-    btn.style.cursor = 'pointer';
-    btn.style.opacity = '1';
-  }
-  // Hide undo
-  var undo = document.getElementById('btn-undo-match');
-  if (undo) undo.style.display = 'none';
-  // Reset group match state
-  IDM_GROUPS.forEach(function(g) { g.matched = null; });
-  var managed = IDM_GROUPS.filter(function(g) { return g.managed; });
+function openIDM() {
+  ['view-overview','view-details','view-wizard','view-step2','view-idm-assign'].forEach(id=>document.getElementById(id).classList.remove('active'));
+  document.getElementById('view-idm').classList.add('active');
+  IDM_GROUPS.forEach(g=>g.managed=false);
+  renderIDMTable(IDM_GROUPS);
+}
+function goBackFromIDM() { document.getElementById('view-idm').classList.remove('active'); document.getElementById('view-overview').classList.add('active'); }
+function openIDMAssign() {
+  const managed = IDM_GROUPS.filter(g=>g.managed);
+  if (!managed.length) { toast('Please select at least one group to manage'); return; }
+  document.getElementById('view-idm').classList.remove('active');
+  document.getElementById('view-idm-assign').classList.add('active');
+  document.getElementById('idm-warn-banner').style.display = '';
+  _idmAssignFilter = ''; _idmAssignMode = 'simple'; _idmAutoMatched = false;
+  const btn = document.getElementById('btn-auto-match');
+  if(btn){btn.disabled=true;btn.style.background='var(--color-bg-secondary)';btn.style.borderColor='var(--color-border-sec)';btn.style.color='var(--color-text-subtext)';btn.style.cursor='not-allowed';btn.style.opacity='.7';}
+  const undo = document.getElementById('btn-undo-match');
+  if(undo) undo.style.display='none';
+  IDM_GROUPS.forEach(g=>g.matched=null);
   renderIDMAssignTable(managed);
 }
-
-function runAutoMatch() {
-  if (_idmAutoMatched) return;
-  _idmAutoMatched = true;
-  var matchCount = 0;
-  var managed = IDM_GROUPS.filter(function(g) { return g.managed; });
-  managed.forEach(function(g) {
-    if (CLEVER_GROUP_PREVIEWS[g.name]) {
-      g.matched = g.name; // matched by exact name
-      matchCount++;
-    } else {
-      g.matched = 'error';
-    }
+function closeIDMAssign() { document.getElementById('view-idm-assign').classList.remove('active'); document.getElementById('view-idm').classList.add('active'); }
+function openWizardFromIDM() {
+  document.getElementById('view-idm-assign').classList.remove('active');
+  document.getElementById('view-overview').classList.add('active');
+  wizardReturnView = 'overview';
+  openWizard(null);
+}
+function filterIDMGroups(q) { const filtered = q ? IDM_GROUPS.filter(g=>g.name.toLowerCase().includes(q.toLowerCase())||g.email.toLowerCase().includes(q.toLowerCase())) : IDM_GROUPS; renderIDMTable(filtered); }
+function filterIDMAssign(q) { _idmAssignFilter=q.toLowerCase(); const managed=IDM_GROUPS.filter(g=>g.managed); const filtered=_idmAssignFilter?managed.filter(g=>g.name.toLowerCase().includes(_idmAssignFilter)):managed; renderIDMAssignTable(filtered); }
+function toggleIDMAll() { const allManaged=IDM_GROUPS.every(g=>g.managed); IDM_GROUPS.forEach(g=>{g.managed=!allManaged;}); renderIDMTable(IDM_GROUPS); }
+function toggleIDMRow(email) { const g=IDM_GROUPS.find(x=>x.email===email); if(g)g.managed=!g.managed; renderIDMTable(IDM_GROUPS); }
+function removeIDMAssignRow(email) {
+  const g=IDM_GROUPS.find(x=>x.email===email);
+  if(g)g.managed=false;
+  const managed=IDM_GROUPS.filter(x=>x.managed);
+  if(!managed.length){closeIDMAssign();toast('All groups removed — returning to selection');return;}
+  renderIDMAssignTable(managed);
+}
+function renderIDMTable(groups) {
+  const tbody=document.getElementById('idm-groups-tbody');
+  if(!tbody)return;
+  const allManaged=IDM_GROUPS.length>0&&IDM_GROUPS.every(g=>g.managed);
+  const allCb=document.getElementById('idm-cb-all');
+  if(allCb)allCb.classList.toggle('checked',allManaged);
+  const foundEl=document.getElementById('idm-found-count-el');
+  if(foundEl){const sel=IDM_GROUPS.filter(g=>g.managed).length;foundEl.innerHTML='214 Google Groups found'+(sel>0?' &nbsp;<span style="font-size:14px;font-weight:600;color:var(--color-text-link);">'+sel+' of '+IDM_GROUPS.length+' selected</span>':'');}
+  tbody.innerHTML=groups.map(function(g){
+    const cbId='idm-cb-'+g.email.replace(/[@.]/g,'_');
+    const typesHtml=g.types.map(function(t){const icon=t==='Mailing'?'email':'lock';return '<div class="idm-type-item"><span class="material-icons">'+icon+'</span>'+t+'</div>';}).join('');
+    const badgeClass=g.managed?'managed':'not-managed';
+    const badgeText=g.managed?'Will be managed':'Not managed';
+    return '<tr><td style="width:40px;padding:10px 16px"><span class="ucb '+(g.managed?'checked':'')+'" id="'+cbId+'" data-email="'+g.email+'" onclick="toggleIDMRow(this.dataset.email)"></span></td><td style="font-weight:600;color:var(--color-text-header)">'+g.name+'</td><td><span class="idm-managed-badge '+badgeClass+'">'+badgeText+'</span></td><td style="color:var(--color-text-subtext)">'+g.email+'</td><td class="right">'+g.members+'</td><td><div class="idm-group-type">'+typesHtml+'</div></td></tr>';
+  }).join('');
+}
+let _idmDropdownEmail=null;
+function openIDMDropdown(el,email) {
+  closeIDMDropdown();
+  _idmDropdownEmail=email;
+  const group=IDM_GROUPS.find(function(g){return g.email===email;});
+  const currentMatch=group?group.matched:null;
+  const options=GROUPS.map(g=>g.name);
+  const overlay=document.createElement('div');
+  overlay.className='idm-dropdown-overlay';overlay.id='idm-dd-overlay';overlay.onclick=closeIDMDropdown;
+  const menu=document.createElement('div');
+  menu.className='idm-dropdown-menu';menu.id='idm-dd-menu';
+  options.forEach(function(name){
+    const item=document.createElement('div');
+    item.className='idm-dropdown-item'+(currentMatch===name?' selected':'');
+    item.innerHTML=(currentMatch===name?'<span class="material-icons">check</span>':'<span style="width:18px;display:inline-block"></span>')+name;
+    item.setAttribute('data-email',email);item.setAttribute('data-name',name);
+    item.onclick=function(e){e.stopPropagation();selectIDMGroup(email,name);};
+    menu.appendChild(item);
   });
-  // Disable auto-match, show undo
-  var btn = document.getElementById('btn-auto-match');
-  if (btn) {
-    btn.disabled = true;
-    btn.style.background = 'var(--color-bg-secondary)';
-    btn.style.borderColor = 'var(--color-border-sec)';
-    btn.style.color = 'var(--color-text-subtext)';
-    btn.style.cursor = 'not-allowed';
-    btn.style.opacity = '.7';
-  }
-  var undo = document.getElementById('btn-undo-match');
-  if (undo) undo.style.display = '';
-  // Update count
-  var countEl = document.getElementById('idm-assign-count');
-  if (countEl) countEl.textContent = matchCount + ' of ' + managed.length + ' groups managed';
+  const rect=el.getBoundingClientRect();
+  menu.style.position='fixed';menu.style.top=(rect.bottom+4)+'px';menu.style.left=rect.left+'px';menu.style.width=rect.width+'px';
+  overlay.appendChild(menu);document.body.appendChild(overlay);
+}
+function closeIDMDropdown(){const el=document.getElementById('idm-dd-overlay');if(el)el.remove();_idmDropdownEmail=null;}
+function selectIDMGroup(email,name){
+  closeIDMDropdown();
+  const group=IDM_GROUPS.find(function(g){return g.email===email;});
+  if(!group)return;
+  group.matched=name;
+  const managed=IDM_GROUPS.filter(function(g){return g.managed;});
+  const matchCount=managed.filter(function(g){return g.matched&&g.matched!=='error';}).length;
+  const countEl=document.getElementById('idm-assign-count');
+  if(countEl)countEl.textContent=matchCount+' of '+managed.length+' groups managed';
   renderIDMAssignTable(managed);
 }
-
+function refreshIDMAssign() {
+  _idmAssignMode='dropdown';_idmAutoMatched=false;
+  const btn=document.getElementById('btn-auto-match');
+  if(btn){btn.disabled=false;btn.style.background='var(--color-bg-brand)';btn.style.borderColor='var(--color-bg-brand)';btn.style.color='#fff';btn.style.cursor='pointer';btn.style.opacity='1';}
+  const undo=document.getElementById('btn-undo-match');
+  if(undo)undo.style.display='none';
+  IDM_GROUPS.forEach(function(g){g.matched=null;});
+  const managed=IDM_GROUPS.filter(function(g){return g.managed;});
+  const countEl=document.getElementById('idm-assign-count');
+  if(countEl)countEl.textContent='0 of '+managed.length+' groups managed';
+  renderIDMAssignTable(managed);
+}
+function runAutoMatch() {
+  if(_idmAutoMatched)return;
+  _idmAutoMatched=true;
+  var matchCount=0;
+  var managed=IDM_GROUPS.filter(function(g){return g.managed;});
+  managed.forEach(function(g){if(CLEVER_GROUP_PREVIEWS[g.name]){g.matched=g.name;matchCount++;}else{g.matched='error';}});
+  const btn=document.getElementById('btn-auto-match');
+  if(btn){btn.disabled=true;btn.style.background='var(--color-bg-secondary)';btn.style.borderColor='var(--color-border-sec)';btn.style.color='var(--color-text-subtext)';btn.style.cursor='not-allowed';btn.style.opacity='.7';}
+  const undo=document.getElementById('btn-undo-match');
+  if(undo)undo.style.display='';
+  const countEl=document.getElementById('idm-assign-count');
+  if(countEl)countEl.textContent=matchCount+' of '+managed.length+' groups managed';
+  renderIDMAssignTable(managed);
+}
 function undoAutoMatch() {
-  _idmAutoMatched = false;
-  IDM_GROUPS.forEach(function(g) { g.matched = null; });
-  // Re-enable auto-match
-  var btn = document.getElementById('btn-auto-match');
-  if (btn) {
-    btn.disabled = false;
-    btn.style.background = 'var(--color-bg-brand)';
-    btn.style.borderColor = 'var(--color-bg-brand)';
-    btn.style.color = '#fff';
-    btn.style.cursor = 'pointer';
-    btn.style.opacity = '1';
-  }
-  var undo = document.getElementById('btn-undo-match');
-  if (undo) undo.style.display = 'none';
-  // Reset count
-  var managed = IDM_GROUPS.filter(function(g) { return g.managed; });
-  var countEl = document.getElementById('idm-assign-count');
-  if (countEl) countEl.textContent = '0 of ' + managed.length + ' groups managed';
+  _idmAutoMatched=false;
+  IDM_GROUPS.forEach(function(g){g.matched=null;});
+  const btn=document.getElementById('btn-auto-match');
+  if(btn){btn.disabled=false;btn.style.background='var(--color-bg-brand)';btn.style.borderColor='var(--color-bg-brand)';btn.style.color='#fff';btn.style.cursor='pointer';btn.style.opacity='1';}
+  const undo=document.getElementById('btn-undo-match');
+  if(undo)undo.style.display='none';
+  const managed=IDM_GROUPS.filter(function(g){return g.managed;});
+  const countEl=document.getElementById('idm-assign-count');
+  if(countEl)countEl.textContent='0 of '+managed.length+' groups managed';
   renderIDMAssignTable(managed);
 }
-
 function renderIDMAssignTable(groups) {
-  var tbody = document.getElementById('idm-assign-tbody');
-  if (!tbody) return;
-  var managedAll = IDM_GROUPS.filter(function(g) { return g.managed; });
-  var countEl = document.getElementById('idm-assign-count');
-
-  if (_idmAssignMode === 'dropdown') {
-    // After refresh: show dropdown selectors per row
-    var matchedCount = managedAll.filter(function(g) { return g.matched && g.matched !== 'error'; }).length;
-    if (countEl && !_idmAutoMatched) countEl.textContent = '0 of ' + managedAll.length + ' groups managed';
-
-    tbody.innerHTML = groups.map(function(g) {
-      var isError = g.matched === 'error';
-      var isMatched = g.matched && g.matched !== 'error';
-      var preview = isMatched ? CLEVER_GROUP_PREVIEWS[g.matched] : null;
-
-      // Dropdown cell
+  var tbody=document.getElementById('idm-assign-tbody');
+  if(!tbody)return;
+  var managedAll=IDM_GROUPS.filter(function(g){return g.managed;});
+  var countEl=document.getElementById('idm-assign-count');
+  if(_idmAssignMode==='dropdown'){
+    var matchedCount=managedAll.filter(function(g){return g.matched&&g.matched!=='error';}).length;
+    if(countEl&&!_idmAutoMatched)countEl.textContent='0 of '+managedAll.length+' groups managed';
+    tbody.innerHTML=groups.map(function(g){
+      var isError=g.matched==='error';
+      var isMatched=g.matched&&g.matched!=='error';
+      var preview=isMatched?CLEVER_GROUP_PREVIEWS[g.matched]:null;
       var dropdownHtml;
-      if (isError) {
-        dropdownHtml = '<div class="idm-sel-wrap">' +
-          '<div class="idm-sel-label error">Label text</div>' +
-          '<div class="idm-sel-input error" data-email="' + g.email + '" onclick="openIDMDropdown(this,this.dataset.email)">' +
-            '<span class="sel-text placeholder">No group found</span>' +
-            '<span class="material-icons err-icon" style="font-size:18px;color:#cc2f2f">error</span>' +
-            '<span class="material-icons" style="font-size:20px;color:var(--color-text-subtext)">keyboard_arrow_down</span>' +
-          '</div>' +
-          '<div class="idm-sel-error">We couldn\'t find any Clever groups that matched your destination group name exactly.</div>' +
-        '</div>';
-      } else if (isMatched) {
-        dropdownHtml = '<div class="idm-sel-wrap">' +
-          '<div class="idm-sel-label">Label text</div>' +
-          '<div class="idm-sel-input" data-email="' + g.email + '" onclick="openIDMDropdown(this,this.dataset.email)">' +
-            '<span class="sel-text">' + g.matched + '</span>' +
-            '<span class="material-icons">keyboard_arrow_down</span>' +
-          '</div>' +
-        '</div>';
+      if(isError){
+        dropdownHtml='<div class="idm-sel-wrap"><div class="idm-sel-label error">Label text</div><div class="idm-sel-input error" data-email="'+g.email+'" onclick="openIDMDropdown(this,this.dataset.email)"><span class="sel-text placeholder">No group found</span><span class="material-icons err-icon" style="font-size:18px;color:#cc2f2f">error</span><span class="material-icons">keyboard_arrow_down</span></div><div class="idm-sel-error">We couldn\'t find any Clever groups that matched your destination group name exactly.</div></div>';
+      } else if(isMatched){
+        dropdownHtml='<div class="idm-sel-wrap"><div class="idm-sel-label">Label text</div><div class="idm-sel-input" data-email="'+g.email+'" onclick="openIDMDropdown(this,this.dataset.email)"><span class="sel-text">'+g.matched+'</span><span class="material-icons">keyboard_arrow_down</span></div></div>';
       } else {
-        dropdownHtml = '<div class="idm-sel-wrap">' +
-          '<div class="idm-sel-label">Label text</div>' +
-          '<div class="idm-sel-input" data-email="' + g.email + '" onclick="openIDMDropdown(this,this.dataset.email)">' +
-            '<span class="sel-text placeholder">Placeholder text</span>' +
-            '<span class="material-icons">keyboard_arrow_down</span>' +
-          '</div>' +
-        '</div>';
+        dropdownHtml='<div class="idm-sel-wrap"><div class="idm-sel-label">Label text</div><div class="idm-sel-input" data-email="'+g.email+'" onclick="openIDMDropdown(this,this.dataset.email)"><span class="sel-text placeholder">Placeholder text</span><span class="material-icons">keyboard_arrow_down</span></div></div>';
       }
-
-      // Preview cell
-      var previewHtml;
-      if (preview) {
-        previewHtml = '<div class="idm-preview-name">' + g.matched + '</div>' +
-          '<div class="idm-preview-desc">' + preview.desc + '</div>' +
-          '<div class="idm-preview-count">' + preview.members + ' members</div>';
-      } else {
-        previewHtml = '<div class="idm-dash"></div>';
-      }
-
-      return '<tr>' +
-        '<td>' +
-          '<div class="idm-assign-row-google">' + g.name + '</div>' +
-          '<div class="idm-assign-row-sub">' + g.email.substring(0, 30) + (g.email.length > 30 ? '...' : '') + '</div>' +
-          '<div class="idm-assign-row-sub">' + g.members + ' member' + (g.members !== 1 ? 's' : '') + '</div>' +
-        '</td>' +
-        '<td class="idm-arrow-cell"><span class="material-icons" style="color:var(--color-text-body)">arrow_forward</span></td>' +
-        '<td style="padding:12px 16px">' + dropdownHtml + '</td>' +
-        '<td style="padding:12px 16px">' + previewHtml + '</td>' +
-        '<td style="text-align:center">' +
-          '<div class="idm-remove-btn" data-email="' + g.email + '" onclick="removeIDMAssignRow(this.dataset.email)">' +
-            '<span class="material-icons">cancel</span>' +
-          '</div>' +
-        '</td>' +
-      '</tr>';
+      var previewHtml=isError?'<button class="idm-create-link" onclick="openWizardFromIDM()">Create Clever Group <span class="material-icons" style="font-size:16px">open_in_new</span></button>':preview?'<div class="idm-preview-name">'+g.matched+'</div><div class="idm-preview-desc">'+preview.desc+'</div><div class="idm-preview-count">'+preview.members+' members</div>':'<div class="idm-dash"></div>';
+      return '<tr><td><div class="idm-assign-row-google">'+g.name+'</div><div class="idm-assign-row-sub">'+g.email+'</div><div class="idm-assign-row-sub">'+g.members+' member'+(g.members!==1?'s':'')+'</div></td><td class="idm-arrow-cell"><span class="material-icons" style="color:var(--color-text-body)">arrow_forward</span></td><td style="padding:12px 16px">'+dropdownHtml+'</td><td style="padding:12px 16px">'+previewHtml+'</td><td style="text-align:center"><div class="idm-remove-btn" data-email="'+g.email+'" onclick="removeIDMAssignRow(this.dataset.email)"><span class="material-icons">cancel</span></div></td></tr>';
     }).join('');
-
   } else {
-    // Simple mode (before refresh): show "No Clever Groups Found" + create link
-    if (countEl) countEl.textContent = managedAll.length + ' of 4 groups managed';
-
-    tbody.innerHTML = groups.map(function(g) {
-      return '<tr>' +
-        '<td>' +
-          '<div class="idm-assign-row-google">' + g.name + '</div>' +
-          '<div class="idm-assign-row-sub">' + g.email.substring(0, 30) + (g.email.length > 30 ? '...' : '') + '</div>' +
-          '<div class="idm-assign-row-sub">' + g.members + ' member' + (g.members !== 1 ? 's' : '') + '</div>' +
-        '</td>' +
-        '<td class="idm-arrow-cell"><span class="material-icons" style="color:var(--color-text-body)">arrow_forward</span></td>' +
-        '<td style="color:var(--color-text-subtext);font-size:16px">No Clever Groups Found</td>' +
-        '<td>' +
-          '<div class="idm-create-link" onclick="openWizardFromIDM()">' +
-            'Create Clever Group <span class="material-icons">open_in_new</span>' +
-          '</div>' +
-        '</td>' +
-        '<td style="text-align:center">' +
-          '<div class="idm-remove-btn" data-email="' + g.email + '" onclick="removeIDMAssignRow(this.dataset.email)">' +
-            '<span class="material-icons">cancel</span>' +
-          '</div>' +
-        '</td>' +
-      '</tr>';
+    if(countEl)countEl.textContent=managedAll.length+' of 4 groups managed';
+    tbody.innerHTML=groups.map(function(g){
+      return '<tr><td><div class="idm-assign-row-google">'+g.name+'</div><div class="idm-assign-row-sub">'+g.email+'</div><div class="idm-assign-row-sub">'+g.members+' member'+(g.members!==1?'s':'')+'</div></td><td class="idm-arrow-cell"><span class="material-icons" style="color:var(--color-text-body)">arrow_forward</span></td><td style="color:var(--color-text-subtext);font-size:16px">No Clever Groups Found</td><td><button class="idm-create-link" onclick="openWizardFromIDM()">Create Clever Group <span class="material-icons" style="font-size:16px">open_in_new</span></button></td><td style="text-align:center"><div class="idm-remove-btn" data-email="'+g.email+'" onclick="removeIDMAssignRow(this.dataset.email)"><span class="material-icons">cancel</span></div></td></tr>';
     }).join('');
   }
 }
+
+/* INIT */
+renderTable();
 </script>
-
-<!-- ═══════════════════════════════════════
-     VIEW — IDM CONFIGURE GROUPS
-     ═══════════════════════════════════════ -->
-<div class="view" id="view-idm">
-  <div class="idm-hdr">
-    <div class="idm-hdr-back" onclick="goBackFromIDM()"><span class="material-icons">arrow_back</span>Back</div>
-    <div class="idm-hdr-sep"></div>
-    <div class="idm-hdr-title">Configure groups</div>
-  </div>
-  <div class="idm-view">
-    <div class="idm-sidebar">
-      <div class="idm-stepper">
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Connect to Google</div></div>
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select your IDM management level</div></div>
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select users</div></div>
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select login credentials</div></div>
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Organize OUs</div></div>
-        <div class="idm-step"><div class="idm-step-icon active">6</div><div class="idm-step-label active">Configure Groups</div></div>
-        <div class="idm-step"><div class="idm-step-icon upcoming">7</div><div class="idm-step-label">Summary</div></div>
-        <div class="idm-step"><div class="idm-step-icon upcoming">8</div><div class="idm-step-label">Preview and provision</div></div>
-      </div>
-      <div class="idm-help">
-        <div class="idm-help-item">
-          <span class="material-icons">feed</span>
-          <div><div class="idm-help-title">Configuration guide</div><div class="idm-help-sub">Open help article</div></div>
-        </div>
-        <div class="idm-help-item">
-          <span class="material-icons">laptop_chromebook</span>
-          <div><div class="idm-help-title">Clickable tutorial</div></div>
-        </div>
-      </div>
-    </div>
-    <div class="idm-content">
-      <div class="idm-back-link" onclick="toast('Back to all user types — out of scope')">
-        <span class="material-icons">arrow_back</span>Back to all user types
-      </div>
-      <div class="idm-page-title">Select Student groups</div>
-      <div class="idm-page-desc">Select the groups you want Clever IDM to manage. In the next step, you will create membership rules for these groups, which Clever IDM will use to add or remove students from your managed groups. Up to 6,000 groups will be visible below for you to select. If you have more than 6,000 groups, reach out to <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="5a33372a363f373f342e3b2e3335341a39363f2c3f2874393537">[email&#160;protected]</a> for support.</div>
-      <div class="idm-card">
-        <div class="idm-card-hdr">
-          <div class="idm-found-count">214 Google Groups found</div>
-          <div class="idm-search-wrap">
-            <span class="material-icons">search</span>
-            <input type="text" placeholder="Search" oninput="filterIDMGroups(this.value)">
-          </div>
-        </div>
-        <div class="idm-filter-bar">
-          <div class="idm-filter-group">
-            <div class="idm-filter-label">Property</div>
-            <select class="idm-filter-sel"><option>First property as def...</option><option>Group name</option><option>Email</option><option>Members</option></select>
-          </div>
-          <div class="idm-filter-group">
-            <div class="idm-filter-label">Operator</div>
-            <select class="idm-filter-sel"><option>Equals</option><option>Contains</option><option>Does not equal</option></select>
-          </div>
-          <div class="idm-filter-group">
-            <div class="idm-filter-label">Value</div>
-            <select class="idm-filter-sel" style="min-width:200px"><option>Enter filter value...</option></select>
-          </div>
-          <div style="display:flex;align-items:center;gap:8px;margin-top:20px">
-            <div class="idm-hdr-sep" style="height:32px"></div>
-            <span class="material-icons" style="color:var(--color-text-subtext);cursor:pointer;font-size:20px">delete</span>
-          </div>
-          <div style="margin-top:20px;margin-left:8px">
-            <div class="idm-add-filter" onclick="toast('Add filter — out of scope')">
-              <span class="material-icons">add_circle_outline</span>Add filter
-            </div>
-          </div>
-        </div>
-        <div style="overflow-x:auto">
-          <table class="idm-tbl" id="idm-groups-tbl">
-            <thead>
-              <tr>
-                <th style="width:40px;padding:12px 16px"><span class="ucb" id="idm-cb-all" onclick="toggleIDMAll()" style="cursor:pointer"></span></th>
-                <th><button class="sort-btn" style="font-size:16px;font-weight:600">Group name <span class="material-icons">unfold_more</span></button></th>
-                <th>Managed by Clever?</th>
-                <th>Group email address</th>
-                <th class="right">Number of members</th>
-                <th>Group type</th>
-              </tr>
-            </thead>
-            <tbody id="idm-groups-tbody"></tbody>
-          </table>
-        </div>
-        <div class="idm-tbl-footer">
-          <select class="idm-filter-sel" style="min-width:140px"><option>Show 25 rows</option><option>Show 10 rows</option><option>Show 50 rows</option></select>
-          <div class="mem-pagination">
-            <button class="pg-p">1</button>
-            <button class="pg-p active">2</button>
-            <button class="pg-p">3</button>
-            <button class="pg-p">4</button>
-            <button class="pg-p">5</button>
-            <button class="pg-p dots">...</button>
-            <button class="pg-p">12</button>
-            <button class="pg-p">›</button>
-          </div>
-        </div>
-      </div>
-            <div class="idm-cta-bar">
-        <button class="btn-idm-cancel" onclick="goBackFromIDM()">Cancel</button>
-        <button class="btn-idm-assign" onclick="openIDMAssign()">Assign Google Groups to Clever Groups</button>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ═══════════════════════════════════════
-     VIEW — IDM ASSIGN GROUPS
-     ═══════════════════════════════════════ -->
-<div class="view" id="view-idm-assign">
-  <div class="idm-hdr">
-    <div class="idm-hdr-back" onclick="closeIDMAssign()"><span class="material-icons">arrow_back</span>Back</div>
-    <div class="idm-hdr-sep"></div>
-    <div class="idm-hdr-title">Configure groups</div>
-  </div>
-  <div class="idm-view">
-    <div class="idm-sidebar">
-      <div class="idm-stepper">
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Connect to Google</div></div>
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select your IDM management level</div></div>
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select users</div></div>
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Select login credentials</div></div>
-        <div class="idm-step"><div class="idm-step-icon done" style="font-size:11px">✓</div><div class="idm-step-label done">Organize OUs</div></div>
-        <div class="idm-step"><div class="idm-step-icon active">6</div><div class="idm-step-label active">Configure Groups</div></div>
-        <div class="idm-step"><div class="idm-step-icon upcoming">7</div><div class="idm-step-label">Summary</div></div>
-        <div class="idm-step"><div class="idm-step-icon upcoming">8</div><div class="idm-step-label">Preview and provision</div></div>
-      </div>
-      <div class="idm-help">
-        <div class="idm-help-item">
-          <span class="material-icons">feed</span>
-          <div><div class="idm-help-title">Configuration guide</div><div class="idm-help-sub">Open help article</div></div>
-        </div>
-        <div class="idm-help-item">
-          <span class="material-icons">laptop_chromebook</span>
-          <div><div class="idm-help-title">Clickable tutorial</div></div>
-        </div>
-      </div>
-    </div>
-    <div class="idm-content">
-      <!-- Back link -->
-      <div class="idm-back-link" onclick="closeIDMAssign()">
-        <span class="material-icons">arrow_back</span>Back to Select Student Groups
-      </div>
-      <div class="idm-page-title">Assign Google Groups to Clever Groups</div>
-      <div class="idm-page-desc">Select the groups you want Clever IDM to manage. In the next step, you will create membership rules for these groups, which Clever IDM will use to add or remove students from your managed groups. Up to 6,000 groups will be visible below for you to select. If you have more than 6,000 groups, reach out to <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="50393d203c353d353e243124393f3e10333c352635227e333f3d">[email&#160;protected]</a> for support.</div>
-
-      <!-- Warning alert -->
-      <div class="idm-alert-warn" id="idm-warn-banner">
-        <div class="idm-alert-icon"><span class="material-icons" style="color:#b45309;font-size:20px">warning</span></div>
-        <div class="idm-alert-body">
-          <div class="idm-alert-title">It looks like you haven't created any Clever Groups yet</div>
-          <div class="idm-alert-text">To manage your external groups in Clever, you'll first need to create Clever Groups, which can be used for IDM groups as well as RBAC, Application sharing, MFA and more.</div>
-          <div class="idm-alert-btns">
-            <button class="btn-idm-assign" style="height:32px;font-size:14px;padding:0 16px;display:flex;align-items:center;gap:6px" onclick="openWizardFromIDM()">
-              <span class="material-icons" style="font-size:16px">open_in_new</span>Create Clever Groups
-            </button>
-            <button class="btn-idm-link" onclick="toast('Learn more — out of scope')">Learn more about Clever Groups</button>
-          </div>
-        </div>
-        <div class="idm-alert-close" onclick="document.getElementById('idm-warn-banner').style.display='none'">
-          <span class="material-icons" style="font-size:18px;color:var(--color-text-subtext);cursor:pointer">close</span>
-        </div>
-      </div>
-
-      <!-- Auto-match banner -->
-      <div class="idm-card" style="margin-bottom:0;border-radius:var(--r-md)">
-        <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px">
-          <div style="display:flex;align-items:center;gap:14px">
-            <div style="width:40px;height:40px;border-radius:10px;background:#f3e8ff;display:flex;align-items:center;justify-content:center;flex-shrink:0">
-              <span class="material-icons" style="color:#7c3aed;font-size:20px">auto_awesome</span>
-            </div>
-            <div>
-              <div style="font-size:16px;font-weight:600;color:var(--color-text-header)">Auto-match groups by name</div>
-              <div style="font-size:16px;color:var(--color-text-body)">Automatically assign Google groups to Clever user groups when their names match exactly</div>
-            </div>
-          </div>
-          <div style="display:flex;align-items:center;gap:12px">
-            <button id="btn-auto-match" class="btn-idm-cancel" style="background:var(--color-bg-secondary);border-color:var(--color-border-sec);color:var(--color-text-subtext);cursor:not-allowed;opacity:.7" disabled onclick="runAutoMatch()">Auto-match groups</button>
-            <span id="btn-undo-match" style="display:none;font-size:16px;font-weight:600;color:var(--color-text-link);cursor:pointer" onclick="undoAutoMatch()">Undo</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Assignment table -->
-      <div class="idm-card" style="margin-top:16px">
-        <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 24px 16px">
-          <div style="font-size:20px;font-weight:600;color:var(--color-text-header)" id="idm-assign-count">0 of 4 groups managed</div>
-          <div style="display:flex;align-items:center;gap:8px">
-            <div class="idm-search-wrap" style="width:280px">
-              <span class="material-icons">search</span>
-              <input type="text" placeholder="Search for a Google Group" oninput="filterIDMAssign(this.value)">
-            </div>
-            <button id="btn-idm-refresh" class="btn-idm-cancel" style="display:flex;align-items:center;gap:6px;height:40px;padding:0 14px;font-size:14px" onclick="refreshIDMAssign()" title="Refresh — load dropdown selectors">
-              <span class="material-icons" style="font-size:18px">refresh</span>
-            </button>
-          </div>
-        </div>
-        <div style="overflow-x:auto">
-          <table class="idm-tbl" id="idm-assign-tbl">
-            <thead id="idm-assign-thead">
-              <tr>
-                <th style="min-width:220px">
-                  <div style="display:flex;align-items:center;gap:8px">
-                    <span style="font-size:18px;color:#4285f4;font-weight:700;font-family:sans-serif">G</span>
-                    Selected Google Groups
-                    <span class="material-icons" style="font-size:16px;color:var(--color-text-subtext)">unfold_more</span>
-                  </div>
-                </th>
-                <th style="width:100px;text-align:center">Managed by</th>
-                <th id="idm-th-clever" style="min-width:240px">
-                  <div style="display:flex;align-items:center;gap:8px">
-                    <span style="width:20px;height:20px;background:var(--color-bg-brand);border-radius:4px;display:inline-flex;align-items:center;justify-content:center;font-size:10px;color:#fff;font-weight:700;flex-shrink:0">C</span>
-                    Selected Clever Groups
-                    <span class="material-icons" style="font-size:16px;color:var(--color-text-subtext)">unfold_more</span>
-                  </div>
-                </th>
-                <th>Clever Groups preview</th>
-                <th id="idm-th-action" style="width:80px;text-align:center">Unmanage</th>
-              </tr>
-            </thead>
-            <tbody id="idm-assign-tbody"></tbody>
-          </table>
-        </div>
-        <div class="idm-tbl-footer">
-          <select class="idm-filter-sel" style="min-width:140px"><option>Show 25 rows</option><option>Show 10 rows</option><option>Show 50 rows</option></select>
-          <div class="mem-pagination">
-            <button class="pg-p">1</button><button class="pg-p active">2</button><button class="pg-p">3</button>
-            <button class="pg-p">4</button><button class="pg-p">5</button><button class="pg-p dots">...</button>
-            <button class="pg-p">12</button><button class="pg-p">›</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- CTA -->
-      <div class="idm-cta-bar">
-        <button class="btn-idm-cancel" onclick="closeIDMAssign()">Back</button>
-        <button class="btn-
+</body>
+</html>
